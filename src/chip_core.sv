@@ -85,12 +85,24 @@ module chip_core #(
     assign bidir_ie[`PAD_FLASH_CLK:`PAD_FLASH_CSB] = 2'b00;
 
     // set all other bidir configs between the Caravel & USB block to zero
-    assign bidir_pu[`PAD_USB_START-1:`PAD_CARAVEL_END+1] = '0;
-    assign bidir_pd[`PAD_USB_START-1:`PAD_CARAVEL_END+1] = '0;
-    assign bidir_sl[`PAD_USB_START-1:`PAD_CARAVEL_END+1] = '0;
-    assign bidir_cs[`PAD_USB_START-1:`PAD_CARAVEL_END+1] = '0;
-    assign bidir_ie[`PAD_USB_START-1:`PAD_CARAVEL_END+1] = '0;
-    assign bidir_oe[`PAD_USB_START-1:`PAD_CARAVEL_END+1] = '0;
+    assign bidir_pu[`PAD_USB_START-1:`PAD_JTAG_TDO+1] = '0; // usb TO jtag
+    assign bidir_pd[`PAD_USB_START-1:`PAD_JTAG_TDO+1] = '0;
+    assign bidir_sl[`PAD_USB_START-1:`PAD_JTAG_TDO+1] = '0;
+    assign bidir_cs[`PAD_USB_START-1:`PAD_JTAG_TDO+1] = '0;
+    assign bidir_ie[`PAD_USB_START-1:`PAD_JTAG_TDO+1] = '0;
+    assign bidir_oe[`PAD_USB_START-1:`PAD_JTAG_TDO+1] = '0;
+
+    // JTAG
+    assign bidir_ie[`PAD_JTAG_TDI:`PAD_JTAG_TCK] = 3'b111;
+    assign bidir_oe[`PAD_JTAG_TDI:`PAD_JTAG_TCK] = 3'b000;
+    assign bidir_out[`PAD_JTAG_TDI:`PAD_JTAG_TCK] = 3'b000;
+    assign bidir_ie[`PAD_JTAG_TDO]  = 1'b0;
+    assign bidir_oe[`PAD_JTAG_TDO]  = 1'b1;
+
+    assign bidir_pu[`PAD_JTAG_TDO:`PAD_JTAG_TCK] = 4'b0000;
+    assign bidir_pd[`PAD_JTAG_TDO:`PAD_JTAG_TCK] = 4'b0000;
+    assign bidir_sl[`PAD_JTAG_TDO:`PAD_JTAG_TCK] = 4'b0000;
+    assign bidir_cs[`PAD_JTAG_TDO:`PAD_JTAG_TCK] = 4'b0111;
 
     // USB pad config
     assign bidir_sl[`PAD_USB_END:`PAD_USB_START] = 4'b0000;
@@ -202,7 +214,14 @@ module chip_core #(
         .user_gpio_oeb({`CARAVEL_IO_PADS{1'b1}}),
 
         .npor(npor),
-        .start_mode(caravel_start_mode)
+        .start_mode(caravel_start_mode),
+
+        //JTAG : naps_add
+        .jtag_tck(bidir_in[`PAD_JTAG_TCK]),
+        .jtag_tms(bidir_in[`PAD_JTAG_TMS]),
+        .jtag_tdi(bidir_in[`PAD_JTAG_TDI]),
+        .jtag_tdo(bidir_out[`PAD_JTAG_TDO])
+
     );
     assign caravel_start_mode = 1'b0;
 

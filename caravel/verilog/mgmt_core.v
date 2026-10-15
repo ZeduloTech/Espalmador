@@ -81,7 +81,12 @@ module mgmt_core(
 	input wire porb_h_in,
 	output wire porb_h_out,
     
-    input wire [31:0] cpu_reset_vector
+    input wire [31:0] cpu_reset_vector,
+//naps add: JTAG for VexRiscv EmbeddedRiscvJtag debug
+    input wire jtag_tck,
+    input wire jtag_tms,
+    input wire jtag_tdi,
+    output wire jtag_tdo
 );
 
 wire core_rst;
@@ -7703,42 +7708,50 @@ VexRiscv VexRiscv(
     .VDD(VDD),
     .VSS(VSS),
 `endif
-	.clk(sys_clk),
-	.dBusWishbone_ACK(mgmtsoc_dbus_dbus_ack),
-	.dBusWishbone_DAT_MISO(mgmtsoc_dbus_dbus_dat_r),
-	.dBusWishbone_ERR((mgmtsoc_dbus_dbus_err | mgmtsoc_vexriscv_dbus_err)),
-	.debugReset(sys_rst),
-	.debug_bus_cmd_payload_address(mgmtsoc_vexriscv_i_cmd_payload_address),
-	.debug_bus_cmd_payload_data(mgmtsoc_vexriscv_i_cmd_payload_data),
-	.debug_bus_cmd_payload_wr(mgmtsoc_vexriscv_i_cmd_payload_wr),
-	.debug_bus_cmd_valid(mgmtsoc_vexriscv_i_cmd_valid),
-	.externalInterruptArray(mgmtsoc_interrupt),
-	.externalResetVector(mgmtsoc_vexriscv),
-	.iBusWishbone_ACK(mgmtsoc_ibus_ibus_ack),
-	.iBusWishbone_DAT_MISO(mgmtsoc_ibus_ibus_dat_r),
-	.iBusWishbone_ERR((mgmtsoc_ibus_ibus_err | mgmtsoc_vexriscv_ibus_err)),
-	.reset(((sys_rst | mgmtsoc_reset) | mgmtsoc_vexriscv_debug_reset)),
-	.softwareInterrupt(1'd0),
-	.timerInterrupt(1'd0),
-	.dBusWishbone_ADR(mgmtsoc_dbus_dbus_adr),
-	.dBusWishbone_BTE(mgmtsoc_dbus_dbus_bte),
-	.dBusWishbone_CTI(mgmtsoc_dbus_dbus_cti),
-	.dBusWishbone_CYC(mgmtsoc_dbus_dbus_cyc),
-	.dBusWishbone_DAT_MOSI(mgmtsoc_dbus_dbus_dat_w),
-	.dBusWishbone_SEL(mgmtsoc_dbus_dbus_sel),
-	.dBusWishbone_STB(mgmtsoc_dbus_dbus_stb),
-	.dBusWishbone_WE(mgmtsoc_dbus_dbus_we),
-	.debug_bus_cmd_ready(mgmtsoc_vexriscv_o_cmd_ready),
-	.debug_bus_rsp_data(mgmtsoc_vexriscv_o_rsp_data),
-	.debug_resetOut(mgmtsoc_vexriscv_o_resetOut),
-	.iBusWishbone_ADR(mgmtsoc_ibus_ibus_adr),
-	.iBusWishbone_BTE(mgmtsoc_ibus_ibus_bte),
-	.iBusWishbone_CTI(mgmtsoc_ibus_ibus_cti),
-	.iBusWishbone_CYC(mgmtsoc_ibus_ibus_cyc),
-	.iBusWishbone_DAT_MOSI(mgmtsoc_ibus_ibus_dat_w),
-	.iBusWishbone_SEL(mgmtsoc_ibus_ibus_sel),
-	.iBusWishbone_STB(mgmtsoc_ibus_ibus_stb),
-	.iBusWishbone_WE(mgmtsoc_ibus_ibus_we)
+        // Inputs.
+        .clk                           (sys_clk),
+        .reset                         (((sys_rst | mgmtsoc_reset) | mgmtsoc_vexriscv_debug_reset)),
+        .debugReset                    ((sys_rst | mgmtsoc_reset)),
+
+        .timerInterrupt                (1'd0),
+        .softwareInterrupt             (1'd0),
+        .externalInterrupt             (|mgmtsoc_interrupt),   // naps_add: OR-reduce old 32b array, will contd when IP
+
+        // JTAG tap
+        .jtag_tck                      (jtag_tck),
+        .jtag_tms                      (jtag_tms),
+        .jtag_tdi                      (jtag_tdi),
+        .jtag_tdo                      (jtag_tdo),
+
+        .iBusWishbone_ACK              (mgmtsoc_ibus_ibus_ack),
+        .iBusWishbone_DAT_MISO         (mgmtsoc_ibus_ibus_dat_r),
+        .iBusWishbone_ERR              ((mgmtsoc_ibus_ibus_err | mgmtsoc_vexriscv_ibus_err)),
+        .dBusWishbone_ACK              (mgmtsoc_dbus_dbus_ack),
+        .dBusWishbone_DAT_MISO         (mgmtsoc_dbus_dbus_dat_r),
+        .dBusWishbone_ERR              ((mgmtsoc_dbus_dbus_err | mgmtsoc_vexriscv_dbus_err)),
+
+        // Outputs.
+        .ndmreset                      (mgmtsoc_vexriscv_o_resetOut),  // naps_add: re-sourced from old debug_resetOut; keeps abort+debug_reset glue alive
+        .stoptime                      (),                              // naps_add: unused for now
+
+        .iBusWishbone_ADR              (mgmtsoc_ibus_ibus_adr),
+        .iBusWishbone_BTE              (mgmtsoc_ibus_ibus_bte),
+        .iBusWishbone_CTI              (mgmtsoc_ibus_ibus_cti),
+        .iBusWishbone_CYC              (mgmtsoc_ibus_ibus_cyc),
+        .iBusWishbone_DAT_MOSI         (mgmtsoc_ibus_ibus_dat_w),
+        .iBusWishbone_SEL              (mgmtsoc_ibus_ibus_sel),
+        .iBusWishbone_STB              (mgmtsoc_ibus_ibus_stb),
+        .iBusWishbone_WE               (mgmtsoc_ibus_ibus_we),
+
+        .dBusWishbone_ADR              (mgmtsoc_dbus_dbus_adr),
+        .dBusWishbone_BTE              (mgmtsoc_dbus_dbus_bte),
+        .dBusWishbone_CTI              (mgmtsoc_dbus_dbus_cti),
+        .dBusWishbone_CYC              (mgmtsoc_dbus_dbus_cyc),
+        .dBusWishbone_DAT_MOSI         (mgmtsoc_dbus_dbus_dat_w),
+        .dBusWishbone_SEL              (mgmtsoc_dbus_dbus_sel),
+        .dBusWishbone_STB              (mgmtsoc_dbus_dbus_stb),
+        .dBusWishbone_WE               (mgmtsoc_dbus_dbus_we)
 );
+
 
 endmodule

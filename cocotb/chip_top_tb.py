@@ -13,6 +13,8 @@ import cocotb
 from cocotb.clock import Clock
 from cocotb.triggers import Timer, RisingEdge
 from cocotbext.uart import UartSink
+from cocotbext.jtag import JTAGBus, JTAGDriver, JTAGDevice
+from cocotbext.jtag.ocd_client import OCDDriver
 from cocotb_tools.runner import get_runner
 
 sim = os.getenv("SIM", "icarus")
@@ -28,6 +30,14 @@ test_env = os.getenv("TEST", "all")
 add_build_args = os.getenv("ADD_BUILD_ARGS", "").split()
 add_plus_args = os.getenv("ADD_PLUS_ARGS", "").split()
 
+#JTAG
+ABITS = 7
+IR_IDCODE, IR_DTMCS, IR_DMI = 0x01, 0x10, 0x11
+DMCONTROL, DMSTATUS = 0x10, 0x11
+OP_NOP, OP_READ, OP_WRITE = 0, 1, 2
+DMI_SUCCESS, DMI_BUSY = 0, 3
+DTMCS_DMIRESET = 1 << 16
+
 uart_recv = ""
 async def uart_monitor(uart_sink):
     global uart_recv
@@ -39,6 +49,117 @@ async def uart_monitor(uart_sink):
         else:
             # allow zero bytes at the beginning
             assert(not uart_recv)
+
+# JTAG starts here
+def dmi_pack(addr, data, op):
+    """Raw bitstream shifted into the DMI DR"""
+    return (addr << 34) | ((data & 0xFFFFFFFF) << 2) | (op & 0x03)
+
+class VexDevice(JTAGDevice):
+    """JTAG model matching the generated VexRiscv TAP"""
+    def __init__(self):
+        super().__init__(name="vexriscv", idcode=0x10002FFF, ir_len=5)
+        self.add_jtag_reg("IDCODE", 32, IR_IDCODE)
+        self.add_jtag_reg("DTMCS", 32, IR_DTMCS)
+        self.add_jtag_reg("DMI", ABITS + 32 + 2, IR_DMI)
+
+async def scan(jtag, reg, val):
+    await jtag.write(reg, val)
+    return jtag.ret_val
+
+async def dmireset(jtag):
+    """Clear the sticky busy flag"""
+    await scan(jtag, "DTMCS", DTMCS_DMIRESET)
+
+async def dmi_read(jtag, addr, tries=16):
+    await scan(jtag, "DMI", dmi_pack(addr, 0, OP_READ))
+    raw = 0
+    for _ in range(tries):
+        raw = await scan(jtag, "DMI", dmi_pack(0, 0, OP_NOP))
+        op = raw & 0x3
+        if op == DMI_SUCCESS:
+            return (raw >> 2) & 0xFFFFFFFF   # mask off the 2-bit op
+        if op == DMI_BUSY:
+            await dmireset(jtag)
+            await scan(jtag, "DMI", dmi_pack(addr, 0, OP_READ))
+    raise Exception(f"DMI read @0x{addr:x} stuck busy; last data=0x{(raw >> 2) & 0xFFFFFFFF:08x}")
+
+async def dmi_write(jtag, addr, data, tries=16):
+    await scan(jtag, "DMI", dmi_pack(addr, data, OP_WRITE))
+    for _ in range(tries):
+        raw = await scan(jtag, "DMI", dmi_pack(0, 0, OP_NOP))
+        op = raw & 0x3
+        if op == DMI_SUCCESS:
+            return
+        if op == DMI_BUSY:
+            await dmireset(jtag)
+            await scan(jtag, "DMI", dmi_pack(addr, data, OP_WRITE))
+    raise Exception(f"DMI write @0x{addr:x} stuck busy")
+
+@cocotb.test(timeout_time=20, timeout_unit="ms")
+async def jtag_test(dut):
+    """IDCODE + DTMCS + DM alive over DMI, through the chip_top pads"""
+    logger = logging.getLogger()
+    logger.setLevel(logging.INFO)
+    logger.info("Starting JTAG/DMI test")
+
+    await RisingEdge(dut.RSTB)
+    await Timer(20, "us")
+
+    bus = JTAGBus(dut, prefix="jtag")
+    jtag = JTAGDriver(bus)
+    dev = VexDevice()
+    dev.idle_delay = 16     # CDC toggle needs core-clock cycles to land
+    jtag.add_device(dev)
+    await jtag.reset_fsm()
+
+    # TAP alive
+    idcode = await scan(jtag, "IDCODE", 0)
+    logger.info(f"IDCODE = 0x{idcode:08x}")
+    assert idcode == 0x10002FFF, f"idcode 0x{idcode:08x}"
+
+    # DTM config
+    dtmcs = await scan(jtag, "DTMCS", 0)
+    logger.info(f"DTMCS = 0x{dtmcs:08x} version={dtmcs & 0xF} abits={(dtmcs >> 4) & 0x3F}")
+    assert (dtmcs >> 4) & 0x3F == ABITS, "DTMCS abits mismatch"
+    await dmireset(jtag)
+
+    # DM across the CDC
+    await dmi_write(jtag, DMCONTROL, 0x00000001)    # dmactive = 1
+    data = await dmi_read(jtag, DMSTATUS)
+
+    version       = data & 0x0F
+    authenticated = (data >> 7) & 1
+    anyhalted     = (data >> 8) & 1
+    allhalted     = (data >> 9) & 1
+    allrunning    = (data >> 11) & 1
+    anyunavail    = (data >> 12) & 1
+    logger.info(
+        f"dmstatus = 0x{data:08x} version={version} auth={authenticated} "
+        f"anyhalted={anyhalted} allhalted={allhalted} allrunning={allrunning} "
+        f"anyunavail={anyunavail}"
+    )
+    assert version in (2, 3), f"dmstatus.version {version}"
+    assert authenticated == 1, "DM not authenticated"
+    assert anyunavail == 0, "hart reports unavailable - core still held in reset"
+    assert allrunning == 1, "hart not running after POR"
+
+    logger.info("PASS: TAP + DTM + DM alive through chip pads")
+
+@cocotb.test()
+async def gdb_test(dut):
+    """OpenOCD over remote-bitbang against the integrated chip"""
+    logger = logging.getLogger()
+    logger.setLevel(logging.INFO)
+
+    await RisingEdge(dut.RSTB)
+    await Timer(50, "us")
+
+    bus = JTAGBus(dut, prefix="jtag")
+    logger.info("Waiting for OpenOCD on localhost:9999 ...")
+    driver = OCDDriver(bus, host="localhost", port=9999, period=100, units="ns")
+    await driver._start_parse()
+    logger.info("session finished")
 
 @cocotb.test(timeout_time=200, timeout_unit="ms")
 async def caravel_test(dut):
@@ -242,6 +363,9 @@ def test_chip_top_runner(test : str):
         if "uart" in attrib:
             extra_env.update({"EXPECT_UART" : attrib["uart"]})
 
+        # allow a test to name its own Verilog top
+        top = attrib.get("top", "")
+
         if test[:8] == "caravel_":
             caravel_test = test[8:]
 
@@ -255,7 +379,13 @@ def test_chip_top_runner(test : str):
         else:
             # could be used to launch "cocotb.test" function other than caravel_test
             testcase = f"{test}_test"
-            top = "chip_wrapper"
+            if not top:
+                top = "chip_wrapper"
+
+        # JTAG tb lives with the Caravel tbs and needs spiflash from common/
+        if top == "jtag_tb":
+            sources += (proj_path / "../caravel/sim/common/").glob("*.v")
+            sources.append(proj_path / "../caravel/sim/caravel_tb/jtag_tb.v")
 
         runner = get_runner(sim)
         runner.build(
@@ -266,7 +396,7 @@ def test_chip_top_runner(test : str):
             includes=includes,
             build_args=build_args,
             build_dir=f"sim_build/{test}" + ("_gl" if gl else ""),
-            waves=True,
+            waves=(test !="gdb"), #True, naps_add
         )
 
         plusargs = add_plus_args
@@ -275,7 +405,7 @@ def test_chip_top_runner(test : str):
             hdl_toplevel=top,
             test_module="chip_top_tb,",
             plusargs=plusargs,
-            waves=True,
+            waves=(test !="gdb"), #True, naps_add
             testcase=testcase,
             extra_env=extra_env
         )

@@ -52,6 +52,11 @@
 // `define PAD_OT_I2CSCL   35
 // `define PAD_OT_HIGH     36
 
+//JTAG
+`define PAD_JTAG_TCK 18
+`define PAD_JTAG_TMS 19
+`define PAD_JTAG_TDI 20
+`define PAD_JTAG_TDO 21
 
 
 `endif

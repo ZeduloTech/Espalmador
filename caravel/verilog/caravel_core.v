@@ -106,7 +106,14 @@ module caravel_core (
     output npor,
     
     // Start mode: 0 - normal mode, 1 - self sufficient mode, starts from user memory with DCO clock
-    input start_mode
+    input start_mode,
+
+    // JTAG : naps_add
+    input jtag_tck,
+    input jtag_tms,
+    input jtag_tdi,
+    output jtag_tdo
+
 );
 
     //------------------------------------------------------------
@@ -338,7 +345,13 @@ module caravel_core (
         .flash_io3_oeb(flash_io3_oeb_core),
         .flash_io3_di(flash_io3_di_core),
         .flash_io3_do(flash_io3_do_core),
-    
+
+        //JTAG : naps_add
+        .jtag_tck(jtag_tck),
+        .jtag_tms(jtag_tms),
+        .jtag_tdi(jtag_tdi),
+        .jtag_tdo(jtag_tdo),
+
         // Exported Wishbone Bus
         .mprj_wb_iena(mprj_iena_wb),
         .mprj_cyc_o(mprj_cyc_o_core),

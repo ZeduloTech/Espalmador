@@ -2,7 +2,7 @@ MAKEFILE_DIR := $(shell dirname $(realpath $(firstword $(MAKEFILE_LIST))))
 
 RUN_TAG ?= $(shell ls librelane/runs/ | tail -n 1)
 
-TOP = chip_top
+TOP = naxos
 
 SCL = gf180mcu_as_sc_mcu7t3v3
 SRAM = gf180mcu_ocd_ip_sram
@@ -163,3 +163,8 @@ copy-final: ## Copy final output files from the last run
 	md5sum final/gds/chip_top.gds > final/gds/naxos.gds.md5sum
 	gzip -fc9 final/gds/chip_top.gds > final/gds/naxos.gds.gz
 .PHONY: copy-final
+
+render-image: # Render an image from the final layout (after copy-final)
+	mkdir -p img/
+	PDK_ROOT=${PDK_ROOT} PDK=${PDK} python3 scripts/lay2img.py final/gds/${TOP}.gds.gz img/${TOP}.png --width 2048 --oversampling 4
+.PHONY: render-image

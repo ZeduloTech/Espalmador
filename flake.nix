@@ -47,7 +47,7 @@
         let
           pkgs = (self.legacyPackages.${system});
           callPackage = lib.callPackageWith pkgs;
-          
+
         cocotbext-uart = pkgs.python3Packages.buildPythonPackage rec {
           pname = "cocotbext-uart";
           version = "0.1.4";
@@ -62,6 +62,48 @@
             repo = "cocotbext-uart";
             rev = "3f8c2602367940110bdb8204d4d36d33a4e383a6";
             sha256 = "13dw8s6xgf92w79hx2i0c6yawyjx9flwgwgiswfcrvyraw3f5rd9";
+          };
+        };
+
+        cocotb-bus = pkgs.python3Packages.buildPythonPackage rec {
+          pname = "cocotb-bus";
+          version = "0.2.1-unstable";
+          format = "pyproject";
+          build-system = with pkgs.python3Packages; [
+            setuptools
+            setuptools-scm
+          ];
+          dontCheckRuntimeDeps = true;
+          doCheck = false;
+
+          # setuptools-scm needs a version when building outside a git checkout
+          SETUPTOOLS_SCM_PRETEND_VERSION = "0.2.1";
+
+          src = pkgs.fetchFromGitHub {
+            owner = "cocotb";
+            repo = "cocotb-bus";
+            rev = "master";
+            sha256 = "sha256-/k6ZL1crAjXl4ezIA9eeo/i9MoUUBsahP1N65Z//LTY=";
+          };
+        };
+
+        cocotbext-jtag = pkgs.python3Packages.buildPythonPackage rec {
+          pname = "cocotbext-jtag";
+          version = "0.4.0";
+          format = "pyproject";
+          build-system = with pkgs.python3Packages; [
+            setuptools
+          ];
+          dependencies = [
+            cocotb-bus
+          ];
+          dontCheckRuntimeDeps = true;
+
+          src = pkgs.fetchFromGitHub {
+            owner = "daxzio";
+            repo = "cocotbext-jtag";
+            rev = "v0.4.0";
+            sha256 = "sha256-AAABUimOZIgA5sUyDVCwnV9SsvvwUbE8GeE/oC0QNkU=";
           };
         };
         
@@ -87,7 +129,9 @@
               ps: with ps; [
                 # Verification
                 cocotb
-                cocotbext-uart
+                cocotb-bus
+                cocotbext-uart 
+                cocotbext-jtag
                 pytest
                 pytest-xdist
 

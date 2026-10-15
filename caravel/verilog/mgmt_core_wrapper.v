@@ -58,6 +58,12 @@ module mgmt_core_wrapper #(parameter LA_WIDTH = 64)(
     output          gpio_outenb_pad,	// Connect to oe_n on gpio pad
     output          gpio_inenb_pad,	// Connect to inp_dis on gpio pad
 
+//naps add: JTAG for VexRiscv EmbeddedRiscvJtagdebug
+    input wire jtag_tck,
+    input wire jtag_tms,
+    input wire jtag_tdi,
+    output wire jtag_tdo,
+
     // Logic analyzer signals
     input  [LA_WIDTH-1:0]  la_input,            // From user project to CPU
     output [LA_WIDTH-1:0]  la_output,           // From CPU to user project
@@ -234,7 +240,13 @@ module mgmt_core_wrapper #(parameter LA_WIDTH = 64)(
     	.debug_out(debug_out),
     	.debug_oeb(debug_oeb),
         
-        .cpu_reset_vector(cpu_reset_vector)
+        .cpu_reset_vector(cpu_reset_vector),
+         // JTAG
+        .jtag_tck(jtag_tck),
+        .jtag_tms(jtag_tms),
+        .jtag_tdi(jtag_tdi),
+        .jtag_tdo(jtag_tdo)
+
     );
 
 assign cpu_reset_vector = start_from_user ? 32'h30000000 : 32'h10000000;
