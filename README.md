@@ -19,12 +19,12 @@ OR just
 ```bash
 pytest -v chip_top_tb.py --test jtag
 ```
-the above est "jtag" is to perform basic verfication : IDCODE, DTMCS, DMI
+the above test "jtag" is to perform basic verfication : IDCODE, DTMCS, DMI
 
 ```bash
 pytest -v -s --log-cli-level=INFO chip_top_tb.py --test gdb
 ```
-the above test "gdb" is to perform openOCD+GDB renote-bitbanging
+the above test "gdb" is to perform openOCD+GDB remote-bitbanging
 
 ### Terminal 2
 start openocd
