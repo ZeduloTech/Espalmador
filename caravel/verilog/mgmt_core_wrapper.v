@@ -240,7 +240,7 @@ module mgmt_core_wrapper #(parameter LA_WIDTH = 64)(
     	.debug_out(debug_out),
     	.debug_oeb(debug_oeb),
         
-        .cpu_reset_vector(cpu_reset_vector),
+//        .cpu_reset_vector(cpu_reset_vector),
          // JTAG
         .jtag_tck(jtag_tck),
         .jtag_tms(jtag_tms),

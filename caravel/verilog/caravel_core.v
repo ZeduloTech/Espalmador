@@ -782,7 +782,7 @@ module caravel_core (
 	generate
 		for (i = 7; i < `MPRJ_IO_PADS; i = i + 1) begin
           gpio_defaults_block #(
-            .GPIO_CONFIG_INIT(`GPIO_MODE_MGMT_STD_INPUT_NOPULL)
+            .GPIO_CONFIG_INIT(`GPIO_MODE_MGMT_STD_BIDIRECTIONAL)
           ) gpio_defaults_block (
                 `ifdef USE_POWER_PINS
                 .VDD(VDD),
@@ -793,6 +793,10 @@ module caravel_core (
 		end
 	endgenerate
     
+        //naps_add
+        wire [`MPRJ_IO_PADS-1:0] gpio_mgmt_oeb; // [37:36],     [34:2],                 [1:0]
+        assign gpio_mgmt_oeb = {gpio_buf_mgmt_io_oeb_buf, {(`MPRJ_IO_PADS-5){1'b0}}, mgmt_io_oeb[1:0]};
+
 	generate
         for (i = 0; i < `MPRJ_IO_PADS; i = i + 1) begin
             gpio_control_block gpio_control (
@@ -814,7 +818,7 @@ module caravel_core (
 
                 .mgmt_gpio_in(mgmt_io_in[i]),
                 .mgmt_gpio_out(mgmt_io_out[i]),
-                .mgmt_gpio_oeb(mgmt_io_oeb[i]),
+                .mgmt_gpio_oeb(gpio_mgmt_oeb[i]),
 
                  // User-facing signals
                 .user_gpio_out(user_io_out[i]),

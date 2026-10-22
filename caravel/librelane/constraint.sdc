@@ -39,7 +39,7 @@ create_clock -name osc_clk0 -period $osc_period [get_pins {pll.ringosc0_clk_buf/
 create_clock -name osc_clk1 -period $osc_period [get_pins {pll.ringosc1_clk_buf/Y}] 
 
 ## Flash & WB generated clocks
-create_generated_clock -name flash_clk -source [get_pins flash_clk_buf/Y] -divide_by 4 [get_ports flash_clk_frame]
+create_generated_clock -name flash_clk -source [get_pins flash_clk_buf/Y] -divide_by 2 [get_ports flash_clk_frame]
 create_generated_clock -name user_wb_clk -source [get_pins user_wb_clk_buf/Y] -divide_by 1 [get_ports user_wb_clk_o]
 
 set_clock_uncertainty 1 [get_clocks {hk_serial_clk hk_serial_load}]
