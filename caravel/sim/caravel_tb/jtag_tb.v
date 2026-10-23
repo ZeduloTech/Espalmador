@@ -64,6 +64,9 @@ module jtag_tb;
         .analog_PAD(analog_pads)
     );
 
+    localparam FLASH_IO2_CIO = 11;
+    localparam FLASH_IO3_CIO = 12;
+
     spiflash #(
         .FILENAME({`HEX_PREFIX, "uart.hex"})
     ) spiflash (
@@ -72,8 +75,8 @@ module jtag_tb;
 
         .io0(bidir_pads[`PAD_FLASH_IO0]),
         .io1(bidir_pads[`PAD_FLASH_IO1]),
-        .io2(), // not used for now, will be added later 
-        .io3()
+        .io2(bidir_pads[FLASH_IO2_CIO]),  
+        .io3(bidir_pads[FLASH_IO3_CIO])
     );
 
 endmodule
