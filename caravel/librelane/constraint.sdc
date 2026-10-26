@@ -70,12 +70,15 @@ puts "\[INFO\]: Setting output WB delay to: $caravel_out_max_delay"
 puts "\[INFO\]: Setting input WB delay to: $caravel_in_max_delay"
 
 # Wishbone IO constraints
+set wb_in_max_delay [expr $clk_period * 0.55]
+puts "\[INFO\]: Setting input WB delay to: $wb_in_max_delay"
+
 set wb_out [get_ports [list user_wb_adr_o* user_wb_sel_o* user_wb_dat_o* user_wb_cyc_o user_wb_stb_o user_wb_we_o]]
 set wb_in [get_ports user_wb_*_i*]
 set_output_delay $caravel_out_min_delay -min -clock [get_clocks {user_wb_clk}] -reference [get_ports user_wb_clk_o] $wb_out
 set_output_delay $caravel_out_max_delay -max -clock [get_clocks {user_wb_clk}] -reference [get_ports user_wb_clk_o] $wb_out
 set_input_delay $caravel_in_min_delay -min -clock [get_clocks {user_wb_clk}] -reference [get_ports user_wb_clk_o] $wb_in
-set_input_delay $caravel_in_max_delay -max -clock [get_clocks {user_wb_clk}] -reference [get_ports user_wb_clk_o] $wb_in
+set_input_delay $wb_in_max_delay -max -clock [get_clocks {user_wb_clk}] -reference [get_ports user_wb_clk_o] $wb_in
 
 ## Flash IO constraints, flash clock period is 4x of system and strobed at falling edge
 set_output_delay -min [expr $clk_period * 0.3] -clock [get_clocks {flash_clk}] -reference [get_ports flash_clk_frame] [get_ports [list flash_csb* flash_io*_do flash_io*_*e]]
