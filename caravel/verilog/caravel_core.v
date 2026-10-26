@@ -100,7 +100,7 @@ module caravel_core (
     
     // Additional user signals
     output user_clock2,
-    input  user_irq_core,
+    input [2:0]  user_irq_core,
     
     // Power-on reset (active-low)
     output npor,
@@ -427,7 +427,7 @@ module caravel_core (
         .mprj_dat_o_core(mprj_dat_o_core),
         .mprj_ack_i_core(mprj_ack_i_core),
         .mprj_dat_i_core(mprj_dat_i_core),
-        .user_irq_core({1'b0, 1'b0, user_irq_core}),
+        .user_irq_core(user_irq_core),//({1'b0, 1'b0, user_irq_core})
         .user_irq_ena(user_irq_ena),
         .la_data_out_core(la_data_out_user),
         .la_data_out_mprj(la_data_out_mprj),

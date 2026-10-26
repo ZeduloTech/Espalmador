@@ -11,7 +11,7 @@
 
 #ifndef SRAM_BASE
 #define SRAM_BASE 0x00000000L
-#define SRAM_SIZE 0x00000800
+#define SRAM_SIZE 0x00002000
 #endif
 
 #ifndef FLASH_BASE

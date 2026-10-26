@@ -62,6 +62,7 @@ module chip_core #(
     wire usb_dp_oe;
     wire usb_dn_oe;
     wire usb_rx_en;
+    wire [2:0] usb_irq;
     
     // Ztimer
     wire ztimer_extpulse;
@@ -207,7 +208,7 @@ module chip_core #(
         .user_wb_dat_i(user_wb_dat_rd),
         .user_wb_ack_i(user_wb_ack),
 
-        .user_irq_core(1'b0),
+        .user_irq_core(usb_irq),
 
         // User IO stub
         .user_gpio_out({`CARAVEL_IO_PADS{1'b0}}),
@@ -267,6 +268,7 @@ module chip_core #(
 
         .usb_dp_oe_o      (usb_dp_oe),
         .usb_dn_oe_o      (usb_dn_oe),
+	.usb_interrupts   (usb_irq),
         .usb_dp_pullup_o  (bidir_pu [`PAD_USB_DP]),
         .usb_dn_pullup_o  (bidir_pu [`PAD_USB_DN]),
         .usb_diff_rx_en_o (usb_rx_en),

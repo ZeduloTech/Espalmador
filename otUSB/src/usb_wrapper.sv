@@ -22,6 +22,7 @@ module naxos_usb_wrapper  #(
 
     output                      usb_dp_oe_o,
     output                      usb_dn_oe_o,
+    output [2:0]                usb_interrupts,
     output                      usb_dp_pullup_o,
     output                      usb_dn_pullup_o,
     output                      usb_diff_rx_en_o,
@@ -112,8 +113,9 @@ module naxos_usb_wrapper  #(
     logic [31:0] usbdev_sw_mem_a_rdata;
 
     // Interrupts
-    logic usbdev_intr_pkt_received, usbdev_intr_pkt_sent;
-    logic usbdev_intr_powered, usbdev_intr_link_reset, usbdev_intr_frame;
+    logic usbdev_intr_pkt_received, usbdev_intr_pkt_sent, usbdev_intr_link_reset;
+
+    assign usb_interrupts = {usbdev_intr_link_reset, usbdev_intr_pkt_sent, usbdev_intr_pkt_received};
 
     (* keep, dont_touch *) usbdev u_usbdev (
         .clk_i                  (wb_clk_i), 
@@ -183,7 +185,7 @@ module naxos_usb_wrapper  #(
         // Interrupts
         .intr_pkt_received_o    (usbdev_intr_pkt_received),
         .intr_pkt_sent_o        (usbdev_intr_pkt_sent),
-        .intr_powered_o         (usbdev_intr_powered),
+        .intr_powered_o         (),
         .intr_disconnected_o    (),
         .intr_host_lost_o       (),
         .intr_link_reset_o      (usbdev_intr_link_reset),
@@ -197,24 +199,22 @@ module naxos_usb_wrapper  #(
         .intr_rx_crc_err_o      (),
         .intr_rx_pid_err_o      (),
         .intr_rx_bitstuff_err_o (),
-        .intr_frame_o           (usbdev_intr_frame),
+        .intr_frame_o           (),
         .intr_av_setup_empty_o  ()
     );
 
     // Wishbone Interfacing
-    wire cpu_req, is_signal, is_usb_reg, is_usb_buf;
-    reg wb_ack_usb, wb_ack;
+    wire cpu_req, is_usb_reg, is_usb_buf;
+    reg wb_ack;
     reg is_usb_buf_r_q; // registered: read request targeting USB_BUF region
     reg bus_re_sent;    // one-shot: suppresses bus_re after first pulse per WB transaction
     reg bus_we_sent;    // one-shot: suppresses bus_we after first pulse per WB transaction
-    reg [31:0] signal_reg;
     reg [31:0] usb_rdata_hold; // captured bus_o.bus_rdata for register reads
     reg [31:0] sw_rdata_hold;  // captured sw_rdata for SRAM reads
 
     //==========================================================================
     //  Memory Map
-    //  0x3000_000C                Signal register (interrupts)
-    //  0x3000_1000 – 0x3000_17FF  USB registers   (usbdev_reg_top)
+    //  0x3000_1000 – 0x3000_17FF  USB registers      (usbdev_reg_top)
     //  0x3000_1800 – 0x3000_1FFF  Packet-buffer SRAM (SW read/write port)
     //==========================================================================
     localparam USB_BASE     = 32'h3000_1000;
@@ -223,24 +223,15 @@ module naxos_usb_wrapper  #(
     localparam USB_END      = 32'h3000_1FFF;
 
     assign cpu_req     = wb_stb_i && wb_cyc_i && !wb_ack;
-    assign is_signal   = cpu_req && (wb_adr_i == 32'h3000_000C);
     assign is_usb_reg  = cpu_req && ((wb_adr_i >= USB_BASE)     && (wb_adr_i <= USB_REGS_END));
     assign is_usb_buf  = cpu_req && ((wb_adr_i >= USB_BUF_BASE) && (wb_adr_i <= USB_END));
 
     assign wb_dat_o =
-          (wb_adr_i == 32'h3000_000C)                              ? signal_reg
-        : (wb_adr_i >= USB_BUF_BASE && wb_adr_i <= USB_END)     ? sw_rdata_hold
+          (wb_adr_i >= USB_BUF_BASE && wb_adr_i <= USB_END)     ? sw_rdata_hold
         : (wb_adr_i >= USB_BASE     && wb_adr_i <= USB_REGS_END)? usb_rdata_hold
         : 32'h0;
 
     assign wb_ack_o = wb_ack;
-
-    //==========================================================================
-    // Signal register
-    //==========================================================================
-    always_ff @(posedge wb_clk_i) begin
-        signal_reg <= {27'b0, usbdev_intr_powered, usbdev_intr_link_reset, usbdev_intr_frame, usbdev_intr_pkt_sent, usbdev_intr_pkt_received};
-    end
 
     //==========================================================================
     // USB reg_top bus_i drive
@@ -316,14 +307,11 @@ module naxos_usb_wrapper  #(
     //==========================================================================
     always_ff @(posedge wb_clk_i or negedge rst_n) begin
         if (!rst_n) begin
-            wb_ack_usb <= 1'b0;
             wb_ack     <= 1'b0;
         end else begin
-            wb_ack_usb <= is_usb_reg
+            wb_ack <= is_usb_reg
                 | (is_usb_buf && wb_we_i)
                 | (is_usb_buf_r_q && usbdev_sw_mem_a_rvalid);
-
-            wb_ack <= wb_ack_usb | is_signal;
         end
     end
 

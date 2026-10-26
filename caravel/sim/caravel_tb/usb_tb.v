@@ -97,7 +97,7 @@ module usb_tb;
 
     initial begin
          //wait(checkbits == 1'b1);
-         #15000000;
+         #10_000_000;
          $display("Monitor: Test USB Failed (timeout)");
          $finish;
     end
@@ -182,14 +182,13 @@ module usb_tb;
         if (!RSTB) begin
             fw_loop_reached <= 1'b0;
         end else if (!fw_loop_reached &&
-                    uut.chip.i_chip_core.usb.wb_stb_i &&
-                    uut.chip.i_chip_core.usb.wb_cyc_i &&
-                    !uut.chip.i_chip_core.usb.wb_we_i &&
-                    uut.chip.i_chip_core.usb.wb_adr_i == 32'h3000000C) begin
+                    uut.chip.i_chip_core.usb.usbdev_bus_we &&
+                    uut.chip.i_chip_core.usb.usbdev_bus_addr == 12'h004 &&      // INTR_ENABLE
+                    (uut.chip.i_chip_core.usb.usbdev_bus_wdata & 32'h13) == 32'h13) begin
             fw_loop_reached <= 1'b1;
-            $display("[%0t] Firmware reached main polling loop - releasing USB host", $time);
+            $display("[%0t] Firmware finished init (INTR_ENABLE written) - releasing USB host", $time);
         end
-    end
+     end
   `else
     initial begin
         fw_loop_reached = 1'b0;
@@ -201,7 +200,7 @@ module usb_tb;
   `endif
 
     //debug wb rdata
-  `ifdef VERBOSE
+ // `ifdef VERBOSE
     always @(posedge clock) begin
         if (uut.chip.i_chip_core.usb.wb_stb_i && uut.chip.i_chip_core.usb.wb_cyc_i &&
             !uut.chip.i_chip_core.usb.wb_we_i && uut.chip.i_chip_core.usb.wb_ack_o) begin
@@ -211,7 +210,18 @@ module usb_tb;
                 uut.chip.i_chip_core.usb.wb_dat_o);
         end
      end
-  `endif
+
+     //debug wb wdata
+    always @(posedge clock) begin
+        if (uut.chip.i_chip_core.usb.wb_stb_i && uut.chip.i_chip_core.usb.wb_cyc_i &&
+            uut.chip.i_chip_core.usb.wb_we_i && uut.chip.i_chip_core.usb.wb_ack_o) begin
+            $display("[WB_WRITE_DATA %0t] adr=%08h -> dat_o=%08h",
+                $time,
+                uut.chip.i_chip_core.usb.wb_adr_i,
+                uut.chip.i_chip_core.usb.wb_dat_o);
+        end
+    end
+ // `endif
 
     //debug sram w/r
    `ifdef VERBOSE
