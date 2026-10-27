@@ -158,10 +158,6 @@ module mgmt_core_wrapper #(parameter LA_WIDTH = 64)(
     /* Implement the PicoSoC core */
 
     mgmt_core core (
-	`ifdef USE_POWER_PINS
-	    .VDD(VDD),	    /* 1.8V domain */
-	    .VSS(VSS),
-	`endif
     	.core_clk(core_clk),
     	.core_rstn(core_rstn),
 

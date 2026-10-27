@@ -2,7 +2,7 @@ MAKEFILE_DIR := $(shell dirname $(realpath $(firstword $(MAKEFILE_LIST))))
 
 RUN_TAG ?= $(shell ls librelane/runs/ | tail -n 1)
 
-TOP = naxos
+TOP = espalmador
 
 SCL = gf180mcu_as_sc_mcu7t3v3
 SRAM = gf180mcu_ocd_ip_sram
@@ -160,8 +160,8 @@ sim-view: ## View simulation waveforms in GTKWave
 copy-final: ## Copy final output files from the last run
 	rm -rf final/
 	cp -r librelane/runs/${RUN_TAG}/final/ final/
-	md5sum final/gds/chip_top.gds > final/gds/naxos.gds.md5sum
-	gzip -fc9 final/gds/chip_top.gds > final/gds/naxos.gds.gz
+	md5sum final/gds/chip_top.gds > final/gds/espalmador.gds.md5sum
+	gzip -fc9 final/gds/chip_top.gds > final/gds/espalmador.gds.gz
 .PHONY: copy-final
 
 render-image: # Render an image from the final layout (after copy-final)

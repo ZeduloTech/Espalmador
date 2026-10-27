@@ -44,7 +44,7 @@ module caravel_core(
   input[12:0] user_gpio_out,
   input[12:0] user_gpio_oeb,
   output user_clock2,
-  input user_irq_core,
+  input[2:0] user_irq_core,
   output npor,
   input start_mode,
   input jtag_tck,

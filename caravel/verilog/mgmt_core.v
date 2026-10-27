@@ -8509,10 +8509,6 @@ assign uart_rx_fifo_rdport_dat_r = storage_1_dat1;
 // Instance VexRiscv of VexRiscv Module.
 //------------------------------------------------------------------------------
 VexRiscv VexRiscv(
-`ifdef USE_POWER_PINS
-    .VDD(VDD),
-    .VSS(VSS),
-`endif
         // Inputs.
         .clk                           (sys_clk),
         .reset                         (((sys_rst | mgmtsoc_reset) | mgmtsoc_vexriscv_debug_reset)),
