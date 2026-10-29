@@ -1365,7 +1365,7 @@ reg           mgmtsoc_mmap_cs = 1'd0;
 wire          mgmtsoc_mmap_done;
 reg    [31:0] mgmtsoc_mmap_dummy = 32'd57005;
 reg           mgmtsoc_mmap_dummy_bits_re = 1'd0;
-reg     [7:0] mgmtsoc_mmap_dummy_bits_storage = 8'd16;
+reg     [7:0] mgmtsoc_mmap_dummy_bits_storage = 8'd24; // naps_add: 8'd16
 reg           mgmtsoc_mmap_request = 1'd0;
 wire          mgmtsoc_mmap_sink_first;
 wire          mgmtsoc_mmap_sink_last;
@@ -8108,7 +8108,7 @@ always @(posedge sys_clk) begin
         mgmtsoc_mmap_count <= 9'd256;
         mgmtsoc_mmap_clk_divisor_storage <= 10'd0;
         mgmtsoc_mmap_clk_divisor_re <= 1'd0;
-        mgmtsoc_mmap_dummy_bits_storage <= 8'd16;
+        mgmtsoc_mmap_dummy_bits_storage <= 8'd24; //naps_add: 8'd16
         mgmtsoc_mmap_dummy_bits_re <= 1'd0;
         mgmtsoc_master_cs_storage <= 1'd0;
         mgmtsoc_master_cs_re <= 1'd0;

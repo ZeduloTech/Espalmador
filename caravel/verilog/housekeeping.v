@@ -254,7 +254,7 @@ module housekeeping #(
     // Flatten GPIO config for output
     genvar i;
     generate
-	for (i = 0; i < `MPRJ_IO_PADS; i = i + 1) begin
+	for (i = 0; i < `MPRJ_IO_PADS; i = i + 1) begin : gpio_config
 	    assign gpio_configure_out[((i+1)*IO_CTRL_BITS)-1:i*IO_CTRL_BITS] = gpio_configure[i];
 	end
     endgenerate
@@ -803,7 +803,7 @@ module housekeeping #(
 
     /* These are disconnected, but apply a meaningful signal anyway */
     generate
-	for (i = 2; i < `MPRJ_IO_PADS-3; i = i + 1) begin
+	for (i = 2; i < `MPRJ_IO_PADS-3; i = i + 1) begin : disconnected_p
 	    assign mgmt_gpio_oeb[i] = ~gpio_configure[i][OE];
 	end
     endgenerate
@@ -990,229 +990,229 @@ module housekeeping #(
 			irq_1_inputsrc <= cdata[0];
 	    	    end
             	    8'h1d: begin
-			gpio_configure[0][12:8] <= cdata[4:0];
+			gpio_configure[0][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h1e: begin
 			gpio_configure[0][7:0] <= cdata;
 	    	    end
             	    8'h1f: begin
-			gpio_configure[1][12:8] <= cdata[4:0];
+			gpio_configure[1][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h20: begin
 			gpio_configure[1][7:0] <= cdata;
 	    	    end
             	    8'h21: begin
-			gpio_configure[2][12:8] <= cdata[4:0];
+			gpio_configure[2][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h22: begin
 			gpio_configure[2][7:0] <= cdata;
 	    	    end
             	    8'h23: begin
-			gpio_configure[3][12:8] <= cdata[4:0];
+			gpio_configure[3][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h24: begin
 			gpio_configure[3][7:0] <= cdata;
 	    	    end
             	    8'h25: begin
-			gpio_configure[4][12:8] <= cdata[4:0];
+			gpio_configure[4][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h26: begin
 			gpio_configure[4][7:0] <= cdata;
 	    	    end
             	    8'h27: begin
-			gpio_configure[5][12:8] <= cdata[4:0];
+			gpio_configure[5][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h28: begin
 			gpio_configure[5][7:0] <= cdata;
 	    	    end
             	    8'h29: begin
-			gpio_configure[6][12:8] <= cdata[4:0];
+			gpio_configure[6][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h2a: begin
 			gpio_configure[6][7:0] <= cdata;
 	    	    end
             	    8'h2b: begin
-			gpio_configure[7][12:8] <= cdata[4:0];
+			gpio_configure[7][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h2c: begin
 			gpio_configure[7][7:0] <= cdata;
 	    	    end
             	    8'h2d: begin
-			gpio_configure[8][12:8] <= cdata[4:0];
+			gpio_configure[8][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h2e: begin
 			gpio_configure[8][7:0] <= cdata;
 	    	    end
             	    8'h2f: begin
-			gpio_configure[9][12:8] <= cdata[4:0];
+			gpio_configure[9][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h30: begin
 			gpio_configure[9][7:0] <= cdata;
 	    	    end
             	    8'h31: begin
-			gpio_configure[10][12:8] <= cdata[4:0];
+			gpio_configure[10][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h32: begin
 			gpio_configure[10][7:0] <= cdata;
 	    	    end
             	    8'h33: begin
-			gpio_configure[11][12:8] <= cdata[4:0];
+			gpio_configure[11][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h34: begin
 			gpio_configure[11][7:0] <= cdata;
 	    	    end
             	    8'h35: begin
-			gpio_configure[12][12:8] <= cdata[4:0];
+			gpio_configure[12][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h36: begin
 			gpio_configure[12][7:0] <= cdata;
 	    	    end
             	    8'h37: begin
-			gpio_configure[13][12:8] <= cdata[4:0];
+			gpio_configure[13][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h38: begin
 			gpio_configure[13][7:0] <= cdata;
 	    	    end
             	    8'h39: begin
-			gpio_configure[14][12:8] <= cdata[4:0];
+			gpio_configure[14][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h3a: begin
 			gpio_configure[14][7:0] <= cdata;
 	    	    end
             	    8'h3b: begin
-			gpio_configure[15][12:8] <= cdata[4:0];
+			gpio_configure[15][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h3c: begin
 			gpio_configure[15][7:0] <= cdata;
 	    	    end
             	    8'h3d: begin
-			gpio_configure[16][12:8] <= cdata[4:0];
+			gpio_configure[16][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h3e: begin
 			gpio_configure[16][7:0] <= cdata;
 	    	    end
             	    8'h3f: begin
-			gpio_configure[17][12:8] <= cdata[4:0];
+			gpio_configure[17][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h40: begin
 			gpio_configure[17][7:0] <= cdata;
 	    	    end
             	    8'h41: begin
-			gpio_configure[18][12:8] <= cdata[4:0];
+			gpio_configure[18][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h42: begin
 			gpio_configure[18][7:0] <= cdata;
 	    	    end
             	    8'h43: begin
-			gpio_configure[19][12:8] <= cdata[4:0];
+			gpio_configure[19][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h44: begin
 			gpio_configure[19][7:0] <= cdata;
 	    	    end
             	    8'h45: begin
-			gpio_configure[20][12:8] <= cdata[4:0];
+			gpio_configure[20][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h46: begin
 			gpio_configure[20][7:0] <= cdata;
 	    	    end
             	    8'h47: begin
-			gpio_configure[21][12:8] <= cdata[4:0];
+			gpio_configure[21][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h48: begin
 			gpio_configure[21][7:0] <= cdata;
 	    	    end
             	    8'h49: begin
-			gpio_configure[22][12:8] <= cdata[4:0];
+			gpio_configure[22][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h4a: begin
 			gpio_configure[22][7:0] <= cdata;
 	    	    end
             	    8'h4b: begin
-			gpio_configure[23][12:8] <= cdata[4:0];
+			gpio_configure[23][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h4c: begin
 			gpio_configure[23][7:0] <= cdata;
 	    	    end
             	    8'h4d: begin
-			gpio_configure[24][12:8] <= cdata[4:0];
+			gpio_configure[24][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h4e: begin
 			gpio_configure[24][7:0] <= cdata;
 	    	    end
             	    8'h4f: begin
-			gpio_configure[25][12:8] <= cdata[4:0];
+			gpio_configure[25][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h50: begin
 			gpio_configure[25][7:0] <= cdata;
 	    	    end
             	    8'h51: begin
-			gpio_configure[26][12:8] <= cdata[4:0];
+			gpio_configure[26][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h52: begin
 			gpio_configure[26][7:0] <= cdata;
 	    	    end
             	    8'h53: begin
-			gpio_configure[27][12:8] <= cdata[4:0];
+			gpio_configure[27][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h54: begin
 			gpio_configure[27][7:0] <= cdata;
 	    	    end
             	    8'h55: begin
-			gpio_configure[28][12:8] <= cdata[4:0];
+			gpio_configure[28][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h56: begin
 			gpio_configure[28][7:0] <= cdata;
 	    	    end
             	    8'h57: begin
-			gpio_configure[29][12:8] <= cdata[4:0];
+			gpio_configure[29][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h58: begin
 			gpio_configure[29][7:0] <= cdata;
 	    	    end
             	    8'h59: begin
-			gpio_configure[30][12:8] <= cdata[4:0];
+			gpio_configure[30][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h5a: begin
 			gpio_configure[30][7:0] <= cdata;
 	    	    end
             	    8'h5b: begin
-			gpio_configure[31][12:8] <= cdata[4:0];
+			gpio_configure[31][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h5c: begin
 			gpio_configure[31][7:0] <= cdata;
 	    	    end
             	    8'h5d: begin
-			gpio_configure[32][12:8] <= cdata[4:0];
+			gpio_configure[32][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h5e: begin
 			gpio_configure[32][7:0] <= cdata;
 	    	    end
             	    8'h5f: begin
-			gpio_configure[33][12:8] <= cdata[4:0];
+			gpio_configure[33][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h60: begin
 			gpio_configure[33][7:0] <= cdata;
 	    	    end
             	    8'h61: begin
-			gpio_configure[34][12:8] <= cdata[4:0];
+			gpio_configure[34][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h62: begin
 			gpio_configure[34][7:0] <= cdata;
 	    	    end
             	    8'h63: begin
-			gpio_configure[35][12:8] <= cdata[4:0];
+			gpio_configure[35][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h64: begin
 			gpio_configure[35][7:0] <= cdata;
 	    	    end
             	    8'h65: begin
-			gpio_configure[36][12:8] <= cdata[4:0];
+			gpio_configure[36][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h66: begin
 			gpio_configure[36][7:0] <= cdata;
 	    	    end
             	    8'h67: begin
-			gpio_configure[37][12:8] <= cdata[4:0];
+			gpio_configure[37][IO_CTRL_BITS-1:8] <= cdata[0 +: IO_CTRL_BITS-8];  // naps_add: was [12:8], out of range for 10-bit config
 	    	    end
             	    8'h68: begin
 			gpio_configure[37][7:0] <= cdata;

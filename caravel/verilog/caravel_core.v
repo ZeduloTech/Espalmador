@@ -840,6 +840,9 @@ module caravel_core (
 	endgenerate
 
     // Power-on-reset circuit
+`ifdef FPGA
+    assign porb_prebuf = rstb;  // FPGA: POR comes from the board reset
+`else
     (* keep *) simple_por por_inst (
     `ifdef USE_POWER_PINS
         .VDD(VDD),
@@ -848,6 +851,7 @@ module caravel_core (
         .porb(porb_prebuf),
         .por(por)
     );
+`endif
     
     (* keep *)  gf180mcu_as_sc_mcu7t3v3__clkbuff_12 porb0_buf (
         .A(porb_prebuf),
