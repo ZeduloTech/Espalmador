@@ -50,6 +50,8 @@ module caravel_core(
   input jtag_tck,
   input jtag_tms,
   input jtag_tdi,
-  output jtag_tdo
+  output jtag_tdo,
+  output por_raw_n,
+  input bodpor_n
 );
 endmodule

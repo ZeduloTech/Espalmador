@@ -83,6 +83,9 @@ VERILOG_FILES:
 - dir::../ztimer/src/spi_device.sv
 - dir::../ztimer/src/ztimer.sv
 
+- dir::../brownout/verilog/aux_regs.v
+- dir::../brownout/verilog/brownout_wrapper.v
+- dir::../brownout/verilog/bod_aux_wrapper.v
  
 VERILOG_INCLUDE_DIRS: [ dir::../caravel/verilog/ ]
 
@@ -202,6 +205,10 @@ MAGIC_GDS_FLATGLOB:
 - "xdec16_*"
 - "xdec32_*"
 - "sa_*"
+# Brownout detector device cells
+- "nfet*"
+- "pfet*"
+- "ppolyf_u_high_Rs_resistor*"
 
 # Since we cannot meet the minimum density limit on Metal2,
 # ignore active metal on previous and subsequent layers

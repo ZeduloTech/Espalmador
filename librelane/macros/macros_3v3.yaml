@@ -178,6 +178,18 @@ MACROS:
         location: [640, 1665]
         orientation: N
 
+  brownout:
+    gds:
+      - dir::../brownout/bod_release_v/gds/brownout.gds
+    lef:
+      - dir::../brownout/bod_release_v/lef/brownout.lef
+    vh:
+      - dir::../brownout/verilog/brownout_bb.v
+    instances:
+      i_chip_core.u_bod.bod_wrapper.u_bod:
+        location: [3410, 1510]
+        orientation: N
+
 ## This is an alternative method compared to
 ## specifying the power connections in the RTL
 PDN_MACRO_CONNECTIONS:
@@ -186,3 +198,4 @@ PDN_MACRO_CONNECTIONS:
 - "i_chip_core.usb.sram_1 VDD VSS VDD VSS"
 - "i_chip_core.usb.sram_2 VDD VSS VDD VSS"
 - "i_chip_core.usb.sram_3 VDD VSS VDD VSS"
+- "i_chip_core.u_bod.bod_wrapper.u_bod VDD VSS VDD VSS"
