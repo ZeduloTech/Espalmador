@@ -53,6 +53,15 @@ module chip_core #(
     wire [31:0] user_wb_dat_wr;
     wire [31:0] user_wb_dat_rd;
     wire user_wb_ack;
+
+    // bod / usb
+    wire [31:0] usb_wb_dat_rd;
+    wire usb_wb_ack;
+    wire [31:0] aux_wb_dat_rd;
+    wire aux_wb_ack;
+    wire por_raw_n;
+    wire bodpor_n;
+    //wire aux_sel = (user_wb_adr[31:12] == 20'h30002);
     
     // Additional Caravel signals
     wire npor;
@@ -221,7 +230,11 @@ module chip_core #(
         .jtag_tck(bidir_in[`PAD_JTAG_TCK]),
         .jtag_tms(bidir_in[`PAD_JTAG_TMS]),
         .jtag_tdi(bidir_in[`PAD_JTAG_TDI]),
-        .jtag_tdo(bidir_out[`PAD_JTAG_TDO])
+        .jtag_tdo(bidir_out[`PAD_JTAG_TDO]),
+
+	//BOD
+	.por_raw_n(por_raw_n),
+	.bodpor_n(bodpor_n)
 
     );
     assign caravel_start_mode = 1'b0;
@@ -263,8 +276,8 @@ module chip_core #(
         .wb_dat_i(user_wb_dat_wr),
         .wb_we_i (user_wb_we),
         .wb_sel_i(user_wb_sel),
-        .wb_dat_o(user_wb_dat_rd),
-        .wb_ack_o(user_wb_ack),
+        .wb_dat_o(usb_wb_dat_rd),
+        .wb_ack_o(usb_wb_ack),
 
         .usb_dp_oe_o      (usb_dp_oe),
         .usb_dn_oe_o      (usb_dn_oe),
@@ -290,6 +303,31 @@ module chip_core #(
     assign bidir_ie[`PAD_USB_DIFF_TX] = 1'b0;
     assign bidir_oe[`PAD_USB_DIFF_TX] = 1'b1;
     
+    // Brownout detector
+    bod_aux_wrapper u_bod (
+    `ifdef USE_POWER_PINS
+       .VDD(VDD),
+       .VSS(VSS),
+    `endif
+       .user_wb_clk(user_wb_clk),
+       .user_wb_rst(user_wb_rst),
+       .user_wb_stb(user_wb_stb),
+       .user_wb_cyc(user_wb_cyc),
+       .user_wb_we(user_wb_we),
+       .user_wb_sel(user_wb_sel),
+       .user_wb_adr(user_wb_adr),
+       .user_wb_dat_wr(user_wb_dat_wr),
+       .aux_wb_dat_rd(aux_wb_dat_rd),
+       .aux_wb_ack(aux_wb_ack),
+
+       .por_raw_n(por_raw_n),
+       .bodpor_n(bodpor_n)
+    );   
+
+    // bod / usb
+    assign user_wb_dat_rd = usb_wb_dat_rd | aux_wb_dat_rd;
+    assign user_wb_ack = usb_wb_ack | aux_wb_ack;
+
     // Analog pad helpers, necessary for analog signals to be routed by OpenROAD
     apad_helper apad_helper_extpulse (
         .PAD(analog[`PADA_ZTIMER_EXTPULSE]),

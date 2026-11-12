@@ -112,7 +112,11 @@ module caravel_core (
     input jtag_tck,
     input jtag_tms,
     input jtag_tdi,
-    output jtag_tdo
+    output jtag_tdo,
+
+    // BOD
+    output por_raw_n,
+    input bodpor_n
 
 );
 
@@ -852,6 +856,9 @@ module caravel_core (
         .por(por)
     );
 `endif
+
+    // BOD
+    assign por_raw_n = porb_prebuf;
     
     (* keep *)  gf180mcu_as_sc_mcu7t3v3__clkbuff_12 porb0_buf (
         .A(porb_prebuf),
@@ -859,12 +866,12 @@ module caravel_core (
     );
     
     (* keep *)  gf180mcu_as_sc_mcu7t3v3__clkbuff_12 porb1_buf (
-        .A(porb_prebuf),
+        .A(bodpor_n),
         .Y(porb1)
     );
     
     (* keep *)  gf180mcu_as_sc_mcu7t3v3__clkbuff_12 porb2_buf (
-        .A(porb_prebuf),
+        .A(bodpor_n),
         .Y(porb2)
     );
     

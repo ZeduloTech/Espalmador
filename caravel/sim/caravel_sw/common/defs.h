@@ -156,7 +156,9 @@ extern uint32_t flashio_worker_end;
 // User Project Slaves (0x3000_0000)
 #define reg_mprj_slave (*(volatile uint32_t*)0x30000000)
 #define reg_wb_enable	  (*(volatile uint32_t*)0xf0003800)
-
+#define reg_aux_bod_ctrl (*(volatile uint32_t*)0x30002000) // bit0 = BOD enable
+#define reg_aux_rsvd0 (*(volatile uint32_t*)0x30002004) // reserved (ADC
+#define BOD_ENABLE	0x00000001
 
 // Debug reg DEBUG_ON
 #define reg_debug_1 (*(volatile uint32_t*)0x300FFFF8)

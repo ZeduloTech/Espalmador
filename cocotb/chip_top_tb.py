@@ -180,6 +180,8 @@ async def caravel_test(dut):
     cocotb.start_soon(uart_monitor(uart_sink))
     
     await RisingEdge(dut.test_success)
+    if os.getenv("TEST_NAME") == "caravel_bod":
+        await Timer(10, "us") # keep simulating to see final edges/ gtkwave
 
     uart = os.getenv("EXPECT_UART")
     if uart:
@@ -239,6 +241,11 @@ def test_chip_top_runner(test : str):
     else:
         sources.append(proj_path / "../src/chip_top.sv")
         sources.append(proj_path / "../src/chip_core.sv")
+
+        # BOD
+        sources.append(proj_path / "../brownout/verilog/bod_aux_wrapper.v")
+        sources.append(proj_path / "../brownout/verilog/brownout_wrapper.v")
+        sources.append(proj_path / "../brownout/verilog/aux_regs.v")
 
         sources += (proj_path / "../caravel/verilog/").glob("*.v")
         
@@ -316,6 +323,9 @@ def test_chip_top_runner(test : str):
         # USB model
         proj_path / "../otUSB/tb/usb_host.sv",
         proj_path / "../otUSB/tb/host_rx_pe.sv",
+
+	# BOD
+        proj_path / "../brownout/verilog/brownout.v",
  
         # XTAL IP model
         proj_path / "../ip/XTAL3P3/XTAL.v",

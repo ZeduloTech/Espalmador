@@ -5,6 +5,10 @@
 #include <defs.h>
 #include "usb.h"
 
+__attribute__((weak)) __typeof__(addr_pending) addr_pending;
+__attribute__((weak)) __typeof__(new_addr)     new_addr;
+#pragma weak usb_handle_packet
+
 void isr(void) __attribute__((section(".data")));
 void isr(void)
 {
