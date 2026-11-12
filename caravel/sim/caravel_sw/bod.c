@@ -23,5 +23,6 @@ void main()
     if ((reg_aux_bod_ctrl & BOD_ENABLE) == 0) while(1);
 
     reg_gpio_out = 1; // signal: armed 
+    (void) reg_gpio_out;
     while (1);
 }
