@@ -1,0 +1,75 @@
+** sch_path: /home/iappiah/brownout/xschem/schmitt_trigger.sch
+**.subckt schmitt_trigger VDD VSS V_ctrl Out
+*.iopin VDD
+*.iopin VSS
+*.ipin V_ctrl
+*.opin Out
+XM1 net3 V_ctrl VDD VDD pfet_03v3 L=0.35u W=2.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+XM2 net2 V_ctrl net3 VDD pfet_03v3 L=0.35u W=2.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+XM3 net2 V_ctrl net1 VSS nfet_03v3 L=0.5u W=1.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+XM4 net1 V_ctrl VSS VSS nfet_03v3 L=0.5u W=1.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+XM5 VSS net2 net3 VDD pfet_03v3 L=2.0u W=0.5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+XM6 VDD net2 net1 VSS nfet_03v3 L=2.0u W=0.5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+XM11 Out net2 VSS VSS nfet_03v3 L=0.35u W=2.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+XM12 Out net2 VDD VDD pfet_03v3 L=6u W=0.5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+**** begin user architecture code
+
+
+
+* Power Supplies & Input Voltage Source
+VVDD VDD 0 DC 3.3
+VVSS VSS 0 DC 0
+
+* 10ms ramp UP (0V -> 3.3V), followed by 10ms ramp DOWN (3.3V -> 0V)
+VVIN V_ctrl 0 PWL(0ms 0V  10ms 3.3V  20ms 0V)
+
+
+* GF180MCU PDK Includes
+.include $PDK_ROOT/$PDK/libs.tech/ngspice/design.ngspice
+.lib $PDK_ROOT/$PDK/libs.tech/ngspice/sm141064.ngspice typical
+
+.include $PDK_ROOT/$PDK/libs.ref/gf180mcu_as_sc_mcu7t3v3/spice/gf180mcu_as_sc_mcu7t3v3.spice
+
+.param
++ sw_stat_global = 0
++ sw_stat_mismatch = 0
++ mc_skew = 3
++ res_mc_skew = 3
++ cap_mc_skew = 3
++ fnoicor = 0
+
+.options temp = 25
+
+.control
+
+  * Run transient simulation across the 20ms triangular ramp
+  tran 10u 20m
+
+  * 1. Rising Threshold V_th+ (samples V_ctrl at the rising transition)
+  meas tran v_th_plus find v(V_ctrl) when v(Out)=1.65 rise=1
+
+  * 2. Falling Threshold V_th- (samples V_ctrl at the falling transition)
+  meas tran v_th_minus find v(V_ctrl) when v(Out)=1.65 fall=1
+
+  * 3. Compute Hysteresis Width
+  let v_hyst = v_th_plus - v_th_minus
+
+  print v_th_plus v_th_minus v_hyst
+
+  * 4. Plot closed VTC Hysteresis Loop cleanly
+  plot v(Out) vs v(V_ctrl) retraceplot
+
+.endc
+
+
+**** end user architecture code
+**.ends
+.end

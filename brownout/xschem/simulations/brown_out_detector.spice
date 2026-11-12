@@ -1,0 +1,73 @@
+** sch_path: /home/iappiah/brownout/xschem/brown_out_detector.sch
+**.subckt brown_out_detector VDD VSS V_ctrl
+*.iopin VDD
+*.iopin VSS
+*.opin V_ctrl
+XR1 V_bias VDD VDD ppolyf_u_1k r_width=1e-6 r_length=1000e-6
+XM1 V_ctrl V_bias VDD VDD pfet_03v3 L=0.35u W=2.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+XM2 V_ctrl V_bias VSS VSS nfet_03v3 L=10.0u W=2.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+XM3 net1 net1 VSS VSS nfet_03v3 L=0.5u W=1.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+XM4 V_bias V_bias net1 VSS nfet_03v3 L=0.5u W=1.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+**** begin user architecture code
+
+
+
+* Power Supplies
+VVDD VDD 0 DC 3.3
+VVSS VSS 0 DC 0
+
+* PDK Includes
+.include $PDK_ROOT/$PDK/libs.tech/ngspice/design.ngspice
+.lib $PDK_ROOT/$PDK/libs.tech/ngspice/sm141064.ngspice typical
+.lib $PDK_ROOT/$PDK/libs.tech/ngspice/sm141064.ngspice res_typical
+
+.include $PDK_ROOT/$PDK/libs.ref/gf180mcu_as_sc_mcu7t3v3/spice/gf180mcu_as_sc_mcu7t3v3.spice
+
+.param
++ sw_stat_global = 0
++ sw_stat_mismatch = 0
++ mc_skew = 3
++ res_mc_skew = 3
++ cap_mc_skew = 3
++ fnoicor = 0
+
+.options temp=25
+
+.control
+
+* Sweep VVDD to 3.5V so 3.3V is inside the dataset
+  dc VVDD 0 3.5 0.005
+
+
+* Define supply current vector
+  let i_dd = -i(vvdd)
+
+  * Measurements
+* Trip voltage (VDD where V_ctrl reaches VDD/2)
+  meas dc v_trip when v(V_ctrl)=1.65
+
+* Stack bias voltage at 3.3V supply
+  meas dc v_bias_3v3 find v(V_bias) at=3.3
+
+* Output voltage level at 3.3V supply
+  meas dc v_ctrl_3v3 find v(V_ctrl) at=3.3
+
+* Static supply current at 3.3V supply
+  meas dc i_quiescent find i_dd at=3.3
+
+* Print results to terminal
+  print v_trip v_bias_3v3 v_ctrl_3v3 i_quiescent
+
+* Plot curves
+  plot v(V_ctrl) v(vdd) v(V_bias)
+  plot i_dd
+.endc
+
+
+**** end user architecture code
+**.ends
+.end

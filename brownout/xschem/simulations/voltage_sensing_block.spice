@@ -1,0 +1,57 @@
+** sch_path: /home/iappiah/Zedulo_Projects/BOD/xschem/voltage_sensing_block.sch
+**.subckt voltage_sensing_block VDD VSS V_ctrl
+*.iopin VDD
+*.iopin VSS
+*.opin V_ctrl
+XR1 net1 VDD VDD ppolyf_u_1k r_width=1e-6 r_length=1000e-6
+XM1 V_ctrl net1 VDD VDD pfet_03v3 L=0.35u W=2.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+XM2 V_ctrl net1 VSS VSS nfet_03v3 L=10.0u W=0.5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+XM3 net2 net2 VSS VSS nfet_03v3 L=0.5u W=1.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+XM4 net1 net1 net2 VSS nfet_03v3 L=0.5u W=1.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+**** begin user architecture code
+
+
+
+* PWL Power Supply: Ramps 0V->3.3V in 1ms, Dips to 2.0V at 5ms, Recovers at 7ms
+VVDD VDD 0 PWL(0ms 0V 1ms 3.3V 5ms 3.3V 5.1ms 2.0V 6.9ms 2.0V 7.0ms 3.3V 10ms 3.3V)
+VVSS VSS 0 DC 0
+
+.include $PDK_ROOT/$PDK/libs.tech/ngspice/design.ngspice
+.lib $PDK_ROOT/$PDK/libs.tech/ngspice/sm141064.ngspice typical
+.lib $PDK_ROOT/$PDK/libs.tech/ngspice/sm141064.ngspice res_typical
+
+.param
++ sw_stat_global = 0
++ sw_stat_mismatch = 0
++ mc_skew = 3
++ res_mc_skew = 3
++ cap_mc_skew = 3
++ fnoicor = 0
+
+.options temp=25
+
+.control
+
+  tran 10us 10ms
+
+  * Measure detection delay when VDD drops below 2.55V
+  meas tran t_dip_start when v(vdd)=2.55 fall=1
+
+  meas tran t_ctrl_low when v(v_ctrl)=1.65 fall=1
+
+  let t_delay = t_ctrl_low - t_dip_start
+
+  print t_delay
+
+  * Plot dynamic response
+  plot v(vdd) v(v_ctrl) v(net1)
+.endc
+
+
+**** end user architecture code
+**.ends
+.end

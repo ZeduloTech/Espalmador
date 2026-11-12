@@ -1,0 +1,73 @@
+* Extracted by KLayout with GF180MCU LVS runset on : 06/11/2026 11:19
+
+* cell brownout
+* pin Out
+* pin VDD
+* pin VSS
+* pin V_bias
+* pin V_ctrl
+* pin bod_rst
+.SUBCKT brownout Out VDD VSS V_bias V_ctrl bod_rst
+* cell instance $17 m0 *1 28.46,4.62
+X$17 VSS Out bod_rst VDD VDD VSS gf180mcu_as_sc_mcu7t3v3__clkbuff_12
+* device instance $1 r0 *1 51.475,6.55 nfet_03v3
+M$1 VSS Out VSS VSS nfet_03v3 L=10U W=10U AS=4.4P AD=4.4P PS=20.88U PD=20.88U
+* device instance $2 m45 *1 32.725,10.655 pfet_03v3
+M$2 VSS V_ctrl Out VDD pfet_03v3 L=0.35U W=0.5U AS=0.22P AD=0.22P PS=1.88U
++ PD=1.88U
+* device instance $3 r0 *1 29.655,10.91 nfet_03v3
+M$3 Out \$6 VSS VSS nfet_03v3 L=0.35U W=2U AS=0.88P AD=0.88P PS=4.88U PD=4.88U
+* device instance $4 r0 *1 31.905,7.235 pfet_03v3
+M$4 Out \$6 VDD VDD pfet_03v3 L=6U W=0.5U AS=0.22P AD=0.22P PS=1.88U PD=1.88U
+* device instance $5 m90 *1 24.315,6.935 nfet_03v3
+M$5 \$5 \$6 VDD VSS nfet_03v3 L=2U W=0.5U AS=0.22P AD=0.22P PS=1.88U PD=1.88U
+* device instance $6 m90 *1 25.035,11.46 pfet_03v3
+M$6 \$14 \$6 VSS VDD pfet_03v3 L=2U W=0.5U AS=0.22P AD=0.22P PS=1.88U PD=1.88U
+* device instance $45 m45 *1 55.415,27.475 ppolyf_u_1k
+R$45 V_bias VDD VSS 1000000 ppolyf_u_1k L=1000U W=1U
+* device instance $47 m90 *1 21.17,8.365 nfet_03v3
+M$47 \$5 V_ctrl VSS VSS nfet_03v3 L=0.5U W=1U AS=0.44P AD=0.44P PS=2.88U
++ PD=2.88U
+* device instance $48 r180 *1 21.17,10.225 nfet_03v3
+M$48 \$6 V_ctrl \$5 VSS nfet_03v3 L=0.5U W=1U AS=0.44P AD=0.44P PS=2.88U
++ PD=2.88U
+* device instance $49 r0 *1 2.455,8.28 nfet_03v3
+M$49 \$10 \$10 VSS VSS nfet_03v3 L=0.5U W=1U AS=0.44P AD=0.44P PS=2.88U PD=2.88U
+* device instance $50 r0 *1 2.455,10.62 nfet_03v3
+M$50 \$10 V_bias V_bias VSS nfet_03v3 L=0.5U W=1U AS=0.44P AD=0.44P PS=2.88U
++ PD=2.88U
+* device instance $51 r0 *1 10.75,10.925 nfet_03v3
+M$51 V_ctrl V_bias VSS VSS nfet_03v3 L=10U W=2U AS=0.88P AD=0.88P PS=4.88U
++ PD=4.88U
+* device instance $52 r0 *1 5.925,7.93 pfet_03v3
+M$52 V_ctrl V_bias VDD VDD pfet_03v3 L=0.35U W=2U AS=0.88P AD=0.88P PS=4.88U
++ PD=4.88U
+* device instance $53 r0 *1 18.995,7.865 pfet_03v3
+M$53 VDD V_ctrl \$14 VDD pfet_03v3 L=0.35U W=2U AS=0.88P AD=0.88P PS=4.88U
++ PD=4.88U
+* device instance $54 r0 *1 18.995,10.725 pfet_03v3
+M$54 \$6 V_ctrl \$14 VDD pfet_03v3 L=0.35U W=2U AS=0.88P AD=0.88P PS=4.88U
++ PD=4.88U
+.ENDS brownout
+
+* cell gf180mcu_as_sc_mcu7t3v3__clkbuff_12
+* pin VSS
+* pin A
+* pin Y
+* pin VDD
+* pin 
+* pin SUB
+.SUBCKT gf180mcu_as_sc_mcu7t3v3__clkbuff_12 VSS A Y VDD \$7 SUB
+* device instance $1 r0 *1 0.72,2.89 pfet_03v3
+M$1 \$3 A VDD \$7 pfet_03v3 L=0.28U W=5.52U AS=1.6836P AD=1.4352P PS=9.34U
++ PD=7.6U
+* device instance $5 r0 *1 3.92,2.89 pfet_03v3
+M$5 Y \$3 VDD \$7 pfet_03v3 L=0.28U W=16.56U AS=4.31595P AD=5.31645P PS=22.815U
++ PD=25.645U
+* device instance $17 r0 *1 0.72,0.7 nfet_03v3
+M$17 \$3 A VSS SUB nfet_03v3 L=0.28U W=2.88U AS=0.8784P AD=0.7488P PS=6.04U
++ PD=4.96U
+* device instance $21 r0 *1 3.92,0.7 nfet_03v3
+M$21 Y \$3 VSS SUB nfet_03v3 L=0.28U W=8.64U AS=2.2518P AD=2.7738P PS=14.895U
++ PD=17.065U
+.ENDS gf180mcu_as_sc_mcu7t3v3__clkbuff_12

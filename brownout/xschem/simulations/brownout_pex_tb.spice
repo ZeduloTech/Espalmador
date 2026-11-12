@@ -1,0 +1,66 @@
+** sch_path: /home/iappiah/brownout/xschem/brownout_pex_tb.sch
+**.subckt brownout_pex_tb VDD VSS bod_rst Out V_ctrl V_bias
+*.iopin VDD
+*.iopin VSS
+*.opin bod_rst
+*.opin Out
+*.opin V_ctrl
+*.opin V_bias
+x1 VDD VSS V_bias V_ctrl bod_rst Out brownout
+**** begin user architecture code
+
+
+
+* Power Supplies & PWL Source (10 ns drop from 3.3V to 1.8V at t=100ns)
+VVDD VDD 0 PWL(0 3.3V 100n 3.3V 100.1n 0.6V 120.1n 0.6V 120.2n 3.3V 400n 3.3V)
+VVSS VSS 0 DC 0
+
+* GF180MCU PDK Includes
+.include $PDK_ROOT/$PDK/libs.tech/ngspice/design.ngspice
+.lib $PDK_ROOT/$PDK/libs.tech/ngspice/sm141064.ngspice typical
+.lib $PDK_ROOT/$PDK/libs.tech/ngspice/sm141064.ngspice res_typical
+.include $PDK_ROOT/$PDK/libs.ref/gf180mcu_as_sc_mcu7t3v3/spice/gf180mcu_as_sc_mcu7t3v3.spice
+
+.options temp = 25
+
+.tran 0.1n 400n
+
+.control
+  run
+
+  * 1. MINIMUM VOLTAGES (DURING BROWNOUT GLITCH)
+  meas tran v_reset_min min v(bod_rst) from=90n to=400n
+  meas tran v_ctrl_min  min v(V_ctrl) from=90n to=400n
+
+  * Timestamp when VDD drops below V_trip (2.77 V)
+  meas tran t_vdd_drop WHEN v(VDD)=2.77 fall=1 from=90n to=400n
+
+  * Timestamp when RESET falls active-LOW through 1.65 V
+  meas tran t_assert WHEN v(bod_rst)=1.65 fall=1 from=90n to=400n
+
+  * Timestamp when VDD recovers back above V_trip (2.77 V)
+  meas tran t_vdd_recover WHEN v(VDD)=2.77 rise=1 from=100n to=400n
+
+  * Timestamp when RESET releases back HIGH through 1.65 V
+  meas tran t_end WHEN v(bod_rst)=1.65 rise=1 from=100n to=400n
+
+  let reaction_delay = t_assert - t_vdd_drop
+  let release_delay  = t_end - t_vdd_recover
+  let pulse_width    = t_end - t_assert
+
+  print v_reset_min v_ctrl_min
+  print t_vdd_drop t_assert reaction_delay
+  print t_vdd_recover t_end release_delay
+  print pulse_width
+
+  plot v(VDD) v(bod_rst) v(V_ctrl)
+.endc
+
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  brownout.sym # of pins=6
+** sym_path: /home/iappiah/brownout/xschem/brownout.sym
+.include brownout_pex.spice
+.end
