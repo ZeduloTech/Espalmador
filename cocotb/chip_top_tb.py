@@ -243,7 +243,6 @@ def test_chip_top_runner(test : str):
         sources.append(proj_path / "../src/chip_core.sv")
 
         # BOD
-        sources.append(proj_path / "../brownout/verilog/bod_aux_wrapper.v")
         sources.append(proj_path / "../brownout/verilog/brownout_wrapper.v")
         sources.append(proj_path / "../brownout/verilog/aux_regs.v")
 

@@ -115,8 +115,7 @@ module caravel_core (
     output jtag_tdo,
 
     // BOD
-    output por_raw_n,
-    input bodpor_n
+    input bod_enable // BOD_CTRL[0] from aux_regs (firmware
 
 );
 
@@ -857,21 +856,40 @@ module caravel_core (
     );
 `endif
 
-    // BOD
-    assign por_raw_n = porb_prebuf;
-    
+    // Brownout detector : naps
+    /* Sits between the POR cell, so a brownout acts as a full 
+    *  Caravel POR.
+    *  enable_reg inside the wrapper is cleared by the RAW POR only
+    *  (porb_prebuf), never by porb_bod, 
+    *  or a brownout would clear its own enable.
+    */
+
+    wire porb_bod; // POR+BOD
+
+    brownout_wrapper bod (
+    `ifdef USE_POWER_PINS
+	.VDD(VDD),
+	.VSS(VSS),
+    `endif
+	.clk(caravel_clk),
+	.por_reset(porb_prebuf),
+	.enable(bod_enable),
+	.bodpor_reset(porb_bod)
+    );
+
+
     (* keep *)  gf180mcu_as_sc_mcu7t3v3__clkbuff_12 porb0_buf (
-        .A(porb_prebuf),
+        .A(porb_bod),
         .Y(porb0)
     );
     
     (* keep *)  gf180mcu_as_sc_mcu7t3v3__clkbuff_12 porb1_buf (
-        .A(bodpor_n),
+        .A(porb_bod),
         .Y(porb1)
     );
     
     (* keep *)  gf180mcu_as_sc_mcu7t3v3__clkbuff_12 porb2_buf (
-        .A(bodpor_n),
+        .A(porb_bod),
         .Y(porb2)
     );
     

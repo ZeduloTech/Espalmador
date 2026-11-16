@@ -180,7 +180,11 @@ MACRO caravel_core
     END
     PORT
       LAYER Metal4 ;
-        RECT 2826.330 3.440 2828.830 988.320 ;
+        RECT 2826.330 3.440 2828.830 691.440 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 2826.330 723.325 2828.830 988.320 ;
     END
     PORT
       LAYER Metal4 ;
@@ -267,8 +271,20 @@ MACRO caravel_core
         RECT 2620.830 3.440 2623.330 988.320 ;
     END
     PORT
+      LAYER Metal5 ;
+        RECT 0.080 703.190 2616.200 705.690 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 2707.455 703.190 2948.880 705.690 ;
+    END
+    PORT
       LAYER Metal4 ;
         RECT 2603.095 689.620 2604.345 752.940 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 2754.295 689.620 2755.545 752.940 ;
     END
   END VDD
   PIN VSS
@@ -440,7 +456,11 @@ MACRO caravel_core
     END
     PORT
       LAYER Metal4 ;
-        RECT 2767.830 3.440 2770.330 988.320 ;
+        RECT 2767.830 3.440 2770.330 691.440 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 2767.830 723.325 2770.330 988.320 ;
     END
     PORT
       LAYER Metal4 ;
@@ -519,6 +539,18 @@ MACRO caravel_core
         RECT 2632.330 3.440 2634.830 988.320 ;
     END
     PORT
+      LAYER Metal5 ;
+        RECT 0.080 710.690 2505.300 713.190 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 2578.140 710.690 2616.200 713.190 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 2707.455 710.690 2948.880 713.190 ;
+    END
+    PORT
       LAYER Metal4 ;
         RECT 2604.775 689.620 2606.025 752.940 ;
     END
@@ -526,17 +558,21 @@ MACRO caravel_core
       LAYER Metal4 ;
         RECT 2886.950 66.340 2889.450 600.060 ;
     END
+    PORT
+      LAYER Metal4 ;
+        RECT 2755.975 689.620 2757.225 752.940 ;
+    END
   END VSS
-  PIN bodpor_n
+  PIN bod_enable
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 4.704000 ;
-    ANTENNADIFFAREA 0.877000 ;
+    ANTENNAGATEAREA 0.666400 ;
+    ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2869.160 988.880 2870.280 990.000 ;
+        RECT 2859.080 988.880 2860.200 990.000 ;
     END
-  END bodpor_n
+  END bod_enable
   PIN caravel_io_ie[0]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
@@ -668,7 +704,7 @@ MACRO caravel_core
     DIRECTION INPUT ;
     USE SIGNAL ;
     ANTENNAGATEAREA 2.430400 ;
-    ANTENNADIFFAREA 0.877000 ;
+    ANTENNADIFFAREA 1.315500 ;
     PORT
       LAYER Metal2 ;
         RECT 2192.120 0.000 2193.240 1.120 ;
@@ -678,7 +714,7 @@ MACRO caravel_core
     DIRECTION INPUT ;
     USE SIGNAL ;
     ANTENNAGATEAREA 2.430400 ;
-    ANTENNADIFFAREA 1.315500 ;
+    ANTENNADIFFAREA 0.877000 ;
     PORT
       LAYER Metal2 ;
         RECT 2393.720 0.000 2394.840 1.120 ;
@@ -757,8 +793,8 @@ MACRO caravel_core
   PIN caravel_io_in[7]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 3.528000 ;
-    ANTENNADIFFAREA 0.877000 ;
+    ANTENNAGATEAREA 2.665600 ;
+    ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
         RECT 1587.320 0.000 1588.440 1.120 ;
@@ -1490,7 +1526,7 @@ MACRO caravel_core
     DIRECTION INPUT ;
     USE SIGNAL ;
     ANTENNAGATEAREA 1.999200 ;
-    ANTENNADIFFAREA 0.438500 ;
+    ANTENNADIFFAREA 0.877000 ;
     PORT
       LAYER Metal2 ;
         RECT 100.520 0.000 101.640 1.120 ;
@@ -1688,18 +1724,9 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2111.480 988.880 2112.600 990.000 ;
+        RECT 2119.880 988.880 2121.000 990.000 ;
     END
   END npor
-  PIN por_raw_n
-    DIRECTION OUTPUT ;
-    USE SIGNAL ;
-    ANTENNADIFFAREA 9.936500 ;
-    PORT
-      LAYER Metal2 ;
-        RECT 2850.680 988.880 2851.800 990.000 ;
-    END
-  END por_raw_n
   PIN rstb
     DIRECTION INPUT ;
     USE SIGNAL ;
@@ -1726,7 +1753,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2093.000 988.880 2094.120 990.000 ;
+        RECT 2101.400 988.880 2102.520 990.000 ;
     END
   END user_clock2
   PIN user_gpio_in[0]
@@ -1735,7 +1762,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2129.960 988.880 2131.080 990.000 ;
+        RECT 2138.360 988.880 2139.480 990.000 ;
     END
   END user_gpio_in[0]
   PIN user_gpio_in[10]
@@ -1744,7 +1771,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2684.360 988.880 2685.480 990.000 ;
+        RECT 2692.760 988.880 2693.880 990.000 ;
     END
   END user_gpio_in[10]
   PIN user_gpio_in[11]
@@ -1753,7 +1780,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2739.800 988.880 2740.920 990.000 ;
+        RECT 2748.200 988.880 2749.320 990.000 ;
     END
   END user_gpio_in[11]
   PIN user_gpio_in[12]
@@ -1762,7 +1789,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2795.240 988.880 2796.360 990.000 ;
+        RECT 2803.640 988.880 2804.760 990.000 ;
     END
   END user_gpio_in[12]
   PIN user_gpio_in[1]
@@ -1771,7 +1798,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2185.400 988.880 2186.520 990.000 ;
+        RECT 2193.800 988.880 2194.920 990.000 ;
     END
   END user_gpio_in[1]
   PIN user_gpio_in[2]
@@ -1780,7 +1807,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2240.840 988.880 2241.960 990.000 ;
+        RECT 2249.240 988.880 2250.360 990.000 ;
     END
   END user_gpio_in[2]
   PIN user_gpio_in[3]
@@ -1789,7 +1816,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2296.280 988.880 2297.400 990.000 ;
+        RECT 2304.680 988.880 2305.800 990.000 ;
     END
   END user_gpio_in[3]
   PIN user_gpio_in[4]
@@ -1798,7 +1825,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2351.720 988.880 2352.840 990.000 ;
+        RECT 2360.120 988.880 2361.240 990.000 ;
     END
   END user_gpio_in[4]
   PIN user_gpio_in[5]
@@ -1807,7 +1834,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2407.160 988.880 2408.280 990.000 ;
+        RECT 2415.560 988.880 2416.680 990.000 ;
     END
   END user_gpio_in[5]
   PIN user_gpio_in[6]
@@ -1816,7 +1843,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2462.600 988.880 2463.720 990.000 ;
+        RECT 2471.000 988.880 2472.120 990.000 ;
     END
   END user_gpio_in[6]
   PIN user_gpio_in[7]
@@ -1825,7 +1852,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2518.040 988.880 2519.160 990.000 ;
+        RECT 2526.440 988.880 2527.560 990.000 ;
     END
   END user_gpio_in[7]
   PIN user_gpio_in[8]
@@ -1834,7 +1861,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2573.480 988.880 2574.600 990.000 ;
+        RECT 2581.880 988.880 2583.000 990.000 ;
     END
   END user_gpio_in[8]
   PIN user_gpio_in[9]
@@ -1843,7 +1870,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2628.920 988.880 2630.040 990.000 ;
+        RECT 2637.320 988.880 2638.440 990.000 ;
     END
   END user_gpio_in[9]
   PIN user_gpio_oeb[0]
@@ -1853,7 +1880,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2148.440 988.880 2149.560 990.000 ;
+        RECT 2156.840 988.880 2157.960 990.000 ;
     END
   END user_gpio_oeb[0]
   PIN user_gpio_oeb[10]
@@ -1863,7 +1890,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2702.840 988.880 2703.960 990.000 ;
+        RECT 2711.240 988.880 2712.360 990.000 ;
     END
   END user_gpio_oeb[10]
   PIN user_gpio_oeb[11]
@@ -1873,7 +1900,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2758.280 988.880 2759.400 990.000 ;
+        RECT 2766.680 988.880 2767.800 990.000 ;
     END
   END user_gpio_oeb[11]
   PIN user_gpio_oeb[12]
@@ -1883,7 +1910,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2813.720 988.880 2814.840 990.000 ;
+        RECT 2822.120 988.880 2823.240 990.000 ;
     END
   END user_gpio_oeb[12]
   PIN user_gpio_oeb[1]
@@ -1893,7 +1920,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2203.880 988.880 2205.000 990.000 ;
+        RECT 2212.280 988.880 2213.400 990.000 ;
     END
   END user_gpio_oeb[1]
   PIN user_gpio_oeb[2]
@@ -1903,7 +1930,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2259.320 988.880 2260.440 990.000 ;
+        RECT 2267.720 988.880 2268.840 990.000 ;
     END
   END user_gpio_oeb[2]
   PIN user_gpio_oeb[3]
@@ -1913,7 +1940,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2314.760 988.880 2315.880 990.000 ;
+        RECT 2323.160 988.880 2324.280 990.000 ;
     END
   END user_gpio_oeb[3]
   PIN user_gpio_oeb[4]
@@ -1923,7 +1950,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2370.200 988.880 2371.320 990.000 ;
+        RECT 2378.600 988.880 2379.720 990.000 ;
     END
   END user_gpio_oeb[4]
   PIN user_gpio_oeb[5]
@@ -1933,7 +1960,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2425.640 988.880 2426.760 990.000 ;
+        RECT 2434.040 988.880 2435.160 990.000 ;
     END
   END user_gpio_oeb[5]
   PIN user_gpio_oeb[6]
@@ -1943,7 +1970,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2481.080 988.880 2482.200 990.000 ;
+        RECT 2489.480 988.880 2490.600 990.000 ;
     END
   END user_gpio_oeb[6]
   PIN user_gpio_oeb[7]
@@ -1953,7 +1980,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2536.520 988.880 2537.640 990.000 ;
+        RECT 2544.920 988.880 2546.040 990.000 ;
     END
   END user_gpio_oeb[7]
   PIN user_gpio_oeb[8]
@@ -1963,7 +1990,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2591.960 988.880 2593.080 990.000 ;
+        RECT 2600.360 988.880 2601.480 990.000 ;
     END
   END user_gpio_oeb[8]
   PIN user_gpio_oeb[9]
@@ -1973,7 +2000,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2647.400 988.880 2648.520 990.000 ;
+        RECT 2655.800 988.880 2656.920 990.000 ;
     END
   END user_gpio_oeb[9]
   PIN user_gpio_out[0]
@@ -1983,7 +2010,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2166.920 988.880 2168.040 990.000 ;
+        RECT 2175.320 988.880 2176.440 990.000 ;
     END
   END user_gpio_out[0]
   PIN user_gpio_out[10]
@@ -1993,7 +2020,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2721.320 988.880 2722.440 990.000 ;
+        RECT 2729.720 988.880 2730.840 990.000 ;
     END
   END user_gpio_out[10]
   PIN user_gpio_out[11]
@@ -2003,7 +2030,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2776.760 988.880 2777.880 990.000 ;
+        RECT 2785.160 988.880 2786.280 990.000 ;
     END
   END user_gpio_out[11]
   PIN user_gpio_out[12]
@@ -2013,7 +2040,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2832.200 988.880 2833.320 990.000 ;
+        RECT 2840.600 988.880 2841.720 990.000 ;
     END
   END user_gpio_out[12]
   PIN user_gpio_out[1]
@@ -2023,7 +2050,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2222.360 988.880 2223.480 990.000 ;
+        RECT 2230.760 988.880 2231.880 990.000 ;
     END
   END user_gpio_out[1]
   PIN user_gpio_out[2]
@@ -2033,7 +2060,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2277.800 988.880 2278.920 990.000 ;
+        RECT 2286.200 988.880 2287.320 990.000 ;
     END
   END user_gpio_out[2]
   PIN user_gpio_out[3]
@@ -2043,7 +2070,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2333.240 988.880 2334.360 990.000 ;
+        RECT 2341.640 988.880 2342.760 990.000 ;
     END
   END user_gpio_out[3]
   PIN user_gpio_out[4]
@@ -2053,7 +2080,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2388.680 988.880 2389.800 990.000 ;
+        RECT 2397.080 988.880 2398.200 990.000 ;
     END
   END user_gpio_out[4]
   PIN user_gpio_out[5]
@@ -2063,7 +2090,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2444.120 988.880 2445.240 990.000 ;
+        RECT 2452.520 988.880 2453.640 990.000 ;
     END
   END user_gpio_out[5]
   PIN user_gpio_out[6]
@@ -2073,7 +2100,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2499.560 988.880 2500.680 990.000 ;
+        RECT 2507.960 988.880 2509.080 990.000 ;
     END
   END user_gpio_out[6]
   PIN user_gpio_out[7]
@@ -2083,7 +2110,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2555.000 988.880 2556.120 990.000 ;
+        RECT 2563.400 988.880 2564.520 990.000 ;
     END
   END user_gpio_out[7]
   PIN user_gpio_out[8]
@@ -2093,7 +2120,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2610.440 988.880 2611.560 990.000 ;
+        RECT 2618.840 988.880 2619.960 990.000 ;
     END
   END user_gpio_out[8]
   PIN user_gpio_out[9]
@@ -2103,7 +2130,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2665.880 988.880 2667.000 990.000 ;
+        RECT 2674.280 988.880 2675.400 990.000 ;
     END
   END user_gpio_out[9]
   PIN user_irq_core[0]
@@ -2113,7 +2140,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2037.560 988.880 2038.680 990.000 ;
+        RECT 2045.960 988.880 2047.080 990.000 ;
     END
   END user_irq_core[0]
   PIN user_irq_core[1]
@@ -2123,7 +2150,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2056.040 988.880 2057.160 990.000 ;
+        RECT 2064.440 988.880 2065.560 990.000 ;
     END
   END user_irq_core[1]
   PIN user_irq_core[2]
@@ -2133,7 +2160,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2074.520 988.880 2075.640 990.000 ;
+        RECT 2082.920 988.880 2084.040 990.000 ;
     END
   END user_irq_core[2]
   PIN user_wb_ack_i
@@ -2143,7 +2170,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 2000.600 988.880 2001.720 990.000 ;
+        RECT 2009.000 988.880 2010.120 990.000 ;
     END
   END user_wb_ack_i
   PIN user_wb_adr_o[0]
@@ -2152,7 +2179,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.440000 ;
     PORT
       LAYER Metal2 ;
-        RECT 152.600 988.880 153.720 990.000 ;
+        RECT 161.000 988.880 162.120 990.000 ;
     END
   END user_wb_adr_o[0]
   PIN user_wb_adr_o[10]
@@ -2161,7 +2188,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 337.400 988.880 338.520 990.000 ;
+        RECT 345.800 988.880 346.920 990.000 ;
     END
   END user_wb_adr_o[10]
   PIN user_wb_adr_o[11]
@@ -2170,7 +2197,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 355.880 988.880 357.000 990.000 ;
+        RECT 364.280 988.880 365.400 990.000 ;
     END
   END user_wb_adr_o[11]
   PIN user_wb_adr_o[12]
@@ -2179,7 +2206,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 374.360 988.880 375.480 990.000 ;
+        RECT 382.760 988.880 383.880 990.000 ;
     END
   END user_wb_adr_o[12]
   PIN user_wb_adr_o[13]
@@ -2188,7 +2215,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 392.840 988.880 393.960 990.000 ;
+        RECT 401.240 988.880 402.360 990.000 ;
     END
   END user_wb_adr_o[13]
   PIN user_wb_adr_o[14]
@@ -2197,7 +2224,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 411.320 988.880 412.440 990.000 ;
+        RECT 419.720 988.880 420.840 990.000 ;
     END
   END user_wb_adr_o[14]
   PIN user_wb_adr_o[15]
@@ -2206,7 +2233,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 429.800 988.880 430.920 990.000 ;
+        RECT 438.200 988.880 439.320 990.000 ;
     END
   END user_wb_adr_o[15]
   PIN user_wb_adr_o[16]
@@ -2215,7 +2242,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 448.280 988.880 449.400 990.000 ;
+        RECT 456.680 988.880 457.800 990.000 ;
     END
   END user_wb_adr_o[16]
   PIN user_wb_adr_o[17]
@@ -2224,7 +2251,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 466.760 988.880 467.880 990.000 ;
+        RECT 475.160 988.880 476.280 990.000 ;
     END
   END user_wb_adr_o[17]
   PIN user_wb_adr_o[18]
@@ -2233,7 +2260,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 485.240 988.880 486.360 990.000 ;
+        RECT 493.640 988.880 494.760 990.000 ;
     END
   END user_wb_adr_o[18]
   PIN user_wb_adr_o[19]
@@ -2242,7 +2269,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 503.720 988.880 504.840 990.000 ;
+        RECT 512.120 988.880 513.240 990.000 ;
     END
   END user_wb_adr_o[19]
   PIN user_wb_adr_o[1]
@@ -2251,7 +2278,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.440000 ;
     PORT
       LAYER Metal2 ;
-        RECT 171.080 988.880 172.200 990.000 ;
+        RECT 179.480 988.880 180.600 990.000 ;
     END
   END user_wb_adr_o[1]
   PIN user_wb_adr_o[20]
@@ -2260,7 +2287,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 522.200 988.880 523.320 990.000 ;
+        RECT 530.600 988.880 531.720 990.000 ;
     END
   END user_wb_adr_o[20]
   PIN user_wb_adr_o[21]
@@ -2269,7 +2296,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 540.680 988.880 541.800 990.000 ;
+        RECT 549.080 988.880 550.200 990.000 ;
     END
   END user_wb_adr_o[21]
   PIN user_wb_adr_o[22]
@@ -2278,7 +2305,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 559.160 988.880 560.280 990.000 ;
+        RECT 567.560 988.880 568.680 990.000 ;
     END
   END user_wb_adr_o[22]
   PIN user_wb_adr_o[23]
@@ -2287,7 +2314,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 577.640 988.880 578.760 990.000 ;
+        RECT 586.040 988.880 587.160 990.000 ;
     END
   END user_wb_adr_o[23]
   PIN user_wb_adr_o[24]
@@ -2296,7 +2323,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 596.120 988.880 597.240 990.000 ;
+        RECT 604.520 988.880 605.640 990.000 ;
     END
   END user_wb_adr_o[24]
   PIN user_wb_adr_o[25]
@@ -2305,7 +2332,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 614.600 988.880 615.720 990.000 ;
+        RECT 623.000 988.880 624.120 990.000 ;
     END
   END user_wb_adr_o[25]
   PIN user_wb_adr_o[26]
@@ -2314,7 +2341,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 633.080 988.880 634.200 990.000 ;
+        RECT 641.480 988.880 642.600 990.000 ;
     END
   END user_wb_adr_o[26]
   PIN user_wb_adr_o[27]
@@ -2323,7 +2350,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 651.560 988.880 652.680 990.000 ;
+        RECT 659.960 988.880 661.080 990.000 ;
     END
   END user_wb_adr_o[27]
   PIN user_wb_adr_o[28]
@@ -2332,7 +2359,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 670.040 988.880 671.160 990.000 ;
+        RECT 678.440 988.880 679.560 990.000 ;
     END
   END user_wb_adr_o[28]
   PIN user_wb_adr_o[29]
@@ -2341,7 +2368,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 688.520 988.880 689.640 990.000 ;
+        RECT 696.920 988.880 698.040 990.000 ;
     END
   END user_wb_adr_o[29]
   PIN user_wb_adr_o[2]
@@ -2350,7 +2377,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 189.560 988.880 190.680 990.000 ;
+        RECT 197.960 988.880 199.080 990.000 ;
     END
   END user_wb_adr_o[2]
   PIN user_wb_adr_o[30]
@@ -2359,7 +2386,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 707.000 988.880 708.120 990.000 ;
+        RECT 715.400 988.880 716.520 990.000 ;
     END
   END user_wb_adr_o[30]
   PIN user_wb_adr_o[31]
@@ -2368,7 +2395,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 725.480 988.880 726.600 990.000 ;
+        RECT 733.880 988.880 735.000 990.000 ;
     END
   END user_wb_adr_o[31]
   PIN user_wb_adr_o[3]
@@ -2377,7 +2404,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 208.040 988.880 209.160 990.000 ;
+        RECT 216.440 988.880 217.560 990.000 ;
     END
   END user_wb_adr_o[3]
   PIN user_wb_adr_o[4]
@@ -2386,7 +2413,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 226.520 988.880 227.640 990.000 ;
+        RECT 234.920 988.880 236.040 990.000 ;
     END
   END user_wb_adr_o[4]
   PIN user_wb_adr_o[5]
@@ -2395,7 +2422,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 245.000 988.880 246.120 990.000 ;
+        RECT 253.400 988.880 254.520 990.000 ;
     END
   END user_wb_adr_o[5]
   PIN user_wb_adr_o[6]
@@ -2404,7 +2431,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 263.480 988.880 264.600 990.000 ;
+        RECT 271.880 988.880 273.000 990.000 ;
     END
   END user_wb_adr_o[6]
   PIN user_wb_adr_o[7]
@@ -2413,7 +2440,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 281.960 988.880 283.080 990.000 ;
+        RECT 290.360 988.880 291.480 990.000 ;
     END
   END user_wb_adr_o[7]
   PIN user_wb_adr_o[8]
@@ -2422,7 +2449,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 300.440 988.880 301.560 990.000 ;
+        RECT 308.840 988.880 309.960 990.000 ;
     END
   END user_wb_adr_o[8]
   PIN user_wb_adr_o[9]
@@ -2431,7 +2458,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 318.920 988.880 320.040 990.000 ;
+        RECT 327.320 988.880 328.440 990.000 ;
     END
   END user_wb_adr_o[9]
   PIN user_wb_clk_o
@@ -2440,7 +2467,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 1.237600 ;
     PORT
       LAYER Metal2 ;
-        RECT 2019.080 988.880 2020.200 990.000 ;
+        RECT 2027.480 988.880 2028.600 990.000 ;
     END
   END user_wb_clk_o
   PIN user_wb_cyc_o
@@ -2449,7 +2476,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1945.160 988.880 1946.280 990.000 ;
+        RECT 1953.560 988.880 1954.680 990.000 ;
     END
   END user_wb_cyc_o
   PIN user_wb_dat_i[0]
@@ -2459,7 +2486,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1335.320 988.880 1336.440 990.000 ;
+        RECT 1343.720 988.880 1344.840 990.000 ;
     END
   END user_wb_dat_i[0]
   PIN user_wb_dat_i[10]
@@ -2469,7 +2496,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1520.120 988.880 1521.240 990.000 ;
+        RECT 1528.520 988.880 1529.640 990.000 ;
     END
   END user_wb_dat_i[10]
   PIN user_wb_dat_i[11]
@@ -2479,7 +2506,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1538.600 988.880 1539.720 990.000 ;
+        RECT 1547.000 988.880 1548.120 990.000 ;
     END
   END user_wb_dat_i[11]
   PIN user_wb_dat_i[12]
@@ -2489,7 +2516,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1557.080 988.880 1558.200 990.000 ;
+        RECT 1565.480 988.880 1566.600 990.000 ;
     END
   END user_wb_dat_i[12]
   PIN user_wb_dat_i[13]
@@ -2499,7 +2526,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1575.560 988.880 1576.680 990.000 ;
+        RECT 1583.960 988.880 1585.080 990.000 ;
     END
   END user_wb_dat_i[13]
   PIN user_wb_dat_i[14]
@@ -2509,7 +2536,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1594.040 988.880 1595.160 990.000 ;
+        RECT 1602.440 988.880 1603.560 990.000 ;
     END
   END user_wb_dat_i[14]
   PIN user_wb_dat_i[15]
@@ -2519,7 +2546,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1612.520 988.880 1613.640 990.000 ;
+        RECT 1620.920 988.880 1622.040 990.000 ;
     END
   END user_wb_dat_i[15]
   PIN user_wb_dat_i[16]
@@ -2529,7 +2556,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1631.000 988.880 1632.120 990.000 ;
+        RECT 1639.400 988.880 1640.520 990.000 ;
     END
   END user_wb_dat_i[16]
   PIN user_wb_dat_i[17]
@@ -2539,7 +2566,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1649.480 988.880 1650.600 990.000 ;
+        RECT 1657.880 988.880 1659.000 990.000 ;
     END
   END user_wb_dat_i[17]
   PIN user_wb_dat_i[18]
@@ -2549,7 +2576,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1667.960 988.880 1669.080 990.000 ;
+        RECT 1676.360 988.880 1677.480 990.000 ;
     END
   END user_wb_dat_i[18]
   PIN user_wb_dat_i[19]
@@ -2559,7 +2586,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1686.440 988.880 1687.560 990.000 ;
+        RECT 1694.840 988.880 1695.960 990.000 ;
     END
   END user_wb_dat_i[19]
   PIN user_wb_dat_i[1]
@@ -2569,7 +2596,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1353.800 988.880 1354.920 990.000 ;
+        RECT 1362.200 988.880 1363.320 990.000 ;
     END
   END user_wb_dat_i[1]
   PIN user_wb_dat_i[20]
@@ -2579,7 +2606,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1704.920 988.880 1706.040 990.000 ;
+        RECT 1713.320 988.880 1714.440 990.000 ;
     END
   END user_wb_dat_i[20]
   PIN user_wb_dat_i[21]
@@ -2589,7 +2616,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1723.400 988.880 1724.520 990.000 ;
+        RECT 1731.800 988.880 1732.920 990.000 ;
     END
   END user_wb_dat_i[21]
   PIN user_wb_dat_i[22]
@@ -2599,7 +2626,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1741.880 988.880 1743.000 990.000 ;
+        RECT 1750.280 988.880 1751.400 990.000 ;
     END
   END user_wb_dat_i[22]
   PIN user_wb_dat_i[23]
@@ -2609,7 +2636,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1760.360 988.880 1761.480 990.000 ;
+        RECT 1768.760 988.880 1769.880 990.000 ;
     END
   END user_wb_dat_i[23]
   PIN user_wb_dat_i[24]
@@ -2619,7 +2646,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1778.840 988.880 1779.960 990.000 ;
+        RECT 1787.240 988.880 1788.360 990.000 ;
     END
   END user_wb_dat_i[24]
   PIN user_wb_dat_i[25]
@@ -2629,7 +2656,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1797.320 988.880 1798.440 990.000 ;
+        RECT 1805.720 988.880 1806.840 990.000 ;
     END
   END user_wb_dat_i[25]
   PIN user_wb_dat_i[26]
@@ -2639,7 +2666,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1815.800 988.880 1816.920 990.000 ;
+        RECT 1824.200 988.880 1825.320 990.000 ;
     END
   END user_wb_dat_i[26]
   PIN user_wb_dat_i[27]
@@ -2649,7 +2676,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1834.280 988.880 1835.400 990.000 ;
+        RECT 1842.680 988.880 1843.800 990.000 ;
     END
   END user_wb_dat_i[27]
   PIN user_wb_dat_i[28]
@@ -2659,7 +2686,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1852.760 988.880 1853.880 990.000 ;
+        RECT 1861.160 988.880 1862.280 990.000 ;
     END
   END user_wb_dat_i[28]
   PIN user_wb_dat_i[29]
@@ -2669,7 +2696,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1871.240 988.880 1872.360 990.000 ;
+        RECT 1879.640 988.880 1880.760 990.000 ;
     END
   END user_wb_dat_i[29]
   PIN user_wb_dat_i[2]
@@ -2679,7 +2706,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1372.280 988.880 1373.400 990.000 ;
+        RECT 1380.680 988.880 1381.800 990.000 ;
     END
   END user_wb_dat_i[2]
   PIN user_wb_dat_i[30]
@@ -2689,7 +2716,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1889.720 988.880 1890.840 990.000 ;
+        RECT 1898.120 988.880 1899.240 990.000 ;
     END
   END user_wb_dat_i[30]
   PIN user_wb_dat_i[31]
@@ -2699,7 +2726,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1908.200 988.880 1909.320 990.000 ;
+        RECT 1916.600 988.880 1917.720 990.000 ;
     END
   END user_wb_dat_i[31]
   PIN user_wb_dat_i[3]
@@ -2709,7 +2736,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1390.760 988.880 1391.880 990.000 ;
+        RECT 1399.160 988.880 1400.280 990.000 ;
     END
   END user_wb_dat_i[3]
   PIN user_wb_dat_i[4]
@@ -2719,7 +2746,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1409.240 988.880 1410.360 990.000 ;
+        RECT 1417.640 988.880 1418.760 990.000 ;
     END
   END user_wb_dat_i[4]
   PIN user_wb_dat_i[5]
@@ -2729,7 +2756,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1427.720 988.880 1428.840 990.000 ;
+        RECT 1436.120 988.880 1437.240 990.000 ;
     END
   END user_wb_dat_i[5]
   PIN user_wb_dat_i[6]
@@ -2739,7 +2766,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1446.200 988.880 1447.320 990.000 ;
+        RECT 1454.600 988.880 1455.720 990.000 ;
     END
   END user_wb_dat_i[6]
   PIN user_wb_dat_i[7]
@@ -2749,7 +2776,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1464.680 988.880 1465.800 990.000 ;
+        RECT 1473.080 988.880 1474.200 990.000 ;
     END
   END user_wb_dat_i[7]
   PIN user_wb_dat_i[8]
@@ -2759,7 +2786,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1483.160 988.880 1484.280 990.000 ;
+        RECT 1491.560 988.880 1492.680 990.000 ;
     END
   END user_wb_dat_i[8]
   PIN user_wb_dat_i[9]
@@ -2769,7 +2796,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 0.438500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1501.640 988.880 1502.760 990.000 ;
+        RECT 1510.040 988.880 1511.160 990.000 ;
     END
   END user_wb_dat_i[9]
   PIN user_wb_dat_o[0]
@@ -2778,7 +2805,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 743.960 988.880 745.080 990.000 ;
+        RECT 752.360 988.880 753.480 990.000 ;
     END
   END user_wb_dat_o[0]
   PIN user_wb_dat_o[10]
@@ -2787,7 +2814,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 928.760 988.880 929.880 990.000 ;
+        RECT 937.160 988.880 938.280 990.000 ;
     END
   END user_wb_dat_o[10]
   PIN user_wb_dat_o[11]
@@ -2796,7 +2823,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 947.240 988.880 948.360 990.000 ;
+        RECT 955.640 988.880 956.760 990.000 ;
     END
   END user_wb_dat_o[11]
   PIN user_wb_dat_o[12]
@@ -2805,7 +2832,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 965.720 988.880 966.840 990.000 ;
+        RECT 974.120 988.880 975.240 990.000 ;
     END
   END user_wb_dat_o[12]
   PIN user_wb_dat_o[13]
@@ -2814,7 +2841,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 984.200 988.880 985.320 990.000 ;
+        RECT 992.600 988.880 993.720 990.000 ;
     END
   END user_wb_dat_o[13]
   PIN user_wb_dat_o[14]
@@ -2823,7 +2850,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1002.680 988.880 1003.800 990.000 ;
+        RECT 1011.080 988.880 1012.200 990.000 ;
     END
   END user_wb_dat_o[14]
   PIN user_wb_dat_o[15]
@@ -2832,7 +2859,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1021.160 988.880 1022.280 990.000 ;
+        RECT 1029.560 988.880 1030.680 990.000 ;
     END
   END user_wb_dat_o[15]
   PIN user_wb_dat_o[16]
@@ -2841,7 +2868,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1039.640 988.880 1040.760 990.000 ;
+        RECT 1048.040 988.880 1049.160 990.000 ;
     END
   END user_wb_dat_o[16]
   PIN user_wb_dat_o[17]
@@ -2850,7 +2877,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1058.120 988.880 1059.240 990.000 ;
+        RECT 1066.520 988.880 1067.640 990.000 ;
     END
   END user_wb_dat_o[17]
   PIN user_wb_dat_o[18]
@@ -2859,7 +2886,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1076.600 988.880 1077.720 990.000 ;
+        RECT 1085.000 988.880 1086.120 990.000 ;
     END
   END user_wb_dat_o[18]
   PIN user_wb_dat_o[19]
@@ -2868,7 +2895,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1095.080 988.880 1096.200 990.000 ;
+        RECT 1103.480 988.880 1104.600 990.000 ;
     END
   END user_wb_dat_o[19]
   PIN user_wb_dat_o[1]
@@ -2877,7 +2904,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 762.440 988.880 763.560 990.000 ;
+        RECT 770.840 988.880 771.960 990.000 ;
     END
   END user_wb_dat_o[1]
   PIN user_wb_dat_o[20]
@@ -2886,7 +2913,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1113.560 988.880 1114.680 990.000 ;
+        RECT 1121.960 988.880 1123.080 990.000 ;
     END
   END user_wb_dat_o[20]
   PIN user_wb_dat_o[21]
@@ -2895,7 +2922,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1132.040 988.880 1133.160 990.000 ;
+        RECT 1140.440 988.880 1141.560 990.000 ;
     END
   END user_wb_dat_o[21]
   PIN user_wb_dat_o[22]
@@ -2904,7 +2931,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1150.520 988.880 1151.640 990.000 ;
+        RECT 1158.920 988.880 1160.040 990.000 ;
     END
   END user_wb_dat_o[22]
   PIN user_wb_dat_o[23]
@@ -2913,7 +2940,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1169.000 988.880 1170.120 990.000 ;
+        RECT 1177.400 988.880 1178.520 990.000 ;
     END
   END user_wb_dat_o[23]
   PIN user_wb_dat_o[24]
@@ -2922,7 +2949,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1187.480 988.880 1188.600 990.000 ;
+        RECT 1195.880 988.880 1197.000 990.000 ;
     END
   END user_wb_dat_o[24]
   PIN user_wb_dat_o[25]
@@ -2931,7 +2958,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1205.960 988.880 1207.080 990.000 ;
+        RECT 1214.360 988.880 1215.480 990.000 ;
     END
   END user_wb_dat_o[25]
   PIN user_wb_dat_o[26]
@@ -2940,7 +2967,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1224.440 988.880 1225.560 990.000 ;
+        RECT 1232.840 988.880 1233.960 990.000 ;
     END
   END user_wb_dat_o[26]
   PIN user_wb_dat_o[27]
@@ -2949,7 +2976,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1242.920 988.880 1244.040 990.000 ;
+        RECT 1251.320 988.880 1252.440 990.000 ;
     END
   END user_wb_dat_o[27]
   PIN user_wb_dat_o[28]
@@ -2958,7 +2985,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1261.400 988.880 1262.520 990.000 ;
+        RECT 1269.800 988.880 1270.920 990.000 ;
     END
   END user_wb_dat_o[28]
   PIN user_wb_dat_o[29]
@@ -2967,7 +2994,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1279.880 988.880 1281.000 990.000 ;
+        RECT 1288.280 988.880 1289.400 990.000 ;
     END
   END user_wb_dat_o[29]
   PIN user_wb_dat_o[2]
@@ -2976,7 +3003,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 780.920 988.880 782.040 990.000 ;
+        RECT 789.320 988.880 790.440 990.000 ;
     END
   END user_wb_dat_o[2]
   PIN user_wb_dat_o[30]
@@ -2985,7 +3012,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1298.360 988.880 1299.480 990.000 ;
+        RECT 1306.760 988.880 1307.880 990.000 ;
     END
   END user_wb_dat_o[30]
   PIN user_wb_dat_o[31]
@@ -2994,7 +3021,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1316.840 988.880 1317.960 990.000 ;
+        RECT 1325.240 988.880 1326.360 990.000 ;
     END
   END user_wb_dat_o[31]
   PIN user_wb_dat_o[3]
@@ -3003,7 +3030,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 799.400 988.880 800.520 990.000 ;
+        RECT 807.800 988.880 808.920 990.000 ;
     END
   END user_wb_dat_o[3]
   PIN user_wb_dat_o[4]
@@ -3012,7 +3039,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 817.880 988.880 819.000 990.000 ;
+        RECT 826.280 988.880 827.400 990.000 ;
     END
   END user_wb_dat_o[4]
   PIN user_wb_dat_o[5]
@@ -3021,7 +3048,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 836.360 988.880 837.480 990.000 ;
+        RECT 844.760 988.880 845.880 990.000 ;
     END
   END user_wb_dat_o[5]
   PIN user_wb_dat_o[6]
@@ -3030,7 +3057,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 854.840 988.880 855.960 990.000 ;
+        RECT 863.240 988.880 864.360 990.000 ;
     END
   END user_wb_dat_o[6]
   PIN user_wb_dat_o[7]
@@ -3039,7 +3066,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 873.320 988.880 874.440 990.000 ;
+        RECT 881.720 988.880 882.840 990.000 ;
     END
   END user_wb_dat_o[7]
   PIN user_wb_dat_o[8]
@@ -3048,7 +3075,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 891.800 988.880 892.920 990.000 ;
+        RECT 900.200 988.880 901.320 990.000 ;
     END
   END user_wb_dat_o[8]
   PIN user_wb_dat_o[9]
@@ -3057,7 +3084,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 910.280 988.880 911.400 990.000 ;
+        RECT 918.680 988.880 919.800 990.000 ;
     END
   END user_wb_dat_o[9]
   PIN user_wb_rst_o
@@ -3066,7 +3093,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1926.680 988.880 1927.800 990.000 ;
+        RECT 1935.080 988.880 1936.200 990.000 ;
     END
   END user_wb_rst_o
   PIN user_wb_sel_o[0]
@@ -3075,7 +3102,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 78.680 988.880 79.800 990.000 ;
+        RECT 87.080 988.880 88.200 990.000 ;
     END
   END user_wb_sel_o[0]
   PIN user_wb_sel_o[1]
@@ -3084,7 +3111,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 97.160 988.880 98.280 990.000 ;
+        RECT 105.560 988.880 106.680 990.000 ;
     END
   END user_wb_sel_o[1]
   PIN user_wb_sel_o[2]
@@ -3093,7 +3120,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 115.640 988.880 116.760 990.000 ;
+        RECT 124.040 988.880 125.160 990.000 ;
     END
   END user_wb_sel_o[2]
   PIN user_wb_sel_o[3]
@@ -3102,7 +3129,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 134.120 988.880 135.240 990.000 ;
+        RECT 142.520 988.880 143.640 990.000 ;
     END
   END user_wb_sel_o[3]
   PIN user_wb_stb_o
@@ -3111,7 +3138,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1963.640 988.880 1964.760 990.000 ;
+        RECT 1972.040 988.880 1973.160 990.000 ;
     END
   END user_wb_stb_o
   PIN user_wb_we_o
@@ -3120,7 +3147,7 @@ MACRO caravel_core
     ANTENNADIFFAREA 9.936500 ;
     PORT
       LAYER Metal2 ;
-        RECT 1982.120 988.880 1983.240 990.000 ;
+        RECT 1990.520 988.880 1991.640 990.000 ;
     END
   END user_wb_we_o
   OBS
@@ -3129,161 +3156,160 @@ MACRO caravel_core
       LAYER Metal1 ;
         RECT 24.080 27.140 2924.880 964.620 ;
       LAYER Metal2 ;
-        RECT 24.780 988.580 78.380 989.380 ;
-        RECT 80.100 988.580 96.860 989.380 ;
-        RECT 98.580 988.580 115.340 989.380 ;
-        RECT 117.060 988.580 133.820 989.380 ;
-        RECT 135.540 988.580 152.300 989.380 ;
-        RECT 154.020 988.580 170.780 989.380 ;
-        RECT 172.500 988.580 189.260 989.380 ;
-        RECT 190.980 988.580 207.740 989.380 ;
-        RECT 209.460 988.580 226.220 989.380 ;
-        RECT 227.940 988.580 244.700 989.380 ;
-        RECT 246.420 988.580 263.180 989.380 ;
-        RECT 264.900 988.580 281.660 989.380 ;
-        RECT 283.380 988.580 300.140 989.380 ;
-        RECT 301.860 988.580 318.620 989.380 ;
-        RECT 320.340 988.580 337.100 989.380 ;
-        RECT 338.820 988.580 355.580 989.380 ;
-        RECT 357.300 988.580 374.060 989.380 ;
-        RECT 375.780 988.580 392.540 989.380 ;
-        RECT 394.260 988.580 411.020 989.380 ;
-        RECT 412.740 988.580 429.500 989.380 ;
-        RECT 431.220 988.580 447.980 989.380 ;
-        RECT 449.700 988.580 466.460 989.380 ;
-        RECT 468.180 988.580 484.940 989.380 ;
-        RECT 486.660 988.580 503.420 989.380 ;
-        RECT 505.140 988.580 521.900 989.380 ;
-        RECT 523.620 988.580 540.380 989.380 ;
-        RECT 542.100 988.580 558.860 989.380 ;
-        RECT 560.580 988.580 577.340 989.380 ;
-        RECT 579.060 988.580 595.820 989.380 ;
-        RECT 597.540 988.580 614.300 989.380 ;
-        RECT 616.020 988.580 632.780 989.380 ;
-        RECT 634.500 988.580 651.260 989.380 ;
-        RECT 652.980 988.580 669.740 989.380 ;
-        RECT 671.460 988.580 688.220 989.380 ;
-        RECT 689.940 988.580 706.700 989.380 ;
-        RECT 708.420 988.580 725.180 989.380 ;
-        RECT 726.900 988.580 743.660 989.380 ;
-        RECT 745.380 988.580 762.140 989.380 ;
-        RECT 763.860 988.580 780.620 989.380 ;
-        RECT 782.340 988.580 799.100 989.380 ;
-        RECT 800.820 988.580 817.580 989.380 ;
-        RECT 819.300 988.580 836.060 989.380 ;
-        RECT 837.780 988.580 854.540 989.380 ;
-        RECT 856.260 988.580 873.020 989.380 ;
-        RECT 874.740 988.580 891.500 989.380 ;
-        RECT 893.220 988.580 909.980 989.380 ;
-        RECT 911.700 988.580 928.460 989.380 ;
-        RECT 930.180 988.580 946.940 989.380 ;
-        RECT 948.660 988.580 965.420 989.380 ;
-        RECT 967.140 988.580 983.900 989.380 ;
-        RECT 985.620 988.580 1002.380 989.380 ;
-        RECT 1004.100 988.580 1020.860 989.380 ;
-        RECT 1022.580 988.580 1039.340 989.380 ;
-        RECT 1041.060 988.580 1057.820 989.380 ;
-        RECT 1059.540 988.580 1076.300 989.380 ;
-        RECT 1078.020 988.580 1094.780 989.380 ;
-        RECT 1096.500 988.580 1113.260 989.380 ;
-        RECT 1114.980 988.580 1131.740 989.380 ;
-        RECT 1133.460 988.580 1150.220 989.380 ;
-        RECT 1151.940 988.580 1168.700 989.380 ;
-        RECT 1170.420 988.580 1187.180 989.380 ;
-        RECT 1188.900 988.580 1205.660 989.380 ;
-        RECT 1207.380 988.580 1224.140 989.380 ;
-        RECT 1225.860 988.580 1242.620 989.380 ;
-        RECT 1244.340 988.580 1261.100 989.380 ;
-        RECT 1262.820 988.580 1279.580 989.380 ;
-        RECT 1281.300 988.580 1298.060 989.380 ;
-        RECT 1299.780 988.580 1316.540 989.380 ;
-        RECT 1318.260 988.580 1335.020 989.380 ;
-        RECT 1336.740 988.580 1353.500 989.380 ;
-        RECT 1355.220 988.580 1371.980 989.380 ;
-        RECT 1373.700 988.580 1390.460 989.380 ;
-        RECT 1392.180 988.580 1408.940 989.380 ;
-        RECT 1410.660 988.580 1427.420 989.380 ;
-        RECT 1429.140 988.580 1445.900 989.380 ;
-        RECT 1447.620 988.580 1464.380 989.380 ;
-        RECT 1466.100 988.580 1482.860 989.380 ;
-        RECT 1484.580 988.580 1501.340 989.380 ;
-        RECT 1503.060 988.580 1519.820 989.380 ;
-        RECT 1521.540 988.580 1538.300 989.380 ;
-        RECT 1540.020 988.580 1556.780 989.380 ;
-        RECT 1558.500 988.580 1575.260 989.380 ;
-        RECT 1576.980 988.580 1593.740 989.380 ;
-        RECT 1595.460 988.580 1612.220 989.380 ;
-        RECT 1613.940 988.580 1630.700 989.380 ;
-        RECT 1632.420 988.580 1649.180 989.380 ;
-        RECT 1650.900 988.580 1667.660 989.380 ;
-        RECT 1669.380 988.580 1686.140 989.380 ;
-        RECT 1687.860 988.580 1704.620 989.380 ;
-        RECT 1706.340 988.580 1723.100 989.380 ;
-        RECT 1724.820 988.580 1741.580 989.380 ;
-        RECT 1743.300 988.580 1760.060 989.380 ;
-        RECT 1761.780 988.580 1778.540 989.380 ;
-        RECT 1780.260 988.580 1797.020 989.380 ;
-        RECT 1798.740 988.580 1815.500 989.380 ;
-        RECT 1817.220 988.580 1833.980 989.380 ;
-        RECT 1835.700 988.580 1852.460 989.380 ;
-        RECT 1854.180 988.580 1870.940 989.380 ;
-        RECT 1872.660 988.580 1889.420 989.380 ;
-        RECT 1891.140 988.580 1907.900 989.380 ;
-        RECT 1909.620 988.580 1926.380 989.380 ;
-        RECT 1928.100 988.580 1944.860 989.380 ;
-        RECT 1946.580 988.580 1963.340 989.380 ;
-        RECT 1965.060 988.580 1981.820 989.380 ;
-        RECT 1983.540 988.580 2000.300 989.380 ;
-        RECT 2002.020 988.580 2018.780 989.380 ;
-        RECT 2020.500 988.580 2037.260 989.380 ;
-        RECT 2038.980 988.580 2055.740 989.380 ;
-        RECT 2057.460 988.580 2074.220 989.380 ;
-        RECT 2075.940 988.580 2092.700 989.380 ;
-        RECT 2094.420 988.580 2111.180 989.380 ;
-        RECT 2112.900 988.580 2129.660 989.380 ;
-        RECT 2131.380 988.580 2148.140 989.380 ;
-        RECT 2149.860 988.580 2166.620 989.380 ;
-        RECT 2168.340 988.580 2185.100 989.380 ;
-        RECT 2186.820 988.580 2203.580 989.380 ;
-        RECT 2205.300 988.580 2222.060 989.380 ;
-        RECT 2223.780 988.580 2240.540 989.380 ;
-        RECT 2242.260 988.580 2259.020 989.380 ;
-        RECT 2260.740 988.580 2277.500 989.380 ;
-        RECT 2279.220 988.580 2295.980 989.380 ;
-        RECT 2297.700 988.580 2314.460 989.380 ;
-        RECT 2316.180 988.580 2332.940 989.380 ;
-        RECT 2334.660 988.580 2351.420 989.380 ;
-        RECT 2353.140 988.580 2369.900 989.380 ;
-        RECT 2371.620 988.580 2388.380 989.380 ;
-        RECT 2390.100 988.580 2406.860 989.380 ;
-        RECT 2408.580 988.580 2425.340 989.380 ;
-        RECT 2427.060 988.580 2443.820 989.380 ;
-        RECT 2445.540 988.580 2462.300 989.380 ;
-        RECT 2464.020 988.580 2480.780 989.380 ;
-        RECT 2482.500 988.580 2499.260 989.380 ;
-        RECT 2500.980 988.580 2517.740 989.380 ;
-        RECT 2519.460 988.580 2536.220 989.380 ;
-        RECT 2537.940 988.580 2554.700 989.380 ;
-        RECT 2556.420 988.580 2573.180 989.380 ;
-        RECT 2574.900 988.580 2591.660 989.380 ;
-        RECT 2593.380 988.580 2610.140 989.380 ;
-        RECT 2611.860 988.580 2628.620 989.380 ;
-        RECT 2630.340 988.580 2647.100 989.380 ;
-        RECT 2648.820 988.580 2665.580 989.380 ;
-        RECT 2667.300 988.580 2684.060 989.380 ;
-        RECT 2685.780 988.580 2702.540 989.380 ;
-        RECT 2704.260 988.580 2721.020 989.380 ;
-        RECT 2722.740 988.580 2739.500 989.380 ;
-        RECT 2741.220 988.580 2757.980 989.380 ;
-        RECT 2759.700 988.580 2776.460 989.380 ;
-        RECT 2778.180 988.580 2794.940 989.380 ;
-        RECT 2796.660 988.580 2813.420 989.380 ;
-        RECT 2815.140 988.580 2831.900 989.380 ;
-        RECT 2833.620 988.580 2850.380 989.380 ;
-        RECT 2852.100 988.580 2868.860 989.380 ;
-        RECT 2870.580 988.580 2924.180 989.380 ;
-        RECT 24.780 1.420 2924.180 988.580 ;
-        RECT 24.780 0.090 100.220 1.420 ;
+        RECT 25.340 988.580 86.780 989.380 ;
+        RECT 88.500 988.580 105.260 989.380 ;
+        RECT 106.980 988.580 123.740 989.380 ;
+        RECT 125.460 988.580 142.220 989.380 ;
+        RECT 143.940 988.580 160.700 989.380 ;
+        RECT 162.420 988.580 179.180 989.380 ;
+        RECT 180.900 988.580 197.660 989.380 ;
+        RECT 199.380 988.580 216.140 989.380 ;
+        RECT 217.860 988.580 234.620 989.380 ;
+        RECT 236.340 988.580 253.100 989.380 ;
+        RECT 254.820 988.580 271.580 989.380 ;
+        RECT 273.300 988.580 290.060 989.380 ;
+        RECT 291.780 988.580 308.540 989.380 ;
+        RECT 310.260 988.580 327.020 989.380 ;
+        RECT 328.740 988.580 345.500 989.380 ;
+        RECT 347.220 988.580 363.980 989.380 ;
+        RECT 365.700 988.580 382.460 989.380 ;
+        RECT 384.180 988.580 400.940 989.380 ;
+        RECT 402.660 988.580 419.420 989.380 ;
+        RECT 421.140 988.580 437.900 989.380 ;
+        RECT 439.620 988.580 456.380 989.380 ;
+        RECT 458.100 988.580 474.860 989.380 ;
+        RECT 476.580 988.580 493.340 989.380 ;
+        RECT 495.060 988.580 511.820 989.380 ;
+        RECT 513.540 988.580 530.300 989.380 ;
+        RECT 532.020 988.580 548.780 989.380 ;
+        RECT 550.500 988.580 567.260 989.380 ;
+        RECT 568.980 988.580 585.740 989.380 ;
+        RECT 587.460 988.580 604.220 989.380 ;
+        RECT 605.940 988.580 622.700 989.380 ;
+        RECT 624.420 988.580 641.180 989.380 ;
+        RECT 642.900 988.580 659.660 989.380 ;
+        RECT 661.380 988.580 678.140 989.380 ;
+        RECT 679.860 988.580 696.620 989.380 ;
+        RECT 698.340 988.580 715.100 989.380 ;
+        RECT 716.820 988.580 733.580 989.380 ;
+        RECT 735.300 988.580 752.060 989.380 ;
+        RECT 753.780 988.580 770.540 989.380 ;
+        RECT 772.260 988.580 789.020 989.380 ;
+        RECT 790.740 988.580 807.500 989.380 ;
+        RECT 809.220 988.580 825.980 989.380 ;
+        RECT 827.700 988.580 844.460 989.380 ;
+        RECT 846.180 988.580 862.940 989.380 ;
+        RECT 864.660 988.580 881.420 989.380 ;
+        RECT 883.140 988.580 899.900 989.380 ;
+        RECT 901.620 988.580 918.380 989.380 ;
+        RECT 920.100 988.580 936.860 989.380 ;
+        RECT 938.580 988.580 955.340 989.380 ;
+        RECT 957.060 988.580 973.820 989.380 ;
+        RECT 975.540 988.580 992.300 989.380 ;
+        RECT 994.020 988.580 1010.780 989.380 ;
+        RECT 1012.500 988.580 1029.260 989.380 ;
+        RECT 1030.980 988.580 1047.740 989.380 ;
+        RECT 1049.460 988.580 1066.220 989.380 ;
+        RECT 1067.940 988.580 1084.700 989.380 ;
+        RECT 1086.420 988.580 1103.180 989.380 ;
+        RECT 1104.900 988.580 1121.660 989.380 ;
+        RECT 1123.380 988.580 1140.140 989.380 ;
+        RECT 1141.860 988.580 1158.620 989.380 ;
+        RECT 1160.340 988.580 1177.100 989.380 ;
+        RECT 1178.820 988.580 1195.580 989.380 ;
+        RECT 1197.300 988.580 1214.060 989.380 ;
+        RECT 1215.780 988.580 1232.540 989.380 ;
+        RECT 1234.260 988.580 1251.020 989.380 ;
+        RECT 1252.740 988.580 1269.500 989.380 ;
+        RECT 1271.220 988.580 1287.980 989.380 ;
+        RECT 1289.700 988.580 1306.460 989.380 ;
+        RECT 1308.180 988.580 1324.940 989.380 ;
+        RECT 1326.660 988.580 1343.420 989.380 ;
+        RECT 1345.140 988.580 1361.900 989.380 ;
+        RECT 1363.620 988.580 1380.380 989.380 ;
+        RECT 1382.100 988.580 1398.860 989.380 ;
+        RECT 1400.580 988.580 1417.340 989.380 ;
+        RECT 1419.060 988.580 1435.820 989.380 ;
+        RECT 1437.540 988.580 1454.300 989.380 ;
+        RECT 1456.020 988.580 1472.780 989.380 ;
+        RECT 1474.500 988.580 1491.260 989.380 ;
+        RECT 1492.980 988.580 1509.740 989.380 ;
+        RECT 1511.460 988.580 1528.220 989.380 ;
+        RECT 1529.940 988.580 1546.700 989.380 ;
+        RECT 1548.420 988.580 1565.180 989.380 ;
+        RECT 1566.900 988.580 1583.660 989.380 ;
+        RECT 1585.380 988.580 1602.140 989.380 ;
+        RECT 1603.860 988.580 1620.620 989.380 ;
+        RECT 1622.340 988.580 1639.100 989.380 ;
+        RECT 1640.820 988.580 1657.580 989.380 ;
+        RECT 1659.300 988.580 1676.060 989.380 ;
+        RECT 1677.780 988.580 1694.540 989.380 ;
+        RECT 1696.260 988.580 1713.020 989.380 ;
+        RECT 1714.740 988.580 1731.500 989.380 ;
+        RECT 1733.220 988.580 1749.980 989.380 ;
+        RECT 1751.700 988.580 1768.460 989.380 ;
+        RECT 1770.180 988.580 1786.940 989.380 ;
+        RECT 1788.660 988.580 1805.420 989.380 ;
+        RECT 1807.140 988.580 1823.900 989.380 ;
+        RECT 1825.620 988.580 1842.380 989.380 ;
+        RECT 1844.100 988.580 1860.860 989.380 ;
+        RECT 1862.580 988.580 1879.340 989.380 ;
+        RECT 1881.060 988.580 1897.820 989.380 ;
+        RECT 1899.540 988.580 1916.300 989.380 ;
+        RECT 1918.020 988.580 1934.780 989.380 ;
+        RECT 1936.500 988.580 1953.260 989.380 ;
+        RECT 1954.980 988.580 1971.740 989.380 ;
+        RECT 1973.460 988.580 1990.220 989.380 ;
+        RECT 1991.940 988.580 2008.700 989.380 ;
+        RECT 2010.420 988.580 2027.180 989.380 ;
+        RECT 2028.900 988.580 2045.660 989.380 ;
+        RECT 2047.380 988.580 2064.140 989.380 ;
+        RECT 2065.860 988.580 2082.620 989.380 ;
+        RECT 2084.340 988.580 2101.100 989.380 ;
+        RECT 2102.820 988.580 2119.580 989.380 ;
+        RECT 2121.300 988.580 2138.060 989.380 ;
+        RECT 2139.780 988.580 2156.540 989.380 ;
+        RECT 2158.260 988.580 2175.020 989.380 ;
+        RECT 2176.740 988.580 2193.500 989.380 ;
+        RECT 2195.220 988.580 2211.980 989.380 ;
+        RECT 2213.700 988.580 2230.460 989.380 ;
+        RECT 2232.180 988.580 2248.940 989.380 ;
+        RECT 2250.660 988.580 2267.420 989.380 ;
+        RECT 2269.140 988.580 2285.900 989.380 ;
+        RECT 2287.620 988.580 2304.380 989.380 ;
+        RECT 2306.100 988.580 2322.860 989.380 ;
+        RECT 2324.580 988.580 2341.340 989.380 ;
+        RECT 2343.060 988.580 2359.820 989.380 ;
+        RECT 2361.540 988.580 2378.300 989.380 ;
+        RECT 2380.020 988.580 2396.780 989.380 ;
+        RECT 2398.500 988.580 2415.260 989.380 ;
+        RECT 2416.980 988.580 2433.740 989.380 ;
+        RECT 2435.460 988.580 2452.220 989.380 ;
+        RECT 2453.940 988.580 2470.700 989.380 ;
+        RECT 2472.420 988.580 2489.180 989.380 ;
+        RECT 2490.900 988.580 2507.660 989.380 ;
+        RECT 2509.380 988.580 2526.140 989.380 ;
+        RECT 2527.860 988.580 2544.620 989.380 ;
+        RECT 2546.340 988.580 2563.100 989.380 ;
+        RECT 2564.820 988.580 2581.580 989.380 ;
+        RECT 2583.300 988.580 2600.060 989.380 ;
+        RECT 2601.780 988.580 2618.540 989.380 ;
+        RECT 2620.260 988.580 2637.020 989.380 ;
+        RECT 2638.740 988.580 2655.500 989.380 ;
+        RECT 2657.220 988.580 2673.980 989.380 ;
+        RECT 2675.700 988.580 2692.460 989.380 ;
+        RECT 2694.180 988.580 2710.940 989.380 ;
+        RECT 2712.660 988.580 2729.420 989.380 ;
+        RECT 2731.140 988.580 2747.900 989.380 ;
+        RECT 2749.620 988.580 2766.380 989.380 ;
+        RECT 2768.100 988.580 2784.860 989.380 ;
+        RECT 2786.580 988.580 2803.340 989.380 ;
+        RECT 2805.060 988.580 2821.820 989.380 ;
+        RECT 2823.540 988.580 2840.300 989.380 ;
+        RECT 2842.020 988.580 2858.780 989.380 ;
+        RECT 2860.500 988.580 2925.860 989.380 ;
+        RECT 25.340 1.420 2925.860 988.580 ;
+        RECT 25.340 0.090 100.220 1.420 ;
         RECT 101.940 0.090 125.420 1.420 ;
         RECT 127.140 0.090 150.620 1.420 ;
         RECT 152.340 0.090 175.820 1.420 ;
@@ -3393,9 +3419,9 @@ MACRO caravel_core
         RECT 2773.140 0.090 2796.620 1.420 ;
         RECT 2798.340 0.090 2821.820 1.420 ;
         RECT 2823.540 0.090 2847.020 1.420 ;
-        RECT 2848.740 0.090 2924.180 1.420 ;
+        RECT 2848.740 0.090 2925.860 1.420 ;
       LAYER Metal3 ;
-        RECT 0.840 948.660 2949.380 975.940 ;
+        RECT 0.840 948.660 2949.380 974.260 ;
         RECT 0.840 946.940 2948.580 948.660 ;
         RECT 0.840 888.180 2949.380 946.940 ;
         RECT 0.840 886.460 2948.580 888.180 ;
@@ -3431,139 +3457,152 @@ MACRO caravel_core
         RECT 0.840 39.740 2948.580 41.460 ;
         RECT 0.840 0.140 2949.380 39.740 ;
       LAYER Metal4 ;
-        RECT 33.740 7.370 47.530 974.870 ;
-        RECT 50.630 7.370 106.030 974.870 ;
-        RECT 109.130 7.370 127.530 974.870 ;
-        RECT 130.630 7.370 186.030 974.870 ;
-        RECT 189.130 7.370 207.530 974.870 ;
-        RECT 210.630 7.370 266.030 974.870 ;
-        RECT 269.130 7.370 287.530 974.870 ;
-        RECT 290.630 7.370 346.030 974.870 ;
-        RECT 349.130 7.370 367.530 974.870 ;
-        RECT 370.630 7.370 426.030 974.870 ;
-        RECT 429.130 589.070 447.530 974.870 ;
-        RECT 450.630 589.070 506.030 974.870 ;
+        RECT 29.260 3.140 47.530 967.030 ;
+        RECT 50.630 3.140 106.030 967.030 ;
+        RECT 109.130 3.140 127.530 967.030 ;
+        RECT 130.630 3.140 186.030 967.030 ;
+        RECT 189.130 3.140 207.530 967.030 ;
+        RECT 210.630 3.140 266.030 967.030 ;
+        RECT 269.130 3.140 287.530 967.030 ;
+        RECT 290.630 3.140 346.030 967.030 ;
+        RECT 349.130 3.140 367.530 967.030 ;
+        RECT 370.630 3.140 426.030 967.030 ;
+        RECT 429.130 589.070 447.530 967.030 ;
+        RECT 450.630 589.070 506.030 967.030 ;
         RECT 429.130 59.030 506.030 589.070 ;
-        RECT 429.130 7.370 447.530 59.030 ;
-        RECT 450.630 7.370 506.030 59.030 ;
-        RECT 509.130 7.370 527.530 974.870 ;
-        RECT 530.630 7.370 586.030 974.870 ;
-        RECT 589.130 7.370 607.530 974.870 ;
-        RECT 610.630 7.370 666.030 974.870 ;
-        RECT 669.130 7.370 687.530 974.870 ;
-        RECT 690.630 589.070 746.030 974.870 ;
-        RECT 749.130 589.070 767.530 974.870 ;
+        RECT 429.130 3.140 447.530 59.030 ;
+        RECT 450.630 3.140 506.030 59.030 ;
+        RECT 509.130 3.140 527.530 967.030 ;
+        RECT 530.630 3.140 586.030 967.030 ;
+        RECT 589.130 3.140 607.530 967.030 ;
+        RECT 610.630 3.140 666.030 967.030 ;
+        RECT 669.130 3.140 687.530 967.030 ;
+        RECT 690.630 589.070 746.030 967.030 ;
+        RECT 749.130 589.070 767.530 967.030 ;
         RECT 690.630 59.030 767.530 589.070 ;
-        RECT 690.630 7.370 746.030 59.030 ;
-        RECT 749.130 7.370 767.530 59.030 ;
-        RECT 770.630 7.370 826.030 974.870 ;
-        RECT 829.130 7.370 847.530 974.870 ;
-        RECT 850.630 7.370 906.030 974.870 ;
-        RECT 909.130 7.370 927.530 974.870 ;
-        RECT 930.630 7.370 986.030 974.870 ;
-        RECT 989.130 7.370 1007.530 974.870 ;
-        RECT 1010.630 7.370 1066.030 974.870 ;
-        RECT 1069.130 7.370 1087.530 974.870 ;
-        RECT 1090.630 7.370 1146.030 974.870 ;
-        RECT 1149.130 7.370 1167.530 974.870 ;
-        RECT 1170.630 7.370 1226.030 974.870 ;
-        RECT 1229.130 7.370 1247.530 974.870 ;
-        RECT 1250.630 7.370 1306.030 974.870 ;
-        RECT 1309.130 7.370 1327.530 974.870 ;
-        RECT 1330.630 7.370 1386.030 974.870 ;
-        RECT 1389.130 7.370 1407.530 974.870 ;
-        RECT 1410.630 7.370 1466.030 974.870 ;
-        RECT 1469.130 7.370 1487.530 974.870 ;
-        RECT 1490.630 7.370 1546.030 974.870 ;
-        RECT 1549.130 7.370 1567.530 974.870 ;
-        RECT 1570.630 7.370 1626.030 974.870 ;
-        RECT 1629.130 7.370 1647.530 974.870 ;
-        RECT 1650.630 7.370 1706.030 974.870 ;
-        RECT 1709.130 7.370 1727.530 974.870 ;
-        RECT 1730.630 7.370 1786.030 974.870 ;
-        RECT 1789.130 7.370 1807.530 974.870 ;
-        RECT 1810.630 7.370 1866.030 974.870 ;
-        RECT 1869.130 7.370 1887.530 974.870 ;
-        RECT 1890.630 7.370 1946.030 974.870 ;
-        RECT 1949.130 7.370 1967.530 974.870 ;
-        RECT 1970.630 7.370 2026.030 974.870 ;
-        RECT 2029.130 7.370 2047.530 974.870 ;
-        RECT 2050.630 7.370 2106.030 974.870 ;
-        RECT 2109.130 7.370 2127.530 974.870 ;
-        RECT 2130.630 7.370 2186.030 974.870 ;
-        RECT 2189.130 7.370 2207.530 974.870 ;
-        RECT 2210.630 7.370 2266.030 974.870 ;
-        RECT 2269.130 7.370 2287.530 974.870 ;
-        RECT 2290.630 7.370 2346.030 974.870 ;
-        RECT 2349.130 7.370 2367.530 974.870 ;
-        RECT 2370.630 7.370 2426.030 974.870 ;
-        RECT 2429.130 7.370 2447.530 974.870 ;
-        RECT 2450.630 796.370 2506.030 974.870 ;
-        RECT 2509.130 796.370 2527.530 974.870 ;
-        RECT 2530.630 796.370 2586.030 974.870 ;
+        RECT 690.630 3.140 746.030 59.030 ;
+        RECT 749.130 3.140 767.530 59.030 ;
+        RECT 770.630 3.140 826.030 967.030 ;
+        RECT 829.130 3.140 847.530 967.030 ;
+        RECT 850.630 3.140 906.030 967.030 ;
+        RECT 909.130 3.140 927.530 967.030 ;
+        RECT 930.630 3.140 986.030 967.030 ;
+        RECT 989.130 3.140 1007.530 967.030 ;
+        RECT 1010.630 3.140 1066.030 967.030 ;
+        RECT 1069.130 3.140 1087.530 967.030 ;
+        RECT 1090.630 3.140 1146.030 967.030 ;
+        RECT 1149.130 3.140 1167.530 967.030 ;
+        RECT 1170.630 3.140 1226.030 967.030 ;
+        RECT 1229.130 3.140 1247.530 967.030 ;
+        RECT 1250.630 3.140 1306.030 967.030 ;
+        RECT 1309.130 3.140 1327.530 967.030 ;
+        RECT 1330.630 3.140 1386.030 967.030 ;
+        RECT 1389.130 3.140 1407.530 967.030 ;
+        RECT 1410.630 3.140 1466.030 967.030 ;
+        RECT 1469.130 3.140 1487.530 967.030 ;
+        RECT 1490.630 3.140 1546.030 967.030 ;
+        RECT 1549.130 3.140 1567.530 967.030 ;
+        RECT 1570.630 3.140 1626.030 967.030 ;
+        RECT 1629.130 3.140 1647.530 967.030 ;
+        RECT 1650.630 3.140 1706.030 967.030 ;
+        RECT 1709.130 3.140 1727.530 967.030 ;
+        RECT 1730.630 3.140 1786.030 967.030 ;
+        RECT 1789.130 3.140 1807.530 967.030 ;
+        RECT 1810.630 3.140 1866.030 967.030 ;
+        RECT 1869.130 3.140 1887.530 967.030 ;
+        RECT 1890.630 3.140 1946.030 967.030 ;
+        RECT 1949.130 3.140 1967.530 967.030 ;
+        RECT 1970.630 3.140 2026.030 967.030 ;
+        RECT 2029.130 3.140 2047.530 967.030 ;
+        RECT 2050.630 3.140 2106.030 967.030 ;
+        RECT 2109.130 3.140 2127.530 967.030 ;
+        RECT 2130.630 3.140 2186.030 967.030 ;
+        RECT 2189.130 3.140 2207.530 967.030 ;
+        RECT 2210.630 3.140 2266.030 967.030 ;
+        RECT 2269.130 3.140 2287.530 967.030 ;
+        RECT 2290.630 3.140 2346.030 967.030 ;
+        RECT 2349.130 3.140 2367.530 967.030 ;
+        RECT 2370.630 3.140 2426.030 967.030 ;
+        RECT 2429.130 3.140 2447.530 967.030 ;
+        RECT 2450.630 796.370 2506.030 967.030 ;
+        RECT 2509.130 796.370 2527.530 967.030 ;
+        RECT 2530.630 796.370 2586.030 967.030 ;
         RECT 2450.630 696.590 2586.030 796.370 ;
-        RECT 2450.630 7.370 2506.030 696.590 ;
-        RECT 2509.130 7.370 2527.530 696.590 ;
-        RECT 2530.630 7.370 2586.030 696.590 ;
-        RECT 2589.130 753.240 2607.530 974.870 ;
+        RECT 2450.630 3.140 2506.030 696.590 ;
+        RECT 2509.130 3.140 2527.530 696.590 ;
+        RECT 2530.630 3.140 2586.030 696.590 ;
+        RECT 2589.130 753.240 2607.530 967.030 ;
         RECT 2589.130 689.320 2602.795 753.240 ;
         RECT 2606.325 689.320 2607.530 753.240 ;
-        RECT 2589.130 7.370 2607.530 689.320 ;
-        RECT 2610.630 7.370 2620.530 974.870 ;
-        RECT 2623.630 7.370 2632.030 974.870 ;
-        RECT 2635.130 749.425 2666.030 974.870 ;
-        RECT 2669.130 749.425 2687.530 974.870 ;
-        RECT 2690.630 749.425 2746.030 974.870 ;
+        RECT 2589.130 3.140 2607.530 689.320 ;
+        RECT 2610.630 3.140 2620.530 967.030 ;
+        RECT 2623.630 3.140 2632.030 967.030 ;
+        RECT 2635.130 749.425 2666.030 967.030 ;
+        RECT 2669.130 749.425 2687.530 967.030 ;
+        RECT 2690.630 749.425 2746.030 967.030 ;
         RECT 2635.130 692.030 2746.030 749.425 ;
-        RECT 2635.130 7.370 2666.030 692.030 ;
-        RECT 2669.130 7.370 2687.530 692.030 ;
-        RECT 2690.630 7.370 2746.030 692.030 ;
-        RECT 2749.130 7.370 2767.530 974.870 ;
-        RECT 2770.630 7.370 2826.030 974.870 ;
-        RECT 2829.130 7.370 2847.530 974.870 ;
-        RECT 2850.630 600.360 2906.030 974.870 ;
+        RECT 2635.130 3.140 2666.030 692.030 ;
+        RECT 2669.130 3.140 2687.530 692.030 ;
+        RECT 2690.630 3.140 2746.030 692.030 ;
+        RECT 2749.130 753.240 2767.530 967.030 ;
+        RECT 2749.130 689.320 2753.995 753.240 ;
+        RECT 2757.525 723.025 2767.530 753.240 ;
+        RECT 2770.630 723.025 2826.030 967.030 ;
+        RECT 2829.130 723.025 2847.530 967.030 ;
+        RECT 2757.525 691.740 2847.530 723.025 ;
+        RECT 2757.525 689.320 2767.530 691.740 ;
+        RECT 2749.130 3.140 2767.530 689.320 ;
+        RECT 2770.630 3.140 2826.030 691.740 ;
+        RECT 2829.130 3.140 2847.530 691.740 ;
+        RECT 2850.630 600.360 2906.030 967.030 ;
         RECT 2850.630 66.040 2886.650 600.360 ;
         RECT 2889.750 66.040 2906.030 600.360 ;
-        RECT 2850.630 7.370 2906.030 66.040 ;
-        RECT 2909.130 7.370 2922.500 974.870 ;
+        RECT 2850.630 3.140 2906.030 66.040 ;
+        RECT 2909.130 3.140 2924.740 967.030 ;
+        RECT 29.260 1.210 2924.740 3.140 ;
       LAYER Metal5 ;
-        RECT 40.940 959.940 2922.580 964.570 ;
-        RECT 40.940 929.440 2922.580 956.240 ;
-        RECT 40.940 899.940 2922.580 925.740 ;
-        RECT 40.940 869.440 2922.580 896.240 ;
-        RECT 40.940 839.940 2922.580 865.740 ;
-        RECT 40.940 809.440 2922.580 836.240 ;
-        RECT 40.940 779.940 2922.580 805.740 ;
+        RECT 29.180 959.940 2923.700 964.570 ;
+        RECT 29.180 929.440 2923.700 956.240 ;
+        RECT 29.180 899.940 2923.700 925.740 ;
+        RECT 29.180 869.440 2923.700 896.240 ;
+        RECT 29.180 839.940 2923.700 865.740 ;
+        RECT 29.180 809.440 2923.700 836.240 ;
+        RECT 29.180 779.940 2923.700 805.740 ;
         RECT 2505.900 776.240 2577.540 779.940 ;
-        RECT 40.940 749.440 2922.580 776.240 ;
+        RECT 29.180 749.440 2923.700 776.240 ;
         RECT 2505.900 745.740 2577.540 749.440 ;
         RECT 2636.495 745.740 2706.855 749.440 ;
-        RECT 40.940 719.940 2922.580 745.740 ;
+        RECT 29.180 719.940 2923.700 745.740 ;
         RECT 2505.900 716.240 2577.540 719.940 ;
         RECT 2636.495 716.240 2706.855 719.940 ;
-        RECT 40.940 689.440 2922.580 716.240 ;
-        RECT 40.940 659.940 2922.580 685.740 ;
-        RECT 40.940 629.440 2922.580 656.240 ;
-        RECT 40.940 599.940 2922.580 625.740 ;
-        RECT 40.940 569.440 2922.580 596.240 ;
-        RECT 40.940 539.940 2922.580 565.740 ;
-        RECT 40.940 509.440 2922.580 536.240 ;
-        RECT 40.940 479.940 2922.580 505.740 ;
-        RECT 40.940 449.440 2922.580 476.240 ;
-        RECT 40.940 419.940 2922.580 445.740 ;
-        RECT 40.940 389.440 2922.580 416.240 ;
-        RECT 40.940 359.940 2922.580 385.740 ;
-        RECT 40.940 329.440 2922.580 356.240 ;
-        RECT 40.940 299.940 2922.580 325.740 ;
-        RECT 40.940 269.440 2922.580 296.240 ;
-        RECT 40.940 239.940 2922.580 265.740 ;
-        RECT 40.940 209.440 2922.580 236.240 ;
-        RECT 40.940 179.940 2922.580 205.740 ;
-        RECT 40.940 149.440 2922.580 176.240 ;
-        RECT 40.940 119.940 2922.580 145.740 ;
-        RECT 40.940 89.440 2922.580 116.240 ;
-        RECT 40.940 59.940 2922.580 85.740 ;
-        RECT 40.940 28.130 2922.580 56.240 ;
+        RECT 29.180 713.790 2923.700 716.240 ;
+        RECT 2505.900 710.090 2577.540 713.790 ;
+        RECT 2616.800 710.090 2706.855 713.790 ;
+        RECT 29.180 706.290 2923.700 710.090 ;
+        RECT 2616.800 702.590 2706.855 706.290 ;
+        RECT 29.180 689.440 2923.700 702.590 ;
+        RECT 29.180 659.940 2923.700 685.740 ;
+        RECT 29.180 629.440 2923.700 656.240 ;
+        RECT 29.180 599.940 2923.700 625.740 ;
+        RECT 29.180 569.440 2923.700 596.240 ;
+        RECT 29.180 539.940 2923.700 565.740 ;
+        RECT 29.180 509.440 2923.700 536.240 ;
+        RECT 29.180 479.940 2923.700 505.740 ;
+        RECT 29.180 449.440 2923.700 476.240 ;
+        RECT 29.180 419.940 2923.700 445.740 ;
+        RECT 29.180 389.440 2923.700 416.240 ;
+        RECT 29.180 359.940 2923.700 385.740 ;
+        RECT 29.180 329.440 2923.700 356.240 ;
+        RECT 29.180 299.940 2923.700 325.740 ;
+        RECT 29.180 269.440 2923.700 296.240 ;
+        RECT 29.180 239.940 2923.700 265.740 ;
+        RECT 29.180 209.440 2923.700 236.240 ;
+        RECT 29.180 179.940 2923.700 205.740 ;
+        RECT 29.180 149.440 2923.700 176.240 ;
+        RECT 29.180 119.940 2923.700 145.740 ;
+        RECT 29.180 89.440 2923.700 116.240 ;
+        RECT 29.180 59.940 2923.700 85.740 ;
+        RECT 29.180 28.130 2923.700 56.240 ;
   END
 END caravel_core
 END LIBRARY

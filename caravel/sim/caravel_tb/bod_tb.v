@@ -1,11 +1,14 @@
 `default_nettype none
 /*
- * Flow:
- *   boot 1 -> firmware arms BOD -> gpio = 1
- *   force a brownout -> check: BOD reset, SoC reset, housekeeping POR untouched,
- *                       reset released 50 ns after the event, BOD still armed
- *   boot 2 -> firmware sees BOD_CTRL = 0 again, re-arms -> gpio = 1 -> PASS
+ * caravel_bod — chip-level BOD test (RTL).
+ *
+ * Flow: 
+ *   boot 1 -> firmware arms BOD -> gpio = 1 
+ *   force a brownout -> check: BOD reset, SoC reset, housekeeping POR untouched, 
+ *                       reset released 50 ns after the event, BOD still armed 
+ *   boot 2 -> firmware sees BOD_CTRL = 0 again, re-arms -> gpio = 1 -> PASS 
  */
+ 
 `timescale 1 ns / 1 ps
 
 module bod_tb;
@@ -27,7 +30,7 @@ module bod_tb;
 
     assign uart_tx = mprj_io[6];
 
-    always #10.42 clock <= (clock === 1'b0);
+    always #10.42 clock <= (clock === 1'b0);    // 48 MHz
     initial clock = 0;
 
     `define CHIP_TOP_HIER uut.chip
@@ -35,13 +38,14 @@ module bod_tb;
 
     // Hierarchy shortcuts (RTL)
     `define CORE    `CHIP_TOP_HIER.i_chip_core
-    `define BODW    `CORE.u_bod.bod_wrapper
     `define CARAVEL `CORE.caravel
+    `define BODW    `CARAVEL.bod              // brownout_wrapper inside caravel_core
 
-    // BOD timeout
+    // ---------------- timeout ----------------
+    // Pass completes at ~1.3 ms; 200k cycles @ 48 MHz = ~4.2 ms
     initial begin
         $display("BOD Test started");
-        repeat (900) repeat (1000) @(posedge clock);
+        repeat (200) repeat (1000) @(posedge clock);
         $display("%c[1;31m", 27);
         $display("Monitor: Timeout, Test BOD (RTL) Failed");
         $display("%c[0m", 27);
@@ -55,36 +59,44 @@ module bod_tb;
         end
     endtask
 
-    // BOD TEST 
-    time t_off;
+    // All of porb_bod/porb0/porb1/porb2 must equal `expected`
+    task check_porb(input expected, input [8*16-1:0] when);
+        begin
+            if ({`CARAVEL.porb_bod, `CARAVEL.porb0, `CARAVEL.porb1, `CARAVEL.porb2} !== {4{expected}}) begin
+                $display("%c[1;31mMonitor: Test BOD FAILED: %0s: porb_bod=%b porb0(hk)=%b porb1(soc)=%b porb2(npor)=%b, expected %b%c[0m",
+                         27, when, `CARAVEL.porb_bod, `CARAVEL.porb0, `CARAVEL.porb1, `CARAVEL.porb2, expected, 27);
+                $finish;
+            end
+        end
+    endtask
+
+    // BOD TEST
     initial begin
         // boot 1
         wait (gpio === 1'b1);
         $display("BOD: boot 1 done, BOD armed by firmware");
-        if (`BODW.enable_reg !== 1'b1) fail("enable_reg not set after firmware write");
-        if (`CORE.u_bod.aux_reg_out[0] !== 1'b1) fail("BOD_CTRL[0] not set");
+        if (`CORE.aux_reg_out[0]   !== 1'b1) fail("BOD_CTRL[0] not set");
+        if (`CARAVEL.bod_enable    !== 1'b1) fail("bod_enable not reaching caravel_core");
+        if (`BODW.enable_reg       !== 1'b1) fail("enable_reg not set after firmware write");
+        check_porb(1'b1, "before brownout");
 
         #1000;
         $display("BOD: brownout_event asserted");
         `BODW.u_bod.brownout_event = 1'b1;
         #10;
-        if (`CORE.bodpor_n      !== 1'b0) fail("bodpor_n not asserted");
-        if (`CARAVEL.porb1      !== 1'b0) fail("porb1 (SoC reset) not asserted");
-        if (`CARAVEL.porb0      !== 1'b1) fail("porb0 (housekeeping) disturbed by brownout");
+        check_porb(1'b0, "on brownout");
         #200;
         if (`CARAVEL.caravel_rstn !== 1'b0) fail("caravel_rstn not asserted");
-        if (`CORE.u_bod.aux_reg_out[0]  !== 1'b0) fail("BOD_CTRL not cleared by reset");
+        if (`CORE.aux_reg_out[0]  !== 1'b0) fail("BOD_CTRL not cleared by reset");
         if (`BODW.enable_reg      !== 1'b1) fail("enable_reg lost during brownout");
 
         #2000;
         `BODW.u_bod.brownout_event = 1'b0;
-        t_off = $time;
         $display("BOD: brownout_event released");
         #45;
-        if (`CORE.bodpor_n !== 1'b0) fail("reset released before 50 ns");
+        check_porb(1'b0, "before 50 ns");
         #10;
-        if (`CORE.bodpor_n !== 1'b1) fail("reset not released after 50 ns");
-        if (`CARAVEL.porb0 !== 1'b1) fail("porb0 disturbed");
+        check_porb(1'b1, "after 50 ns");
         if (`BODW.enable_reg !== 1'b1) fail("BOD disarmed after brownout");
 
         // boot 2: firmware re-runs from flash, checks reset values, re-arms
@@ -96,10 +108,7 @@ module bod_tb;
         test_success <= 1'b1;
     end
 
-// DEBUG
-
-// DEBUG END
-
+    
     initial begin
         RSTB <= 1'b0;
         #1000;

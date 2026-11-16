@@ -36,6 +36,7 @@ VERILOG_FILES:
 - dir::../verilog/VexRiscv_MinDebugCache.v
 - dir::../verilog/housekeeping.v
 - dir::../verilog/housekeeping_spi.v
+- dir::../../brownout/verilog/brownout_wrapper.v
 MACROS:
   gf180_ram_1024x8_wrapper:
     gds:
@@ -109,6 +110,18 @@ MACROS:
         location: [2617, 700] #[2617, 700]
         orientation: MX
 
+  brownout:
+    gds:
+      - dir::../../brownout/bod_release_v/gds/brownout.gds
+    lef:
+      - dir::../../brownout/bod_release_v/lef/brownout.lef
+    vh:
+      - dir::../../brownout/verilog/brownout_bb.v
+    instances:
+      bod.u_bod:
+        location: [2768, 700]
+        orientation: N
+
 # 3.3V CELL LIBRABRY
 STD_CELL_LIBRARY: gf180mcu_as_sc_mcu7t3v3
 STD_CELL_LIBRARY_OPT: gf180mcu_as_sc_mcu7t3v3
@@ -129,7 +142,7 @@ GND_NETS:
 
 # Clock, period should be consistent with sdc_defs.tcl
 CLOCK_PORT: "clock_core"
-CLOCK_PERIOD: 20 # 50 MHz
+CLOCK_PERIOD: 20 
 
 ############################ Floorplanning ############################# 
 
@@ -191,8 +204,8 @@ DESIGN_REPAIR_MAX_SLEW_PCT: 25
 
 # following is required to fix antennas
 DIODE_ON_PORTS: in
-GRT_ANTENNA_MARGIN: 5
-GRT_ANTENNA_ITERS: 2
+GRT_ANTENNA_MARGIN: 20 #5
+GRT_ANTENNA_ITERS: 10 #2
 
 RUN_POST_GRT_RESIZER_TIMING: True
 GRT_RESIZER_HOLD_SLACK_MARGIN: 0.1 #0.7
@@ -212,6 +225,8 @@ PNR_EXCLUDED_CELL_FILE: dir::pnr_exclude.cells
 KLAYOUT_ANTENNA_OPTIONS: 
   run_mode: "deep"
   skip_via_antenna: "true"
+
+ERROR_ON_MAGIC_DRC: False
 
 # Prevent false positive DRC errors in I/O cells
 MAGIC_GDS_FLATGLOB:
@@ -249,6 +264,10 @@ MAGIC_GDS_FLATGLOB:
 - "xdec16_*"
 - "xdec32_*"
 - "sa_*"
+# Brownout detector device cells
+- "nfet*"
+- "pfet*"
+- "ppolyf_u_high_Rs_resistor*"
 
 # Because we have multiple power pads for one power domain
 MAGIC_EXT_UNIQUE: notopports

@@ -59,9 +59,9 @@ module chip_core #(
     wire usb_wb_ack;
     wire [31:0] aux_wb_dat_rd;
     wire aux_wb_ack;
-    wire por_raw_n;
-    wire bodpor_n;
-    //wire aux_sel = (user_wb_adr[31:12] == 20'h30002);
+    wire [63:0] aux_reg_out;
+    wire bod_enable = aux_reg_out[0];
+
     
     // Additional Caravel signals
     wire npor;
@@ -233,8 +233,7 @@ module chip_core #(
         .jtag_tdo(bidir_out[`PAD_JTAG_TDO]),
 
 	//BOD
-	.por_raw_n(por_raw_n),
-	.bodpor_n(bodpor_n)
+	.bod_enable(bod_enable)
 
     );
     assign caravel_start_mode = 1'b0;
@@ -304,25 +303,30 @@ module chip_core #(
     assign bidir_oe[`PAD_USB_DIFF_TX] = 1'b1;
     
     // Brownout detector
-    bod_aux_wrapper u_bod (
-    `ifdef USE_POWER_PINS
-       .VDD(VDD),
-       .VSS(VSS),
-    `endif
-       .user_wb_clk(user_wb_clk),
-       .user_wb_rst(user_wb_rst),
-       .user_wb_stb(user_wb_stb),
-       .user_wb_cyc(user_wb_cyc),
-       .user_wb_we(user_wb_we),
-       .user_wb_sel(user_wb_sel),
-       .user_wb_adr(user_wb_adr),
-       .user_wb_dat_wr(user_wb_dat_wr),
-       .aux_wb_dat_rd(aux_wb_dat_rd),
-       .aux_wb_ack(aux_wb_ack),
+    /* BOD lives in caravel_core next to POR cell
+     * only firmware enable (BOD_CTRL[0]) is generated here
+     *
+    */
+    aux_regs #(
+       .BASE_ADDR (32'h3000_2000),
+       .NUM_REGS  (2),
+       .RW_MASK   ({32'h0000_0000,     // +0x04 reserved (ADC)
+                    32'h0000_0001})    // +0x00 BOD_CTRL[0] = enable
+    ) u_aux (
+       .wb_clk_i (user_wb_clk),
+       .wb_rst_i (user_wb_rst),
+       .wb_stb_i (user_wb_stb),
+       .wb_cyc_i (user_wb_cyc),
+       .wb_we_i  (user_wb_we),
+       .wb_sel_i (user_wb_sel),
+       .wb_adr_i (user_wb_adr),
+       .wb_dat_i (user_wb_dat_wr),
+       .wb_dat_o (aux_wb_dat_rd),
+       .wb_ack_o (aux_wb_ack),
+       .ro_in    (64'h0),
+       .reg_out  (aux_reg_out)
+    );
 
-       .por_raw_n(por_raw_n),
-       .bodpor_n(bodpor_n)
-    );   
 
     // bod / usb
     assign user_wb_dat_rd = usb_wb_dat_rd | aux_wb_dat_rd;

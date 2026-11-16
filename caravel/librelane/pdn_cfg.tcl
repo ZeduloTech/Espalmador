@@ -113,6 +113,16 @@ add_pdn_stripe \
     -number_of_straps 1 \
     -starts_with POWER -extend_to_core_ring
 
+# stripes for brownout
+add_pdn_stripe \
+    -grid stdcell_grid \
+    -layer Metal5 \
+    -width $::env(FP_PDN_HWIDTH) \
+    -pitch 100 \
+    -offset 677 \
+    -spacing 5 \
+    -number_of_straps 1 \
+    -starts_with POWER -extend_to_core_ring
 
 # Adds the core ring if enabled.
 if { $::env(FP_PDN_CORE_RING) == 1 } {
