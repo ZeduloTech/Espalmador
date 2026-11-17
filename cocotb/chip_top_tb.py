@@ -16,6 +16,7 @@ from cocotbext.uart import UartSink
 from cocotbext.jtag import JTAGBus, JTAGDriver, JTAGDevice
 from cocotbext.jtag.ocd_client import OCDDriver
 from cocotb_tools.runner import get_runner
+from cocotb.utils import get_sim_time
 
 sim = os.getenv("SIM", "icarus")
 gl = os.getenv("GL", False)
@@ -153,6 +154,7 @@ async def gdb_test(dut):
     logger.setLevel(logging.INFO)
 
     await RisingEdge(dut.RSTB)
+    cocotb.start_soon(gpio_monitor(dut, logger))
     await Timer(50, "us")
 
     bus = JTAGBus(dut, prefix="jtag")
@@ -160,6 +162,12 @@ async def gdb_test(dut):
     driver = OCDDriver(bus, host="localhost", port=9999, period=100, units="ns")
     await driver._start_parse()
     logger.info("session finished")
+
+async def gpio_monitor(dut, logger):
+    """Raising GPIO from program wrttten into SRAM via JTAG"""
+    while True:
+        await dut.gpio.value_change
+        logger.info(f"gpio -> {dut.gpio.value} @ {get_sim_time('us'):.1f} us")
 
 @cocotb.test(timeout_time=200, timeout_unit="ms")
 async def caravel_test(dut):
@@ -359,6 +367,8 @@ def test_chip_top_runner(test : str):
     if test != "all":
         assert test in test_list, f"Unknown test name {test}, valid tests are: {test_list}"
         test_list = [ test ]
+    else:
+        test_list = [t for t in test_list if not tests[t].get("manual")]
         
     for test in test_list:
         

@@ -11,6 +11,7 @@ def pytest_generate_tests(metafunc):
         tests = ["all"]
 
     if "all" in tests:
-        tests = json.load(open("test_list.json"))
+        test_dict = json.load(open("test_list.json"))
+        tests = [t for t, a in test_dict.items() if not a.get("manual")]
     
     metafunc.parametrize("test", tests)

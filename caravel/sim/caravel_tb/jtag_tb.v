@@ -51,6 +51,8 @@ module jtag_tb;
     `define CHIP_TOP_HIER chip
     `include "sdf.vh"
 
+    wire gpio = bidir_pads[13];
+
     chip_top chip (
         `ifdef USE_POWER_PINS
         .VDD(power1),
