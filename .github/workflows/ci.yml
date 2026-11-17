@@ -13,54 +13,14 @@ on:
   # Manual Dispatch
   workflow_dispatch:
 
-concurrency:
-  # Behavior:
-  # - Group all pull requests: latest push cancels previous ones
-  # - Group all branches:
-  #   - If main/version- branches: run serially
-  #   - Else, latest push cancels previous ones
-  group: >
-    ${{
-      (github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number)) ||
-      (github.event_name == 'push' && format('branch-{0}', github.ref_name)) ||
-      ''
-    }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' || !(startsWith(github.ref_name, 'version-') || github.ref_name == 'main' || github.ref_name == 'dev') }}
 
 jobs:
-  pre:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Define the Matrix
-        id: export-slots
-        if: 
-        run: |
-          if ${{ github.repository == 'wafer-space/gf180mcu-project-template' }}; then
-            echo "slots=['1x1', '0p5x1', '1x0p5', '0p5x0p5']" >> $GITHUB_OUTPUT
-          else
-            echo "slots=['default']" >> $GITHUB_OUTPUT
-          fi
-    outputs:
-      matrix: ${{ steps.export-slots.outputs.slots }}
   chip:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     name: Build the Chip
-    needs:
-      - pre
-    strategy:
-      matrix:
-        slot: ${{fromJSON(needs.pre.outputs.matrix)}}
     steps:
       - name: Set slot
-        run: echo "SLOT=${{ matrix.slot }}" >> $GITHUB_ENV
-      - name: Maximize build space
-        uses: AdityaGarg8/remove-unwanted-software@v5
-        with:
-          remove-dotnet: "true"
-          remove-android: "true"
-          remove-haskell: "true"
-          remove-codeql: "true"
-          remove-docker-images: "true"
+        run: echo "SLOT=1x05" >> $GITHUB_ENV
       - uses: actions/checkout@v4
       - name: Setup Nix
         uses: ./.github/actions/setup_nix
