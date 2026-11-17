@@ -447,7 +447,7 @@
       "attributes": {
         "hdlname": "caravel_core",
         "top": "00000000000000000000000000000001",
-        "src": "/Design/snapaa/PC/RC/espalmador/caravel/verilog/caravel_core.v:44.1-898.10"
+        "src": "/Design/snapaa/PC/RC/espalmador/caravel/verilog/caravel_core.v:44.1-900.10"
       },
       "parameter_default_values": {
         "USER_PROJECT_ID": "00000000000000000000000000000000"
@@ -140450,25 +140450,29 @@
         },
         "por_inst": {
           "hide_name": 0,
-          "type": "simple_por",
+          "type": "por_3v3_selfbiased",
           "parameters": {
           },
           "attributes": {
             "keep": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "/Design/snapaa/PC/RC/espalmador/caravel/verilog/caravel_core.v:849.27-856.6"
+            "src": "/Design/snapaa/PC/RC/espalmador/caravel/verilog/caravel_core.v:849.35-858.6"
           },
           "port_directions": {
-            "VDD": "inout",
-            "VSS": "inout",
+            "ena": "input",
             "por": "output",
-            "porb": "output"
+            "porb": "output",
+            "porb_unbuf": "output",
+            "vdd3v3": "inout",
+            "vss": "inout"
           },
           "connections": {
-            "VDD": [ 2 ],
-            "VSS": [ 3 ],
+            "ena": [ "1" ],
             "por": [ 27143 ],
-            "porb": [ 270 ]
+            "porb": [ 270 ],
+            "porb_unbuf": [ ],
+            "vdd3v3": [ 2 ],
+            "vss": [ 3 ]
           }
         },
         "porb0_buf": {
@@ -140479,7 +140483,7 @@
           "attributes": {
             "keep": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "/Design/snapaa/PC/RC/espalmador/caravel/verilog/caravel_core.v:881.53-884.6"
+            "src": "/Design/snapaa/PC/RC/espalmador/caravel/verilog/caravel_core.v:883.53-886.6"
           },
           "port_directions": {
             "A": "input",
@@ -140498,7 +140502,7 @@
           "attributes": {
             "keep": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "/Design/snapaa/PC/RC/espalmador/caravel/verilog/caravel_core.v:886.53-889.6"
+            "src": "/Design/snapaa/PC/RC/espalmador/caravel/verilog/caravel_core.v:888.53-891.6"
           },
           "port_directions": {
             "A": "input",
@@ -140517,7 +140521,7 @@
           "attributes": {
             "keep": "00000000000000000000000000000001",
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "/Design/snapaa/PC/RC/espalmador/caravel/verilog/caravel_core.v:891.53-894.6"
+            "src": "/Design/snapaa/PC/RC/espalmador/caravel/verilog/caravel_core.v:893.53-896.6"
           },
           "port_directions": {
             "A": "input",

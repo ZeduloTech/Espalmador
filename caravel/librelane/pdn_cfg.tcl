@@ -102,14 +102,14 @@ if { $::env(FP_PDN_ENABLE_RAILS) == 1 } {
         -layers "$::env(FP_PDN_RAIL_LAYER) $::env(FP_PDN_VERTICAL_LAYER)"
 }
 
-#2 Stripes for por
+#2 Stripes for POR, power studs on the left edge
 add_pdn_stripe \
     -grid stdcell_grid \
-    -layer Metal4 \
+    -layer Metal5 \
     -width $::env(FP_PDN_VWIDTH) \
     -pitch 100 \
-    -offset 2598 \
-    -spacing 9 \
+    -offset 700.62 \
+    -spacing 9.975 \
     -number_of_straps 1 \
     -starts_with POWER -extend_to_core_ring
 

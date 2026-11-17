@@ -98,13 +98,13 @@ MACROS:
         location: [2500, 700] #[2500, 700]
         orientation: N
 
-  simple_por:
+  por_3v3_selfbiased:
     gds:
-      - dir::../../ip/simple_por/gds/simple_por.gds.gz
+      - dir::../../ip/por_3v3_selfbiased/gds/por_3v3_selfbiased.gds
     lef:
-      - dir::../../ip/simple_por/lef/simple_por.lef
+      - dir::../../ip/por_3v3_selfbiased/lef/por_3v3_selfbiased.lef
     nl:
-      - dir::../../ip/simple_por/verilog/simple_por.v
+      - dir::../../ip/por_3v3_selfbiased/verilog/por_3v3_selfbiased.v
     instances:  
       por_inst:
         location: [2617, 700] #[2617, 700]
@@ -119,8 +119,14 @@ MACROS:
       - dir::../../brownout/verilog/brownout_bb.v
     instances:
       bod.u_bod:
-        location: [2768, 700]
+        location: [2780, 700] # 2760
         orientation: N
+
+PDN_MACRO_CONNECTIONS:
+  - "por_inst VDD VSS vdd3v3 vss"
+
+IGNORE_DISCONNECTED_MODULES:
+- por_3v3_selfbiased
 
 # 3.3V CELL LIBRABRY
 STD_CELL_LIBRARY: gf180mcu_as_sc_mcu7t3v3

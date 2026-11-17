@@ -846,13 +846,15 @@ module caravel_core (
 `ifdef FPGA
     assign porb_prebuf = rstb;  // FPGA: POR comes from the board reset
 `else
-    (* keep *) simple_por por_inst (
+    (* keep *) por_3v3_selfbiased por_inst (
     `ifdef USE_POWER_PINS
-        .VDD(VDD),
-        .VSS(VSS),
+        .vdd3v3(VDD),
+        .vss(VSS),
     `endif
+	.ena(1'b1),
+        .por(por),
         .porb(porb_prebuf),
-        .por(por)
+	.porb_unbuf()
     );
 `endif
 
