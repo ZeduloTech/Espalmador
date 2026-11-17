@@ -61,13 +61,13 @@ jobs:
         if: success() || failure()
         uses: actions/upload-artifact@v7
         with:
-          name: ${{ matrix.slot }}_gds
+          name: final_gds
           path: final/gds/*
       - name: Upload image
         if: success() || failure()
         uses: actions/upload-artifact@v7
         with:
-          name: ${{ matrix.slot }}_image
+          name: final_image
           path: final/render/*.png
       - name: Run GL simulation
         if: success() || failure()

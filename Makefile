@@ -10,12 +10,13 @@ SLOT = 1x0p5
 
 PDK_ROOT ?= $(MAKEFILE_DIR)/gf180mcu
 PDK ?= gf180mcuD
-PDK_COMMIT ?= 140b0494c6665b10ce9353cb1c2ef5bcc18e7d66
+PDK_COMMIT ?= 792ef67037d74c8c51811eab3ce23cf793491296
 
 # Available SCL libraries:
 # gf180mcu_as_sc_mcu7t3v3
 # gf180mcu_fd_sc_mcu7t5v0
 # gf180mcu_fd_sc_mcu9t5v0
+# gf180mcu_ocd_sc_rt12t3v3
 # gf180mcu_osu_sc_gp9t3v3 (broken)
 # gf180mcu_osu_sc_gp12t3v3 (broken)
 
@@ -79,14 +80,9 @@ help: ## Show this help message
 
 all: caravel-librelane macros-librelane librelane copy-final ## Build the project (runs LibreLane)
 .PHONY: all
-.NOTPARALLEL: all
 
 $(PDK_ROOT)/ciel/gf180mcu/versions/$(PDK_COMMIT)/$(PDK):
-	ciel enable $(PDK_COMMIT) --pdk-root $(PDK_ROOT) --pdk-family $(PDK) --include-libraries all
-	git clone https://github.com/AvalonSemiconductors/gf180mcu_as_sc_mcu7t3v3 --depth 1 gf180mcu/gf180mcu_as_sc_mcu7t3v3
-	rm -rf gf180mcu/gf180mcuD/libs.ref/gf180mcu_as_sc_mcu7t3v3 gf180mcu/gf180mcuD/libs.tech/librelane/gf180mcu_as_sc_mcu7t3v3
-	ln -s $(MAKEFILE_DIR)/gf180mcu/gf180mcu_as_sc_mcu7t3v3/pdk/libs.ref/gf180mcu_as_sc_mcu7t3v3 gf180mcu/gf180mcuD/libs.ref/
-	ln -s $(MAKEFILE_DIR)/gf180mcu/gf180mcu_as_sc_mcu7t3v3/pdk/libs.tech/librelane/gf180mcu_as_sc_mcu7t3v3 gf180mcu/gf180mcuD/libs.tech/librelane/
+	ciel enable $(PDK_COMMIT) --pdk-root $(PDK_ROOT) --pdk $(PDK) --include-libraries all
 
 clone-pdk: $(PDK_ROOT)/ciel/gf180mcu/versions/$(PDK_COMMIT)/$(PDK) ## Clone the gf180mcu PDK
 .PHONY: clone-pdk
@@ -145,11 +141,11 @@ librelane-klayout: clone-pdk defines ## Open the last run in KLayout
 	SRAM_DEFINE=${SRAM_DEFINE} librelane ${LIBRELANE_CONFIGS} ${LIBRELANE_OPTS} --last-run --flow OpenInKLayout
 .PHONY: librelane-klayout
 
-sim: ## Run RTL simulation with cocotb
+sim: clone-pdk defines ## Run RTL simulation with cocotb
 	cd cocotb; PDK_ROOT=${PDK_ROOT} PDK=${PDK} SLOT=${SLOT} PAD=${PAD} SCL=${SCL} SRAM=${SRAM}  pytest -nauto --maxschedchunk=1 --dist worksteal -v chip_top_tb.py
 .PHONY: sim
 
-sim-gl: ## Run gate-level simulation with cocotb (after copy-final)
+sim-gl: clone-pdk defines ## Run gate-level simulation with cocotb (after copy-final)
 	cd cocotb; GL=1 PDK_ROOT=${PDK_ROOT} PDK=${PDK} SLOT=${SLOT} PAD=${PAD} SCL=${SCL} SRAM=${SRAM}  pytest -nauto --maxschedchunk=1 --dist worksteal -v chip_top_tb.py
 .PHONY: sim-gl
 
