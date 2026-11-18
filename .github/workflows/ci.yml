@@ -13,9 +13,13 @@ on:
   # Manual Dispatch
   workflow_dispatch:
 
+env:
+    CHIP_NAME: espalmador
+    REPORT_FILE: final/results.rpt
 
 jobs:
   chip:
+    timeout-minutes: 300
     runs-on: ubuntu-latest
     name: Build the Chip
     steps:
@@ -24,6 +28,7 @@ jobs:
         run: |
           nix develop --command make clone-pdk
       - name: Run RTL simulation
+        timeout-minutes: 20
         run: |
           nix develop --command make sim
           # cocotb also returns 0 upon failure
@@ -37,21 +42,28 @@ jobs:
       - name: Create summary
         if: success() || failure()
         run: |
-          echo "# Manufacturability" >> $GITHUB_STEP_SUMMARY
-          cat librelane/runs/*/*-misc-reportmanufacturability/manufacturability.rpt >> $GITHUB_STEP_SUMMARY
+          echo "# Manufacturability" > $REPORT_FILE
+          cat librelane/runs/*/*-misc-reportmanufacturability/manufacturability.rpt >> $REPORT_FILE
       - name: Upload GDS
         if: success() || failure()
-        uses: actions/upload-artifact@v7
+        uses: https://data.forgejo.org/forgejo/upload-artifact@v4
         with:
-          name: final_gds
-          path: final/gds/*
+          name: chip_gds
+          path: final/gds/$CHIP_NAME.*
       - name: Upload image
         if: success() || failure()
-        uses: actions/upload-artifact@v7
+        uses: https://data.forgejo.org/forgejo/upload-artifact@v4
         with:
-          name: final_image
+          name: chip_gds
           path: final/render/*.png
+      - name: Upload report
+        if: success() || failure()
+        uses: https://data.forgejo.org/forgejo/upload-artifact@v4
+        with:
+          name: chip_report
+          path: $REPORT_FILE
       - name: Run GL simulation
+        timeout-minutes: 30
         if: success() || failure()
         run: |
           nix develop --command make sim-gl

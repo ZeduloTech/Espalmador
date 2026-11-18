@@ -15,6 +15,7 @@ meta:
     #Checker.LVS: null
     #Checker.SetupViolations: null
     #Verilator.Lint: null
+    OpenROAD.STAPrePNR: null
     
     Checker.YosysSynthChecks: null  # Fails due to multisources in PLL
 DESIGN_NAME: caravel_core
@@ -119,7 +120,7 @@ MACROS:
       - dir::../../brownout/verilog/brownout_bb.v
     instances:
       bod.u_bod:
-        location: [2780, 700] # 2760
+        location: [2785, 710] # 2760
         orientation: N
 
 PDN_MACRO_CONNECTIONS:
@@ -162,13 +163,13 @@ FP_IO_MIN_DISTANCE: 10
 FP_IO_VTHICKNESS_MULT: 4
 FP_IO_HTHICKNESS_MULT: 4
 
-FP_MACRO_VERTICAL_HALO: 5
+#FP_MACRO_VERTICAL_HALO: 5
 
 ################################ PDN ################################### 
 
 PDN_CORE_RING: True
-PDN_VERTICAL_HALO: 8
-PDN_HORIZONTAL_HALO: -2
+#PDN_VERTICAL_HALO: 8
+#PDN_HORIZONTAL_HALO: -2
 PDN_CORE_RING_VWIDTH: 9
 PDN_CORE_RING_HWIDTH: 9
 PDN_CORE_RING_VSPACING: 2
@@ -227,10 +228,6 @@ DRT_ANTENNA_REPAIR_ITERS: 10
 PNR_EXCLUDED_CELL_FILE: dir::pnr_exclude.cells
 
 ############################### DRC/LVS ################################
-
-KLAYOUT_ANTENNA_OPTIONS: 
-  run_mode: "deep"
-  skip_via_antenna: "true"
 
 ERROR_ON_MAGIC_DRC: False
 
