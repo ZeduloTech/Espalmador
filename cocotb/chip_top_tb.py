@@ -331,7 +331,7 @@ def test_chip_top_runner(test : str):
         proj_path / "../otUSB/tb/usb_host.sv",
         proj_path / "../otUSB/tb/host_rx_pe.sv",
 
-	# BOD
+        # BOD
         proj_path / "../brownout/verilog/brownout.v",
  
         # XTAL IP model
@@ -341,7 +341,8 @@ def test_chip_top_runner(test : str):
         proj_path / "../ip/apad_helper/apad_helper.v",
  
         # Caravel POR IP
-        proj_path / "../ip/simple_por/verilog/simple_por.v",
+        # proj_path / "../ip/simple_por/verilog/simple_por.v",
+        proj_path / "../ip/por_3v3_selfbiased/verilog/por_3v3_selfbiased.v",
  
         # Custom IP
         proj_path / "../ip/gf180mcu_ws_ip__project_id/vh/gf180mcu_ws_ip__project_id.v",
