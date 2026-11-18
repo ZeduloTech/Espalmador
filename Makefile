@@ -101,7 +101,6 @@ librelane: clone-pdk defines ## Run LibreLane flow (synthesis, PnR, verification
 .PHONY: librelane
 
 caravel-librelane: ## Run LibreLane flow for caravel
-	#make -C caravel all
 	make -C caravel librelane-nodrc
 	make -C caravel copy-final
 .PHONY: caravel-librelane
@@ -109,10 +108,6 @@ caravel-librelane: ## Run LibreLane flow for caravel
 ztimer-librelane: ## Run LibreLane flow for macros
 	make -C ztimer all
 .PHONY: librelane-librelane
-
-#otusb-librelane: ## Run LibreLane flow for macros
-#	make -C otUSB all
-#.PHONY: otusb-librelane
 
 macros-librelane: ztimer-librelane ## Run LibreLane flow for macros
 .PHONY: caravel-librelane

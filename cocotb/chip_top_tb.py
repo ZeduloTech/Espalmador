@@ -374,6 +374,7 @@ def test_chip_top_runner(test : str):
         
         extra_env = {"TEST_NAME" : test}
         attrib = tests[test]
+        waves = True
 
         if ("skip_glnosdf" in attrib) and (not sdf and gl):
             skip_test(f"Test {test} can't be run with gate level netlist without SDF")
@@ -381,6 +382,10 @@ def test_chip_top_runner(test : str):
         
         if "uart" in attrib:
             extra_env.update({"EXPECT_UART" : attrib["uart"]})
+            
+        if ("no_wave" in attrib):
+            waves = False
+
 
         # allow a test to name its own Verilog top
         top = attrib.get("top", "")
@@ -415,7 +420,7 @@ def test_chip_top_runner(test : str):
             includes=includes,
             build_args=build_args,
             build_dir=f"sim_build/{test}" + ("_gl" if gl else ""),
-            waves=(test !="gdb"), #True, naps_add
+            waves=waves,
         )
 
         plusargs = add_plus_args
@@ -424,7 +429,7 @@ def test_chip_top_runner(test : str):
             hdl_toplevel=top,
             test_module="chip_top_tb,",
             plusargs=plusargs,
-            waves=(test !="gdb"), #True, naps_add
+            waves=waves, 
             testcase=testcase,
             extra_env=extra_env
         )
