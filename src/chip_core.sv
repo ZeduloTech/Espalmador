@@ -77,6 +77,9 @@ module chip_core #(
     wire ztimer_extpulse;
     wire ztimer_start;
     wire ztimer_stop;
+    
+    // Xtal
+    wire xtal_osc1, xtal_osc2;
 
     // #####################################################################
     // ############################# IO CONFIG #############################
@@ -150,8 +153,8 @@ module chip_core #(
 
     // XTAL driver IP
     (* keep, dont_touch *) XTAL xtal_driver (
-        .OSC1(analog[`PADA_XTAL_OSC1]),
-        .OSC2(analog[`PADA_XTAL_OSC2]),
+        .OSC1(xtal_osc1),
+        .OSC2(xtal_osc2),
         .VCLOCK(xtal_clk)
     );
     assign bidir_out[`PAD_SYS_CLK_FB] = xtal_clk;
@@ -346,6 +349,16 @@ module chip_core #(
     apad_helper apad_helper_stop (
         .PAD(analog[`PADA_ZTIMER_STOP]),
         .SIG(ztimer_stop)
+    );
+    
+    apad_helper apad_helper_osc1 (
+        .PAD(analog[`PADA_XTAL_OSC1]),
+        .SIG(xtal_osc1)
+    );
+    
+    apad_helper apad_helper_osc2 (
+        .PAD(analog[`PADA_XTAL_OSC2]),
+        .SIG(xtal_osc2)
     );
 
 endmodule

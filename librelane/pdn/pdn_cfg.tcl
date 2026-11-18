@@ -172,11 +172,11 @@ if { $::env(PDN_CORE_RING) == 1 } {
         #        -layers "$::env(PDN_CORE_HORIZONTAL_LAYER) $::env(PDN_VERTICAL_LAYER)"
         #}
 
-        if { [info exists ::env(PDN_CORE_VERTICAL_LAYER)] && [info exists ::env(PDN_CORE_HORIZONTAL_LAYER)] } {
-            add_pdn_connect \
-                -grid stdcell_grid \
-                -layers "$::env(PDN_CORE_VERTICAL_LAYER) $::env(PDN_CORE_HORIZONTAL_LAYER)"
-        }
+        #if { [info exists ::env(PDN_CORE_VERTICAL_LAYER)] && [info exists ::env(PDN_CORE_HORIZONTAL_LAYER)] } {
+            #add_pdn_connect \
+                #-grid stdcell_grid \
+                #-layers "$::env(PDN_CORE_VERTICAL_LAYER) $::env(PDN_CORE_HORIZONTAL_LAYER)"
+        #}
 
         add_pdn_connect \
             -grid stdcell_grid \
@@ -217,6 +217,7 @@ add_pdn_connect \
 # XTAL macro
 define_pdn_grid \
     -macro \
+    -grid_over_boundary \
     -instances i_chip_core.xtal_driver \
     -name xtal_macro \
     -starts_with POWER \
@@ -224,7 +225,11 @@ define_pdn_grid \
 
 add_pdn_connect \
     -grid xtal_macro \
-    -layers "Metal2 $::env(PDN_CORE_HORIZONTAL_LAYER)"
+    -layers "Metal2 $::env(PDN_VERTICAL_LAYER)"
+
+add_pdn_connect \
+    -grid xtal_macro \
+    -layers "Metal2 $::env(PDN_HORIZONTAL_LAYER)"
 
 #puts "$::env(SRAM_DEFINE)"
 #if { [info exists ::env(SRAM_DEFINE)] } {
