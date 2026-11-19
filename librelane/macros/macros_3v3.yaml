@@ -95,16 +95,16 @@ MACROS:
         - pdk_dir::libs.ref/gf180mcu_ocd_ip_sram/lib/gf180mcu_ocd_ip_sram__sram512x8m8wm1__ss_125C_3v00.lib
     instances:      ## Make sure to specify the SRAMs in pdn_cfg.tcl
       i_chip_core.usb.sram_0:
-        location: [888, 1570] #tight 2210 
+        location: [1038, 1570] #tight 2210 
         orientation: N
       i_chip_core.usb.sram_1:
-        location: [1278, 1700] #2520
+        location: [1428, 1700] #2520
         orientation: N
       i_chip_core.usb.sram_2:
-        location: [1668, 1700] #2830
+        location: [1818, 1700] #2830
         orientation: N
       i_chip_core.usb.sram_3:
-        location: [2058, 1700] #3140
+        location: [2208, 1700] #3140
         orientation: N
         
   caravel_core:
@@ -163,25 +163,40 @@ MACROS:
         location: [589.34, 2154.2]
         orientation: N
 
+  compensated_psTDC:
+    gds:
+      - dir::../pstdc/final/gds/compensated_psTDC.gds
+    lef:
+      - dir::../pstdc/final/lef/compensated_psTDC.lef
+    vh:
+      - dir::../pstdc/final/vh/pstdc_bb.v
+    instances:
+      i_chip_core.u_ztimer.sc_start.c_tdc:
+        location: [490, 1515]
+        orientation: N
+
+  uncompensated_psTDC:
+    gds:
+      - dir::../pstdc/final/gds/uncompensated_psTDC.gds
+    lef:
+      - dir::../pstdc/final/lef/uncompensated_psTDC.lef
+    vh:
+      - dir::../pstdc/final/vh/pstdc_bb.v
+    instances:
+      i_chip_core.u_ztimer.sc_stop.u_tdc:
+        location: [490, 1600]
+        orientation: N
+
   shrinking_tdc:
     gds:
       - dir::../pstdc/final/gds/shrinking_tdc.gds
     lef:
       - dir::../pstdc/final/lef/shrinking_tdc.lef
     vh:
-      - dir::../pstdc/final/vh/shrinking_tdc.vh
+      - dir::../pstdc/final/vh/pstdc_bb.v
     instances:
-      i_chip_core.u_ztimer.sc_start:
-        location: [490, 1515]
-        orientation: N
-      i_chip_core.u_ztimer.sc_stop:
-        location: [640, 1515]
-        orientation: N
-      i_chip_core.u_ztimer.sc_cal:
-        location: [490, 1665]
-        orientation: N
-      i_chip_core.u_ztimer.sc_direct:
-        location: [640, 1665]
+      i_chip_core.u_ztimer.sc_direct.pstdc:
+        location: [490, 1690]
         orientation: N
 
 ## This is an alternative method compared to
@@ -192,3 +207,7 @@ PDN_MACRO_CONNECTIONS:
 - "i_chip_core.usb.sram_1 VDD VSS VDD VSS"
 - "i_chip_core.usb.sram_2 VDD VSS VDD VSS"
 - "i_chip_core.usb.sram_3 VDD VSS VDD VSS"
+- "i_chip_core.u_ztimer.sc_start.c_tdc VDD VSS VDD VSS "
+- "i_chip_core.u_ztimer.sc_stop.u_tdc VDD VSS VDD VSS"
+- "i_chip_core.u_ztimer.sc_direct.pstdc VDD VSS VDD VSS"
+

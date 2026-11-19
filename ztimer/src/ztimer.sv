@@ -2,41 +2,51 @@
  * Copyright (c) 2026 Zedulo Sweden AB
  * SPDX-License-Identifier: Apache-2.0
  */
-/************************************************************************
-// Integration of sctimer (psTDC), clk_timer to SPI interface to read 
-// and clear register(s)
-// For the clk_timer module: 
-// When start is triggered, the timer begins to count
-// Triggering stop, ends the timing session and stores the count value(s) 
-// that corresponds to the elapsed count within the elapsed_time registers.
-
-// It also instantiates a looped delay line, which shrinks (makes shorter in time) a 
-// negative pulse each loop for a fixed amount, in our case around 30 ps.
-// At one point of the loop, there is a counter, which counts a number of rising edges,
-// effectively counting a number of loops that the pulse "survives" before being shrunk 
-// to zero length. The delay value of the loop is around 48 ns in our case, so counter 
-// increments once each 48 ns or so. Before the measurement, the loop should be "emptied"
-// and the counter reset to zero by the active-low reset input. The reset signal duration
-// should be no less than the loop delay and the next input signal could be applied no 
-// earlier than 20 ns before reset deassertion.
-
-// Criteria for the measurement completion is that the output counter has not changed 
-// for at least 2 loop periods (100 ns).
-// It also instantiates an SPI module that comes to read or clear the registers of 
-// interest 
-**************************************************************************/ 
-
-// reduce duplication
-`ifdef SIM
-   `define TDC_USE sctimer	
-`else
-   `define TDC_USE shrinking_tdc
-`endif
+/******************************************************************************** 
+zTimer
+ * Top-level integration of the clock-based timer (clk_timer), three
+ * pulse-shrinking Time-to-Digital Converter (psTDC) implementations,
+ * and an SPI interface for accessing and clearing measurement registers.
+ 
+ The design includes:
+ # 1. clk_timer:
+ *    Receives the input clock and controls the measurement sequence.
+ *    Start and stop events are triggered on the falling edge of their respective 
+ *    control signals. The timer records the elapsed count between the two events.
+ 
+ * 2. cla_counter24bit:
+ *    A 24-bit Carry-look-ahead adder that handles the counting logic of the timer
+ 
+ # 3. Uncompensated psTDC:
+ *    A pulse-shrinking TDC implementation with a resolution of approximately 32.5 ps.
+ 
+ # 4. Compensated psTDC:
+ *    A compensated pulse-shrinking TDC implementation with a resolution of 
+ *    approximately 22.7 ps.
+ 
+ # 5. Improved digital TDC:
+ *    An improved digital implementation with a resolution of approximately 28 ps.
+ *    Its glue-layer output is ANDed with the external pulse (extpulse) to support 
+ *    direct testing.
+ 
+ Each TDC implementation incorporates its own glue-layer logic, which
+ translates the timer control events into the active-low pulse required by the TDC.
+ 
+ # 5. SPI interface:
+ *    Provides access to the measurement registers, allowing stored 
+ *    measurement results to be read and cleared.
+ *    The three TDC implementations operate alongside the timer to support 
+ *    comparison and evaluation of their respective measurement resolutions.
+*********************************************************************************/
 
 module ztimer #(
-    parameter integer N_REGS = 5,
+    parameter integer N_REGS = 4,
 	parameter integer FLAT_COUNTER_REGISTERS = (N_REGS * 32)
 )(
+    `ifdef USE_POWER_PINS
+        inout VDD,
+        inout VSS,
+    `endif
     input wire clk_i,
     input wire rst_ni,
     
@@ -58,102 +68,86 @@ module ztimer #(
 
     wire [12:0] sc_start_count;
     wire [12:0] sc_stop_count;
-    wire [12:0] sc_cal_count;
     wire [12:0] sc_direct_count;
 	 
     reg sc_start_clear_n;
     reg sc_stop_clear_n;
-    reg sc_cal_clear_n;
     reg sc_direct_clear_n;
 
     wire clk_buffed;
     (* keep, dont_touch *) gf180mcu_as_sc_mcu7t3v3__clkbuff_8 clk_buf (
-	.A (clk_i),
-	.Y (clk_buffed)
+	    .A (clk_i),
+	    .Y (clk_buffed)
     );
        
     always @(posedge clk_buffed or negedge rst_ni) begin
         if (!rst_ni) begin
             sc_start_clear_n  <= 1'b1;
             sc_stop_clear_n   <= 1'b1;
-            sc_cal_clear_n    <= 1'b1;
             sc_direct_clear_n <= 1'b1;
         end else begin
             if (cnt_rst_en && (cnt_idx == 4'd1)) sc_start_clear_n  <= ~sc_start_clear_n;
             if (cnt_rst_en && (cnt_idx == 4'd2)) sc_stop_clear_n   <= ~sc_stop_clear_n;
-            if (cnt_rst_en && (cnt_idx == 4'd3)) sc_cal_clear_n    <= ~sc_cal_clear_n;
-            if (cnt_rst_en && (cnt_idx == 4'd4)) sc_direct_clear_n <= ~sc_direct_clear_n;
+            if (cnt_rst_en && (cnt_idx == 4'd3)) sc_direct_clear_n <= ~sc_direct_clear_n;
         end
     end
     
     assign counters_i[0 * 32 +: 32] = t0_elapsed_time;
     assign counters_i[1 * 32 +: 32] = {sc_start_clear_n, 18'h0, sc_start_count};  //subclock start
     assign counters_i[2 * 32 +: 32] = {sc_stop_clear_n, 18'h0, sc_stop_count};   //subclock stop
-    assign counters_i[3 * 32 +: 32] = {sc_cal_clear_n, 18'h0, sc_cal_count};    //subclock calibration
-    assign counters_i[4 * 32 +: 32] = {sc_direct_clear_n, 18'h0, sc_direct_count}; //direct subclock
+    assign counters_i[3 * 32 +: 32] = {sc_direct_clear_n, 18'h0, sc_direct_count}; //direct subclock
+
+
+    clk_timer u_timer_xtal (
+		.clk_i         (clk_i),
+		.rst_n         (rst_ni),
+		.clear         (cnt_rst_en && (cnt_idx == 4'd0)),
+		.start         (start_i),
+		.stop          (stop_i),
+		.elapsed_count (t0_elapsed_time)
+	);
+
 
 //sub-clock from start input to next rising edge of clock
-	wire sc_start_pulse;
-	ss2p ss2p_start(
-    .start(start_i), 
-    .stop(clk_i),
-    .rst_n(sc_start_clear_n),
-    .pulse(sc_start_pulse)
+	compensated_sctimer_wrapper sc_start(
+	`ifdef USE_POWER_PINS
+	    .VDD        (VDD),
+        .VSS        (VSS),
+    `endif
+        .A          (start_i),
+        .B          (clk_i),
+        .rst_n      (sc_start_clear_n),
+        .q_out      (sc_start_count)
     );
 
-	(* keep, dont_touch *) `TDC_USE sc_start(
-    .rst_n (sc_start_clear_n),
-    .pulse_in(sc_start_pulse),
-    .count(sc_start_count)
-	 );
 
-//sub-clock from stop input to next rising edge of clock
-	wire sc_stop_pulse;
-	ss2p ss2p_stop(
-    .start(stop_i), 
-    .stop(clk_i),
-    .rst_n(sc_stop_clear_n),
-    .pulse(sc_stop_pulse)
+//sub-clock from stop input to next rising edge of clock / direct test
+	uncompensated_sctimer_wrapper sc_stop(
+	`ifdef USE_POWER_PINS
+	    .VDD        (VDD),
+        .VSS        (VSS),
+    `endif
+        .A          (stop_i),
+        .B          (clk_i),
+        .rst_n      (sc_stop_clear_n),
+        .extpulse   (extpulse),
+        .q_out      (sc_stop_count)
     );
+    
+    
 	 
-	(* keep, dont_touch *) `TDC_USE sc_stop(
-    .rst_n (sc_stop_clear_n),
-    .pulse_in(sc_stop_pulse),
-    .count(sc_stop_count)
-	 );
-
-    //sub-clock calibration, measures time for half a clock period
-
-    wire sc_cal_pulse;
-	ss2p ss2p_cal(
-    .start(clk_i), 
-    .stop(~clk_i), 
-    .rst_n(sc_cal_clear_n),
-    .pulse(sc_cal_pulse)
+     shrinking_tdc_wrapper sc_direct(
+     `ifdef USE_POWER_PINS
+	    .VDD        (VDD),
+        .VSS        (VSS),
+     `endif
+        .A          (start_i),
+        .B          (stop_i),
+        .rst_n      (sc_direct_clear_n),
+        .pulse_in   (extpulse),
+        .count      (sc_direct_count)
     );
-
-	(* keep, dont_touch *) `TDC_USE sc_cal(
-    .rst_n (sc_cal_clear_n),
-    .pulse_in(sc_cal_pulse),
-    .count(sc_cal_count)
-	 );
-	 
-    //sub-clock taking in external input
-	(* keep, dont_touch *) `TDC_USE sc_direct(
-    .rst_n (sc_direct_clear_n),
-    .pulse_in(extpulse),
-    .count(sc_direct_count)
-	 );
-
-	 clk_timer u_timer_xtal (
-		  .clk_i         (clk_i),
-		  .rst_n         (rst_ni),
-		  .clear         (cnt_rst_en && (cnt_idx == 4'd0)),
-		  .start         (start_i),
-		  .stop          (stop_i),
-		  .elapsed_count (t0_elapsed_time)
-	);
-	
+    
 	
     spi_device #(
 	    .FLAT_COUNTER_REGISTERS (FLAT_COUNTER_REGISTERS),

@@ -231,6 +231,18 @@ add_pdn_connect \
     -grid xtal_macro \
     -layers "Metal2 $::env(PDN_HORIZONTAL_LAYER)"
 
+# ztimer psTDC macros — VDD/VSS pins on Metal4
+define_pdn_grid \
+    -macro \
+    -instances "i_chip_core.u_ztimer.sc_start.c_tdc i_chip_core.u_ztimer.sc_stop.u_tdc i_chip_core.u_ztimer.sc_direct.pstdc" \
+    -name tdc_macro \
+    -starts_with POWER \
+    -halo "$::env(PDN_HORIZONTAL_HALO) $::env(PDN_VERTICAL_HALO)"
+
+add_pdn_connect \
+    -grid tdc_macro \
+    -layers "Metal4 Metal5"
+
 #puts "$::env(SRAM_DEFINE)"
 #if { [info exists ::env(SRAM_DEFINE)] } {
     #if {$::env(SRAM_DEFINE) == "SRAM_gf180mcu_ocd_ip_sram"} {

@@ -247,6 +247,11 @@ module chip_core #(
 
 
    (* keep, dont_touch *) ztimer  u_ztimer (
+	`ifdef USE_POWER_PINS
+	.VDD(VDD),
+	.VSS(VSS),
+	`endif
+
         .clk_i         (core_clk),   // post-mux chip clock
         .rst_ni        (rst_n),
 

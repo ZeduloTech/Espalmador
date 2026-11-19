@@ -9,7 +9,7 @@
 ******************************************************/
 
 module spi_device #(
-    parameter integer N_REGS = 5,
+    parameter integer N_REGS = 4,
 	parameter integer FLAT_COUNTER_REGISTERS = (N_REGS * 32)
 )(
     input wire clk_i,
