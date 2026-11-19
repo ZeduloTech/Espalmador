@@ -42,7 +42,6 @@ create_clock -name osc_clk1 -period $osc_period [get_pins {pll.ringosc1_clk_buf/
 create_generated_clock -name flash_clk -source [get_pins flash_clk_buf/Y] -divide_by 2 [get_ports flash_clk_frame]
 create_generated_clock -name user_wb_clk -source [get_pins user_wb_clk_buf/Y] -divide_by 1 [get_ports user_wb_clk_o]
 
-set_clock_uncertainty 1 [get_clocks {hk_serial_clk hk_serial_load}]
 set_clock_uncertainty 1 [get_clocks {flash_clk}]
 set_clock_uncertainty 0.1 [get_clocks clk]
 
@@ -77,13 +76,13 @@ set wb_out [get_ports [list user_wb_adr_o* user_wb_sel_o* user_wb_dat_o* user_wb
 set wb_in [get_ports user_wb_*_i*]
 set_output_delay $caravel_out_min_delay -min -clock [get_clocks {user_wb_clk}] -reference [get_ports user_wb_clk_o] $wb_out
 set_output_delay $caravel_out_max_delay -max -clock [get_clocks {user_wb_clk}] -reference [get_ports user_wb_clk_o] $wb_out
-set_input_delay $caravel_in_min_delay -min -clock [get_clocks {user_wb_clk}] -reference [get_ports user_wb_clk_o] $wb_in
-set_input_delay $wb_in_max_delay -max -clock [get_clocks {user_wb_clk}] -reference [get_ports user_wb_clk_o] $wb_in
+set_input_delay $caravel_in_min_delay -min -clock [get_clocks {user_wb_clk}] $wb_in
+set_input_delay $wb_in_max_delay -max -clock [get_clocks {user_wb_clk}] $wb_in
 
 ## Flash IO constraints, flash clock period is 4x of system and strobed at falling edge
 set_output_delay -min [expr $clk_period * 0.3] -clock [get_clocks {flash_clk}] -reference [get_ports flash_clk_frame] [get_ports [list flash_csb* flash_io*_do flash_io*_*e]]
 set_output_delay -max [expr $clk_period * 0.6] -clock [get_clocks {flash_clk}] -reference [get_ports flash_clk_frame] [get_ports [list flash_csb* flash_io*_do flash_io*_*e]]
-set_input_delay  $caravel_in_max_delay -clock [get_clocks {flash_clk}] -reference [get_ports flash_clk_frame] [get_ports flash_io*_di]
+set_input_delay  $caravel_in_max_delay -clock [get_clocks {flash_clk}] [get_ports flash_io*_di]
 
 ## MAX FANOUT
 set_max_fanout $::env(MAX_FANOUT_CONSTRAINT) [current_design]
