@@ -29,6 +29,8 @@ module uncompensated_psTDC (
 	output Q7, Q8, Q9, Q10, Q11, Q12
 ); 
 
+endmodule 
+
 (* blackbox *)
 module shrinking_tdc (
 `ifdef USE_POWER_PINS
@@ -44,4 +46,3 @@ module shrinking_tdc (
 
 endmodule
 
-endmodule
