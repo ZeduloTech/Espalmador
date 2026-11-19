@@ -117,34 +117,34 @@ module ztimer #(
         .A          (start_i),
         .B          (clk_i),
         .rst_n      (sc_start_clear_n),
-        .q_out      (sc_start_count)
+        .count      (sc_start_count)
     );
 
 
-//sub-clock from stop input to next rising edge of clock / direct test
+//sub-clock taking in external input/ from start and stop
 	uncompensated_sctimer_wrapper sc_stop(
 	`ifdef USE_POWER_PINS
 	    .VDD        (VDD),
         .VSS        (VSS),
     `endif
-        .A          (stop_i),
-        .B          (clk_i),
-        .rst_n      (sc_stop_clear_n),
+        .A          (start_i),
+        .B          (stop_i),
+        .rst_n      (sc_direct_clear_n),
         .extpulse   (extpulse),
-        .q_out      (sc_stop_count)
+        .count      (sc_stop_count)
     );
-    
-    
-	 
+  
+  
+//sub-clock from stop input to next rising edge of clock  
      shrinking_tdc_wrapper sc_direct(
      `ifdef USE_POWER_PINS
 	    .VDD        (VDD),
         .VSS        (VSS),
      `endif
-        .A          (start_i),
-        .B          (stop_i),
-        .rst_n      (sc_direct_clear_n),
-        .pulse_in   (extpulse),
+        .A          (stop_i),
+        .B          (clk_i),
+        .rst_n      (sc_stop_clear_n),
+        .extpulse   (extpulse),
         .count      (sc_direct_count)
     );
     
