@@ -8100,11 +8100,13 @@ always @(posedge sys_clk) begin
         mgmtsoc_spi_clk_divisor_delayed <= 10'd0;
         mgmtsoc_dq_oe <= 4'd0;
         mgmtsoc_sr_out <= 32'd0;
+        mgmtsoc_sr_out_cnt <= 0;
         mgmtsoc_sr_in <= 32'd0;
         mgmtsoc_no_read <= 1'd0;
         mgmtsoc_last_sink_width <= 4'd0;
         mgmtsoc_mmap_source_payload_clk_div <= 10'd0;
         mgmtsoc_mmap_burst_cs <= 1'd0;
+        mgmtsoc_mmap_burst_adr <= 30'd0; // added by egor
         mgmtsoc_mmap_count <= 9'd256;
         mgmtsoc_mmap_clk_divisor_storage <= 10'd0;
         mgmtsoc_mmap_clk_divisor_re <= 1'd0;

@@ -153,6 +153,7 @@ copy-final: ## Copy final output files from the last run
 	cp -r librelane/runs/${RUN_TAG}/final/ final/
 	md5sum final/gds/chip_top.gds > final/gds/${CHIP_NAME}.gds.md5sum
 	gzip -fc9 final/gds/chip_top.gds > final/gds/${CHIP_NAME}.gds.gz
+	tar -I 'xz -9' -cvf final/sdf.tar.xz final/sdf
 .PHONY: copy-final
 
 render-image: # Render an image from the final layout (after copy-final)

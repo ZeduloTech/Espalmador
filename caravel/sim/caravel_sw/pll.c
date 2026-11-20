@@ -27,6 +27,7 @@
  */
 
 // Test checkpoint for the testbench
+void pll_test_cycle() __attribute__((section(".data")));
 void pll_test_cycle()
 {
     reg_clk_out_dest = 0x6;
