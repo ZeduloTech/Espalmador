@@ -49,4 +49,5 @@ copy-final: ## Copy final output files from the last run
 	gzip -f9 final/spef/nom/*.spef
 	gzip -f9 final/spef/max/*.spef
 	gzip -f9 final/spef/min/*.spef
+	tar -I 'xz -9' -cvf final/sdf.tar.xz final/sdf
 .PHONY: copy-final

@@ -15,7 +15,8 @@ module jtag_tb;
 
     reg clock_r = 1'b0;
     reg rstb_r;
-    reg power1;
+    wire VDD = 1'b1;
+    wire VSS = 1'b0;
 
     // inout ports need nets, not regs
     wire clock = clock_r;
@@ -46,7 +47,6 @@ module jtag_tb;
     always #10.42 clock_r <= (clock_r === 1'b0);    // 48 MHz
 
     initial begin rstb_r = 1'b0; #1000; rstb_r = 1'b1; end
-    initial begin power1 = 1'b0; #2000; power1 = 1'b1; end
 
     `define CHIP_TOP_HIER chip
     `include "sdf.vh"
@@ -55,8 +55,8 @@ module jtag_tb;
 
     chip_top chip (
         `ifdef USE_POWER_PINS
-        .VDD(power1),
-        .VSS(1'b0),
+        .VDD(VDD),
+        .VSS(VSS),
         `endif
         .clk_PAD(clock),
         .rst_n_PAD(RSTB),

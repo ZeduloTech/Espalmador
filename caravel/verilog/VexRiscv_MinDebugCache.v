@@ -7141,8 +7141,13 @@ module FlowCCByToggle (
   assign io_output_payload_write = outputArea_flow_payload_write;
   assign io_output_payload_data = outputArea_flow_payload_data;
   assign io_output_payload_address = outputArea_flow_payload_address;
-  always @(posedge io_jtag_tck) begin
-    if(io_input_valid) begin
+  always @(posedge io_jtag_tck or posedge debugReset) begin
+    if (debugReset) begin
+        inputArea_target <= 1'b1;
+        inputArea_data_write <= 1'b1;
+        inputArea_data_data <= 1'b1;
+        inputArea_data_address <= 1'b1;
+    end else if(io_input_valid) begin
       inputArea_target <= (! inputArea_target);
       inputArea_data_write <= io_input_payload_write;
       inputArea_data_data <= io_input_payload_data;
@@ -7318,9 +7323,14 @@ module BufferCC (
   end
 
   assign io_dataOut = buffers_1;
-  always @(posedge clk) begin
-    buffers_0 <= io_dataIn;
-    buffers_1 <= buffers_0;
+  always @(posedge clk or posedge debugReset) begin
+    if(debugReset) begin
+      buffers_0 <= 1'b1;
+      buffers_1 <= 1'b1;
+    end else begin
+        buffers_0 <= io_dataIn;
+        buffers_1 <= buffers_0;
+    end
   end
 
 

@@ -1,5 +1,6 @@
 // Simulation wrapper around chip_top to test Caravel
 
+`timescale 1 ns / 1 ps
 `default_nettype wire
 `include "pinout.vh"
 `include "defines.v"
@@ -32,6 +33,10 @@ module caravel #(
     
     assign (weak1, weak0) in_pads = {NUM_INPUT_PADS{1'b0}};
     assign (weak1, weak0) analog_pads = {NUM_ANALOG_PADS{1'b0}};
+    
+    assign (weak1, weak0) bidir_pads[`PAD_JTAG_TCK] = 1'b0;
+    assign (weak1, weak0) bidir_pads[`PAD_JTAG_TMS] = 1'b0;
+    assign (weak1, weak0) bidir_pads[`PAD_JTAG_TDI] = 1'b0;
 
     chip_top chip (
         `ifdef USE_POWER_PINS

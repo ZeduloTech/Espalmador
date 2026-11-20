@@ -200,7 +200,8 @@ module usb_tb;
   `endif
 
     //debug wb rdata
- // `ifdef VERBOSE
+  `ifdef VERBOSE
+  `ifndef GL
     always @(posedge clock) begin
         if (uut.chip.i_chip_core.usb.wb_stb_i && uut.chip.i_chip_core.usb.wb_cyc_i &&
             !uut.chip.i_chip_core.usb.wb_we_i && uut.chip.i_chip_core.usb.wb_ack_o) begin
@@ -221,7 +222,8 @@ module usb_tb;
                 uut.chip.i_chip_core.usb.wb_dat_o);
         end
     end
- // `endif
+  `endif
+  `endif
 
     //debug sram w/r
    `ifdef VERBOSE
