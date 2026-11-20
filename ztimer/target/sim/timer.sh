@@ -6,4 +6,4 @@ clk_timer_tb.sv \
 
 
 #To show output to terminal
-vvp a.out
+vvp ctimer.out

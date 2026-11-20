@@ -7,7 +7,7 @@ module clk_timer_tb;
 	reg clear;					// Async active-high clear
 	reg start;
 	reg stop;
-	wire [31:0] debug_count;
+	//wire [31:0] debug_count;
 	wire [31:0] elapsed_count;	
 
 	// clk_timer instance
@@ -17,7 +17,7 @@ module clk_timer_tb;
 		.clear(clear),
 		.start(start),
 		.stop(stop),
-		.debug_count(debug_count),
+		//.debug_count(debug_count),
 		.elapsed_count(elapsed_count)
 	);
 	

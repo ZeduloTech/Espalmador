@@ -20,8 +20,7 @@ module shrinking_tdc_wrapper (
         .rst_n     (rst_n),
         .count     (count),
         .A         (A),
-        .B         (B),
-        .pulse_in  (extpulse)
-    );
+        .B         (B)
+        );
 
 endmodule

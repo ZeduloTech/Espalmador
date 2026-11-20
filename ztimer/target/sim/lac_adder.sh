@@ -5,4 +5,4 @@ cla_counter_24bit_tb.sv \
 
 
 #To show output to terminal
-vvp a.out
+vvp lac.out

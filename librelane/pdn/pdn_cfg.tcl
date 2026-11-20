@@ -234,7 +234,7 @@ add_pdn_connect \
 # ztimer psTDC macros — VDD/VSS pins on Metal4
 define_pdn_grid \
     -macro \
-    -instances "i_chip_core.u_ztimer.sc_start.c_tdc i_chip_core.u_ztimer.sc_stop.u_tdc i_chip_core.u_ztimer.sc_direct.pstdc" \
+    -instances "i_chip_core.u_ztimer.sc_start.c_tdc i_chip_core.u_ztimer.sc_stop.pstdc i_chip_core.u_ztimer.sc_direct.u_tdc" \
     -name tdc_macro \
     -starts_with POWER \
     -halo "$::env(PDN_HORIZONTAL_HALO) $::env(PDN_VERTICAL_HALO)"
