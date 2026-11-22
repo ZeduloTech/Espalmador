@@ -112,16 +112,19 @@ MACROS:
       - dir::../caravel/final/gds/caravel_core.gds.gz
     lef:
       - dir::../caravel/final/lef/caravel_core.lef
+    nl:
+      - dir::../caravel/final/nl/caravel_core.nl.v
     pnl:
       - dir::../caravel/final/pnl/caravel_core.pnl.v
     lib:
       "*tt*" : [ dir::../caravel/final/lib/nom_tt_025C_3v30/caravel_core__nom_tt_025C_3v30.lib ]
       "*ff*" : [ dir::../caravel/final/lib/min_ff_n40C_3v60/caravel_core__min_ff_n40C_3v60.lib ]
       "*ss*" : [ dir::../caravel/final/lib/max_ss_125C_3v00/caravel_core__max_ss_125C_3v00.lib ]
-    spef:
-      "*tt*" : [ dir::../caravel/final/spef/nom/caravel_core.nom.spef.gz ]
-      "*ff*" : [ dir::../caravel/final/spef/min/caravel_core.min.spef.gz ]
-      "*ss*" : [ dir::../caravel/final/spef/max/caravel_core.max.spef.gz ]
+    # ! macro SPEF is broken in current librelane https://github.com/librelane/librelane/issues/1075 !
+    #spef:
+      #"*tt*" : [ dir::../caravel/final/spef/nom/caravel_core.nom.spef.gz ]
+      #"*ff*" : [ dir::../caravel/final/spef/min/caravel_core.min.spef.gz ]
+      #"*ss*" : [ dir::../caravel/final/spef/max/caravel_core.max.spef.gz ]
     instances:
       i_chip_core.caravel:
         location: [490, 475]

@@ -107,22 +107,22 @@ add_pdn_stripe \
     -grid stdcell_grid \
     -layer Metal5 \
     -width $::env(FP_PDN_VWIDTH) \
-    -pitch 100 \
-    -offset 700.62 \
-    -spacing 9.975 \
-    -number_of_straps 1 \
-    -starts_with POWER -extend_to_core_ring
-
-# stripes for brownout
-add_pdn_stripe \
-    -grid stdcell_grid \
-    -layer Metal5 \
-    -width $::env(FP_PDN_HWIDTH) \
-    -pitch 100 \
-    -offset 677 \
+    -pitch 15 \
+    -offset 760 \
     -spacing 5 \
     -number_of_straps 1 \
-    -starts_with POWER -extend_to_core_ring
+    -starts_with GROUND -extend_to_core_ring
+
+# stripes for brownout
+#add_pdn_stripe \
+    #-grid stdcell_grid \
+    #-layer Metal5 \
+    #-width $::env(FP_PDN_HWIDTH) \
+    #-pitch 100 \
+    #-offset 677 \
+    #-spacing 5 \
+    #-number_of_straps 1 \
+    #k-starts_with POWER -extend_to_core_ring
 
 # Adds the core ring if enabled.
 if { $::env(FP_PDN_CORE_RING) == 1 } {
@@ -144,7 +144,7 @@ define_pdn_grid \
     -default \
     -name macro \
     -starts_with POWER \
-    -halo "0 0"
+    -halo "2 2"
 
 add_pdn_connect \
     -grid macro \

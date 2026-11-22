@@ -6,6 +6,7 @@
 
 set clk_period $::env(CLOCK_PERIOD)
 set osc_period 12
+set jtag_period 100
 set hkspi_clk_period [expr $clk_period * 2]
 
 source [file dirname [info script]]/sdc_defs.tcl
@@ -42,6 +43,9 @@ create_clock -name osc_clk1 -period $osc_period [get_pins {pll.ringosc1_clk_buf/
 create_generated_clock -name flash_clk -source [get_pins flash_clk_buf/Y] -divide_by 2 [get_ports flash_clk_frame]
 create_generated_clock -name user_wb_clk -source [get_pins user_wb_clk_buf/Y] -divide_by 1 [get_ports user_wb_clk_o]
 
+## JTAG clock
+create_clock -name jtag_clk -period $jtag_period [get_port jtag_tck]
+
 set_clock_uncertainty 1 [get_clocks {flash_clk}]
 set_clock_uncertainty 0.1 [get_clocks clk]
 
@@ -50,7 +54,8 @@ set_clock_groups \
    -asynchronous \
    -group [get_clocks [list clk flash_clk user_wb_clk wbbd_sck]] \
    -group [get_clocks [list hkspi_clk hk_csclk]]\
-   -group [get_clocks [list osc_clk0 osc_clk1]]
+   -group [get_clocks [list osc_clk0 osc_clk1]] \
+   -group [get_clocks jtag_clk]
    
 if { [info exists ::env(OPENLANE_SDC_IDEAL_CLOCKS)] && $::env(OPENLANE_SDC_IDEAL_CLOCKS) } {
     unset_propagated_clock [all_clocks]

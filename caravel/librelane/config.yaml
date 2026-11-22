@@ -5,7 +5,7 @@ meta:
   substituting_steps:
     
     # Save time
-    #Magic.DRC: null                 
+    Magic.DRC: null                 
     #KLayout.DRC: null
     #OpenROAD.IRDropReport: null
     #Magic.SpiceExtraction: null    
@@ -37,6 +37,9 @@ VERILOG_FILES:
 - dir::../verilog/housekeeping.v
 - dir::../verilog/housekeeping_spi.v
 - dir::../../brownout/verilog/brownout_wrapper.v
+
+EXTRA_LIBS: [ref::$PDKPATH/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib]
+
 MACROS:
   gf180_ram_1024x8_wrapper:
     gds:
@@ -47,35 +50,35 @@ MACROS:
       - dir::../../ip/sram/gf180_ram_1024x8_wrapper.vh
     lib:
       "*tt*" : [ dir::../../ip/sram/gf180_ram_1024x8_wrapper__tt_025C_3v30.lib ]
-      "*ss*" : [ dir::../../ip/sram/gf180_ram_1024x8_wrapper__tt_025C_3v30.lib ]
+      "*ss*" : [ dir::../../ip/sram/gf180_ram_1024x8_wrapper__ss_125C_3v00.lib ]
       "*ff*" : [ dir::../../ip/sram/gf180_ram_1024x8_wrapper__ff_n40C_3v60.lib ]
       
     instances:  
       # Bank 00 - left group
       soc.core.sram.ram1024x32_00.RAM00:
-        location: [140, 65]
+        location: [110, 50]
         orientation: S
       soc.core.sram.ram1024x32_00.RAM01:
-        location: [443.30, 65]
+        location: [413.30, 50]
         orientation: S
       soc.core.sram.ram1024x32_00.RAM02:
-        location: [746.60, 65]
+        location: [716.60, 50]
         orientation: S
       soc.core.sram.ram1024x32_00.RAM03:
-        location: [1049.90, 65]
+        location: [1019.90, 50]
         orientation: S
       # Bank 01 - rigth group
       soc.core.sram.ram1024x32_01.RAM00:
-        location: [1630, 75] #1310
+        location: [1630, 50] #1310
         orientation: S
       soc.core.sram.ram1024x32_01.RAM01:
-        location: [1933.30, 75] #1613
+        location: [1933.30, 50] #1613
         orientation: S
       soc.core.sram.ram1024x32_01.RAM02:
-        location: [2236.60, 75] #1916
+        location: [2236.60, 50] #1916
         orientation: S
       soc.core.sram.ram1024x32_01.RAM03:
-        location: [2539.90, 75] #2219
+        location: [2539.90, 50] #2219
         orientation: S
 
   ring_osc2x13:
@@ -89,13 +92,14 @@ MACROS:
       "*tt*" : [ dir::../ring_osc2x13/final/lib/nom_tt_025C_5v00/ring_osc2x13__nom_tt_025C_5v00.lib ]
       "*ss*" : [ dir::../ring_osc2x13/final/lib/nom_ss_125C_4v50/ring_osc2x13__nom_ss_125C_4v50.lib ]
       "*ff*" : [ dir::../ring_osc2x13/final/lib/nom_ff_n40C_5v50/ring_osc2x13__nom_ff_n40C_5v50.lib ]
-    spef:
-      "*tt*" : [ dir::../ring_osc2x13/final/spef/nom/ring_osc2x13.nom.spef]
-      "*ss*" : [ dir::../ring_osc2x13/final/spef/max/ring_osc2x13.max.spef]
-      "*ff*" : [ dir::../ring_osc2x13/final/spef/min/ring_osc2x13.min.spef]
+    # ! macro SPEF is broken in current librelane https://github.com/librelane/librelane/issues/1075 !
+    #spef:
+      #"*tt*" : [ dir::../ring_osc2x13/final/spef/nom/ring_osc2x13.nom.spef]
+      #"*ss*" : [ dir::../ring_osc2x13/final/spef/max/ring_osc2x13.max.spef]
+      #"*ff*" : [ dir::../ring_osc2x13/final/spef/min/ring_osc2x13.min.spef]
     instances:  
       pll.ringosc:
-        location: [2500, 700] #[2500, 700]
+        location: [2500, 750] #[2500, 700]
         orientation: N
 
   por_3v3_selfbiased:
@@ -107,7 +111,7 @@ MACROS:
       - dir::../../ip/por_3v3_selfbiased/verilog/por_3v3_selfbiased.v
     instances:  
       por_inst:
-        location: [2617, 700] #[2617, 700]
+        location: [2617, 750] #[2617, 700]
         orientation: MX
 
   brownout:
@@ -119,7 +123,7 @@ MACROS:
       - dir::../../brownout/verilog/brownout_bb.v
     instances:
       bod.u_bod:
-        location: [2785, 710] # 2760
+        location: [2785, 777] # 2760
         orientation: N
 
 PDN_MACRO_CONNECTIONS:
@@ -148,7 +152,7 @@ GND_NETS:
 
 # Clock, period should be consistent with sdc_defs.tcl
 CLOCK_PORT: "clock_core"
-CLOCK_PERIOD: 20 
+CLOCK_PERIOD: 20.8 
 
 ############################ Floorplanning ############################# 
 
@@ -189,38 +193,40 @@ PDN_CFG: dir::pdn_cfg.tcl
 ############################### Placement ############################## 
 
 
-PL_TARGET_DENSITY_PCT: 65
+PL_TARGET_DENSITY_PCT: 60
 PL_KEEP_RESIZE_BELOW_OVERFLOW: 0
 PL_TIMING_DRIVEN: True
 PL_RESIZER_ALLOW_SETUP_VIOS: True
-PL_RESIZER_FIX_HOLD_FIRST: True
-PL_RESIZER_HOLD_SLACK_MARGIN: 0.1 #0.6
+#PL_RESIZER_FIX_HOLD_FIRST: True
+PL_RESIZER_HOLD_SLACK_MARGIN: 0.5 #0.6
 PL_RESIZER_SETUP_SLACK_MARGIN: 0.2
 PL_RESIZER_HOLD_MAX_BUFFER_PCT: 100
 
-PL_MAX_DISPLACEMENT_X: 700
-PL_MAX_DISPLACEMENT_Y: 400
+PL_MAX_DISPLACEMENT_X: 500
+PL_MAX_DISPLACEMENT_Y: 200
 
 #RSZ_DONT_TOUCH_RX: .*clk_buf
 
-DESIGN_REPAIR_MAX_WIRE_LENGTH: 1500
+DESIGN_REPAIR_MAX_WIRE_LENGTH: 2000
 DESIGN_REPAIR_MAX_SLEW_PCT: 25
 
 ############################### Routing ################################
 
 # following is required to fix antennas
-DIODE_ON_PORTS: in
-GRT_ANTENNA_MARGIN: 20 #5
-GRT_ANTENNA_ITERS: 10 #2
+#DIODE_ON_PORTS: in
+GRT_ANTENNA_MARGIN: 5
+GRT_ANTENNA_ITERS: 2
+GRT_ANTENNA_REPAIR_JUMPER_ONLY: True
 
 RUN_POST_GRT_RESIZER_TIMING: True
-GRT_RESIZER_HOLD_SLACK_MARGIN: 0.2
+GRT_RESIZER_HOLD_SLACK_MARGIN: 0.6
 GRT_RESIZER_SETUP_SLACK_MARGIN: 0.2
 GRT_RESIZER_HOLD_MAX_BUFFER_PCT: 100
 GRT_RESIZER_ALLOW_SETUP_VIOS: True
 #GRT_RESIZER_FIX_HOLD_FIRST: True
 GRT_ALLOW_CONGESTION: True
-#GRT_ADJUSTMENT: 0.30
+RT_CLOCK_MAX_LAYER: Metal3
+GRT_ADJUSTMENT: 0.2
 DRT_ANTENNA_REPAIR_ITERS: 10
 
 # To disable ports buffering & wire repair with dly cells as they degrade timing
