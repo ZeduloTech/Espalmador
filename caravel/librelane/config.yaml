@@ -5,7 +5,7 @@ meta:
   substituting_steps:
     
     # Save time
-    Magic.DRC: null                 
+    #Magic.DRC: null                 
     #KLayout.DRC: null
     #OpenROAD.IRDropReport: null
     #Magic.SpiceExtraction: null    
@@ -152,7 +152,7 @@ GND_NETS:
 
 # Clock, period should be consistent with sdc_defs.tcl
 CLOCK_PORT: "clock_core"
-CLOCK_PERIOD: 20.8 
+CLOCK_PERIOD: 20 
 
 ############################ Floorplanning ############################# 
 
@@ -165,7 +165,8 @@ FP_PIN_ORDER_CFG: dir::pin.cfg
 FP_IO_MIN_DISTANCE: 10
 FP_IO_VTHICKNESS_MULT: 4
 FP_IO_HTHICKNESS_MULT: 4
-
+IO_PIN_H_EXTENSION: 2
+IO_PIN_V_EXTENSION: 2
 #FP_MACRO_VERTICAL_HALO: 5
 
 ################################ PDN ################################### 
@@ -198,7 +199,7 @@ PL_KEEP_RESIZE_BELOW_OVERFLOW: 0
 PL_TIMING_DRIVEN: True
 PL_RESIZER_ALLOW_SETUP_VIOS: True
 #PL_RESIZER_FIX_HOLD_FIRST: True
-PL_RESIZER_HOLD_SLACK_MARGIN: 0.5 #0.6
+PL_RESIZER_HOLD_SLACK_MARGIN: 0.2 #0.6
 PL_RESIZER_SETUP_SLACK_MARGIN: 0.2
 PL_RESIZER_HOLD_MAX_BUFFER_PCT: 100
 
@@ -207,26 +208,25 @@ PL_MAX_DISPLACEMENT_Y: 200
 
 #RSZ_DONT_TOUCH_RX: .*clk_buf
 
-DESIGN_REPAIR_MAX_WIRE_LENGTH: 2000
+DESIGN_REPAIR_MAX_WIRE_LENGTH: 1500
 DESIGN_REPAIR_MAX_SLEW_PCT: 25
 
 ############################### Routing ################################
 
 # following is required to fix antennas
-#DIODE_ON_PORTS: in
+DIODE_ON_PORTS: in
 GRT_ANTENNA_MARGIN: 5
 GRT_ANTENNA_ITERS: 2
-GRT_ANTENNA_REPAIR_JUMPER_ONLY: True
 
 RUN_POST_GRT_RESIZER_TIMING: True
-GRT_RESIZER_HOLD_SLACK_MARGIN: 0.6
+GRT_RESIZER_HOLD_SLACK_MARGIN: 0.3
 GRT_RESIZER_SETUP_SLACK_MARGIN: 0.2
 GRT_RESIZER_HOLD_MAX_BUFFER_PCT: 100
 GRT_RESIZER_ALLOW_SETUP_VIOS: True
 #GRT_RESIZER_FIX_HOLD_FIRST: True
 GRT_ALLOW_CONGESTION: True
 RT_CLOCK_MAX_LAYER: Metal3
-GRT_ADJUSTMENT: 0.2
+GRT_ADJUSTMENT: 0.3
 DRT_ANTENNA_REPAIR_ITERS: 10
 
 # To disable ports buffering & wire repair with dly cells as they degrade timing
