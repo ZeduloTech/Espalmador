@@ -241,7 +241,7 @@ def test_chip_top_runner(test : str):
         sources.append(proj_path / "../caravel/final/pnl/caravel_core.pnl.v")
         sources.append(proj_path / "../final/pnl/chip_top.pnl.v")
         
-        sources.append(proj_path / "../pstdc/final/pnl/shrinking_tdc.pnl.v"),
+        #sources.append(proj_path / "../pstdc/final/pnl/shrinking_tdc.pnl.v"),
 
         defines.update({"GL" : 1, "USE_POWER_PINS": 1})
         if sdf:
@@ -258,6 +258,7 @@ def test_chip_top_runner(test : str):
         
         # Timer IP
         sources += (proj_path / "../ztimer/src/").glob("*.sv")
+        sources += (proj_path / "../ztimer/src/").glob("*.v")
 
         #sources.append(proj_path / "../pstdc/shrinking_tdc.v"),
 
@@ -333,6 +334,9 @@ def test_chip_top_runner(test : str):
 
         # BOD
         proj_path / "../brownout/verilog/brownout.v",
+
+        # TDC
+        proj_path / "../pstdc/sim/pstdc_models.sv",
  
         # XTAL IP model
         proj_path / "../ip/XTAL3P3/XTAL.v",

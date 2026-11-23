@@ -40,7 +40,6 @@ module shrinking_tdc (
 	input A,
 	input B,
 	input rst_n,
-	input pulse_in,
 	output [12:0] count
 ); 
 

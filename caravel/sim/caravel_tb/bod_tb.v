@@ -1,6 +1,6 @@
 `default_nettype none
 /*
- * caravel_bod — chip-level BOD test (RTL).
+ * caravel_bod — chip-level BOD test (RTL + GL).
  *
  * Flow: 
  *   boot 1 -> firmware arms BOD -> gpio = 1 
@@ -41,7 +41,18 @@ module bod_tb;
     `define CARAVEL `CORE.caravel
     `define BODW    `CARAVEL.bod              // brownout_wrapper inside caravel_core
 
-    // ---------------- timeout ----------------
+    // Probes that exist in both RTL and GL.
+    // GL: hierarchy is flattened into escaped names; only the caravel_core
+    // macro ports and the brownout macro instance survive.
+`ifdef GL
+    wire bod_en_w  = uut.chip.\i_chip_core.caravel .bod_enable;     // caravel_core port
+    wire bod_out_w = uut.chip.\i_chip_core.caravel .\bod.bod_out ;  // brownout macro output
+`else
+    wire bod_en_w  = `CARAVEL.bod_enable;
+    wire bod_out_w = `BODW.bod_out;
+`endif
+
+    // -timeout -
     // Pass completes at ~1.3 ms; 200k cycles @ 48 MHz = ~4.2 ms
     initial begin
         $display("BOD Test started");
@@ -59,14 +70,34 @@ module bod_tb;
         end
     endtask
 
-    // All of porb_bod/porb0/porb1/porb2 must equal `expected`
+    // RTL: all of porb_bod/porb0/porb1/porb2 must equal `expected`
+    // GL:  internal porb nets don't survive synthesis, look at  BOD macro output instead
     task check_porb(input expected, input [8*16-1:0] when);
         begin
+`ifdef GL
+            if (bod_out_w !== expected) begin
+                $display("%c[1;31mMonitor: Test BOD FAILED: %0s: bod_out=%b, expected %b%c[0m",
+                         27, when, bod_out_w, expected, 27);
+                $finish;
+            end
+`else
             if ({`CARAVEL.porb_bod, `CARAVEL.porb0, `CARAVEL.porb1, `CARAVEL.porb2} !== {4{expected}}) begin
                 $display("%c[1;31mMonitor: Test BOD FAILED: %0s: porb_bod=%b porb0(hk)=%b porb1(soc)=%b porb2(npor)=%b, expected %b%c[0m",
                          27, when, `CARAVEL.porb_bod, `CARAVEL.porb0, `CARAVEL.porb1, `CARAVEL.porb2, expected, 27);
                 $finish;
             end
+`endif
+        end
+    endtask
+
+    // Drive the behavioural model's internal event, model is used in GL too
+    task set_brownout(input v);
+        begin
+`ifdef GL
+            uut.chip.\i_chip_core.caravel .\bod.u_bod .brownout_event = v;
+`else
+            `BODW.u_bod.brownout_event = v;
+`endif
         end
     endtask
 
@@ -75,34 +106,45 @@ module bod_tb;
         // boot 1
         wait (gpio === 1'b1);
         $display("BOD: boot 1 done, BOD armed by firmware");
+        if (bod_en_w !== 1'b1) fail("bod_enable not reaching caravel_core");
+`ifndef GL
         if (`CORE.aux_reg_out[0]   !== 1'b1) fail("BOD_CTRL[0] not set");
-        if (`CARAVEL.bod_enable    !== 1'b1) fail("bod_enable not reaching caravel_core");
         if (`BODW.enable_reg       !== 1'b1) fail("enable_reg not set after firmware write");
+`endif
         check_porb(1'b1, "before brownout");
 
         #1000;
         $display("BOD: brownout_event asserted");
-        `BODW.u_bod.brownout_event = 1'b1;
+        set_brownout(1'b1);
         #10;
         check_porb(1'b0, "on brownout");
         #200;
+        // SoC reset reached the user area: aux reg (BOD_CTRL) cleared -> bod_enable low
+        if (bod_en_w !== 1'b0) fail("BOD_CTRL not cleared by reset (bod_enable still high)");
+`ifndef GL
         if (`CARAVEL.caravel_rstn !== 1'b0) fail("caravel_rstn not asserted");
         if (`CORE.aux_reg_out[0]  !== 1'b0) fail("BOD_CTRL not cleared by reset");
         if (`BODW.enable_reg      !== 1'b1) fail("enable_reg lost during brownout");
+`endif
 
         #2000;
-        `BODW.u_bod.brownout_event = 1'b0;
+        set_brownout(1'b0);
         $display("BOD: brownout_event released");
         #45;
         check_porb(1'b0, "before 50 ns");
         #10;
         check_porb(1'b1, "after 50 ns");
+`ifndef GL
         if (`BODW.enable_reg !== 1'b1) fail("BOD disarmed after brownout");
+`endif
 
         // boot 2: firmware re-runs from flash, checks reset values, re-arms
         if (gpio === 1'b1) wait (gpio !== 1'b1);
         wait (gpio === 1'b1);
+        if (bod_en_w !== 1'b1) fail("bod_enable not set after boot 2");
+`ifndef GL
         if (`BODW.enable_reg !== 1'b1) fail("enable_reg not set after boot 2");
+`endif
         $display("BOD: boot 2 done after brownout reset");
         $display("BOD Test (RTL) finished");
         test_success <= 1'b1;

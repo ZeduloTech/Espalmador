@@ -63,6 +63,7 @@ module mgmt_core_wrapper #(parameter LA_WIDTH = 64)(
     input wire jtag_tms,
     input wire jtag_tdi,
     output wire jtag_tdo,
+    input wire jtag_rstn,   // naps_add: raw POR (active-low) for JTAG TAP/DTM regs
 
     // Logic analyzer signals
     input  [LA_WIDTH-1:0]  la_input,            // From user project to CPU
@@ -241,7 +242,8 @@ module mgmt_core_wrapper #(parameter LA_WIDTH = 64)(
         .jtag_tck(jtag_tck),
         .jtag_tms(jtag_tms),
         .jtag_tdi(jtag_tdi),
-        .jtag_tdo(jtag_tdo)
+        .jtag_tdo(jtag_tdo),
+        .jtag_rstn(jtag_rstn)   // naps_add
 
     );
 
