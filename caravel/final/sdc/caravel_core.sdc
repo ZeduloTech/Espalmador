@@ -8,7 +8,7 @@ current_design caravel_core
 create_clock -name clk -period 20.0000 [get_pins {clock_ctrl.caravel_clk_buf/Y}]
 set_clock_uncertainty 0.1000 clk
 set_propagated_clock [get_clocks {clk}]
-create_clock -name wbbd_sck -period 10.0000 [get_pins {_39616_/Y}]
+create_clock -name wbbd_sck -period 10.0000 [get_pins {_39736_/Y}]
 set_propagated_clock [get_clocks {wbbd_sck}]
 create_clock -name hkspi_clk -period 40.0000 [get_pins {housekeeping.hkspi_clk_buf/Y}]
 set_propagated_clock [get_clocks {hkspi_clk}]
@@ -21,8 +21,11 @@ set_clock_uncertainty 1.0000 flash_clk
 set_propagated_clock [get_clocks {flash_clk}]
 create_generated_clock -name user_wb_clk -source [get_pins {user_wb_clk_buf/Y}] -divide_by 1 [get_ports {user_wb_clk_o}]
 set_propagated_clock [get_clocks {user_wb_clk}]
+create_clock -name jtag_clk -period 100.0000 [get_ports {jtag_tck}]
+set_propagated_clock [get_clocks {jtag_clk}]
 set_clock_groups -name clock_group_async -asynchronous \
  -group [get_clocks {hkspi_clk}]\
+ -group [get_clocks {jtag_clk}]\
  -group [list [get_clocks {osc_clk0}]\
            [get_clocks {osc_clk1}]]\
  -group [list [get_clocks {clk}]\
@@ -256,8 +259,8 @@ set_output_delay 10.0000 -clock [get_clocks {user_wb_clk}] -max -add_delay -refe
 set_output_delay 5.0000 -clock [get_clocks {user_wb_clk}] -min -add_delay -reference_pin [get_ports {user_wb_clk_o}] [get_ports {user_wb_we_o}]
 set_output_delay 10.0000 -clock [get_clocks {user_wb_clk}] -max -add_delay -reference_pin [get_ports {user_wb_clk_o}] [get_ports {user_wb_we_o}]
 set_disable_timing [get_cells {housekeeping.spi_is_active_clk_buf}]
-set_disable_timing [get_pins {_23588_/Y}]
-set_disable_timing [get_pins {_36574_/Y}]
+set_disable_timing [get_pins {_24870_/Y}]
+set_disable_timing [get_pins {_36784_/Y}]
 set_disable_timing [get_pins {pll.ringosc/clockp[0]}]
 set_disable_timing [get_pins {pll.ringosc/clockp[1]}]
 set_disable_timing [get_pins {pll.ringosc/trim[0]}]
