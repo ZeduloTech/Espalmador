@@ -354,6 +354,7 @@ module caravel_core (
         .jtag_tms(jtag_tms),
         .jtag_tdi(jtag_tdi),
         .jtag_tdo(jtag_tdo),
+        .jtag_rstn(porb_prebuf),    // naps_add: raw POR -> JTAG TAP/DTM reset (not porb_bod: a brownout must not drop the debug link)
 
         // Exported Wishbone Bus
         .mprj_wb_iena(mprj_iena_wb),

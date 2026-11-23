@@ -100,7 +100,8 @@ module mgmt_core (
     input wire jtag_tck,
     input wire jtag_tms,
     input wire jtag_tdi,
-    output wire jtag_tdo
+    output wire jtag_tdo,
+    input wire jtag_rstn    // naps_add: raw POR (active-low) for JTAG TAP/DTM regs
 
 );
 
@@ -8525,6 +8526,7 @@ VexRiscv VexRiscv(
         .jtag_tms                      (jtag_tms),
         .jtag_tdi                      (jtag_tdi),
         .jtag_tdo                      (jtag_tdo),
+        .jtag_rstn                     (jtag_rstn),   // naps_add: raw POR, not sys_rst/debugReset
 
         .iBusWishbone_ACK              (mgmtsoc_ibus_ibus_ack),
         .iBusWishbone_DAT_MISO         (mgmtsoc_ibus_ibus_dat_r),

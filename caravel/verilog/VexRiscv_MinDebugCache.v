@@ -42,7 +42,8 @@ module VexRiscv (
   output wire [2:0]    dBusWishbone_CTI,
   output wire [1:0]    dBusWishbone_BTE,
   input  wire          clk,
-  input  wire          debugReset
+  input  wire          debugReset,
+  input  wire          jtag_rstn         // naps_add: raw POR (active-low) for JTAG TAP/DTM regs
 );
   localparam BranchCtrlEnum_INC = 2'd0;
   localparam BranchCtrlEnum_B = 2'd1;
@@ -1393,7 +1394,8 @@ module VexRiscv (
     .io_bus_rsp_payload_error   (debugModule_1_io_ctrl_rsp_payload_error                      ), //i
     .io_bus_rsp_payload_data    (debugModule_1_io_ctrl_rsp_payload_data[31:0]                 ), //i
     .clk                        (clk                                                          ), //i
-    .debugReset                 (debugReset                                                   )  //i
+    .debugReset                 (debugReset                                                   ), //i
+    .jtag_rstn                  (jtag_rstn                                                    )  //i  naps_add
   );
   always @(*) begin
     case(CsrPlugin_trigger_tselect_index)
@@ -4954,7 +4956,8 @@ module DebugTransportModuleJtagTap (
   input  wire          io_bus_rsp_payload_error,
   input  wire [31:0]   io_bus_rsp_payload_data,
   input  wire          clk,
-  input  wire          debugReset
+  input  wire          debugReset,
+  input  wire          jtag_rstn         // naps_add: raw POR (active-low)
 );
   localparam DebugCaptureOp_SUCCESS = 2'd0;
   localparam DebugCaptureOp_RESERVED = 2'd1;
@@ -5835,8 +5838,38 @@ module DebugTransportModuleJtagTap (
   assign logic_systemLogic_bus_rsp_valid = io_bus_rsp_valid;
   assign logic_systemLogic_bus_rsp_payload_error = io_bus_rsp_payload_error;
   assign logic_systemLogic_bus_rsp_payload_data = io_bus_rsp_payload_data;
+  // naps_add: TAP state, IR, DTM pending/status now reset by raw POR (jtag_rstn).
+  // Without a reset, tap_fsm_state only had a sim-only $urandom init, so in
+  // gate-level sim it started (and stayed) X. Raw POR is independent of the
+  // SoC/CPU/BOD resets and of anything the debugger can trigger (ndmreset).
+  always @(posedge io_jtag_tck or negedge jtag_rstn) begin
+    if(!jtag_rstn) begin
+      tap_fsm_state <= JtagState_RESET;
+      tap_instruction <= 5'h01;                                   // IDCODE
+      logic_jtagLogic_pending <= 1'b0;
+      logic_jtagLogic_dmiStat_value <= DebugCaptureOp_SUCCESS;
+    end else begin
+      tap_fsm_state <= tap_fsm_stateNext;
+      if(tap_fsm_state == JtagState_IR_UPDATE) begin
+        tap_instruction <= tap_instructionShift;
+      end
+      if(when_JtagTap_l121) begin
+        tap_instruction <= 5'h01;
+      end
+      if(logic_jtagLogic_dmiCmd_valid) begin
+        logic_jtagLogic_pending <= 1'b1;
+      end
+      if(logic_jtagLogic_dmiRsp_valid) begin
+        logic_jtagLogic_pending <= 1'b0;
+      end
+      if(logic_jtagLogic_trigger_dmiHardReset) begin
+        logic_jtagLogic_pending <= 1'b0;
+      end
+      logic_jtagLogic_dmiStat_value <= logic_jtagLogic_dmiStat_value_aheadValue;
+    end
+  end
+
   always @(posedge io_jtag_tck) begin
-    tap_fsm_state <= tap_fsm_stateNext;
     tap_bypass <= io_jtag_tdi;
     case(tap_fsm_state)
       JtagState_IR_CAPTURE : begin
@@ -5845,9 +5878,7 @@ module DebugTransportModuleJtagTap (
       JtagState_IR_SHIFT : begin
         tap_instructionShift <= ({io_jtag_tdi,tap_instructionShift} >>> 1'd1);
       end
-      JtagState_IR_UPDATE : begin
-        tap_instruction <= tap_instructionShift;
-      end
+      // naps_add: IR_UPDATE (tap_instruction load) moved to the jtag_rstn block above
       JtagState_DR_SHIFT : begin
         tap_instructionShift <= ({io_jtag_tdi,tap_instructionShift} >>> 1'd1);
       end
@@ -5862,9 +5893,7 @@ module DebugTransportModuleJtagTap (
     if(idcodeArea_ctrl_capture) begin
       idcodeArea_shifter <= 32'h10002fff;
     end
-    if(when_JtagTap_l121) begin
-      tap_instruction <= 5'h01;
-    end
+    // naps_add: when_JtagTap_l121 (IR <= IDCODE in RESET) moved to the jtag_rstn block above
     if(logic_jtagLogic_dtmcs_logic_ctrl_enable) begin
       if(logic_jtagLogic_dtmcs_logic_ctrl_capture) begin
         logic_jtagLogic_dtmcs_logic_store <= logic_jtagLogic_dtmcs_captureData;
@@ -5881,19 +5910,11 @@ module DebugTransportModuleJtagTap (
         logic_jtagLogic_dmi_logic_store <= ({logic_jtagLogic_dmi_logic_ctrl_tdi,logic_jtagLogic_dmi_logic_store} >>> 1'd1);
       end
     end
-    if(logic_jtagLogic_dmiCmd_valid) begin
-      logic_jtagLogic_pending <= 1'b1;
-    end
-    if(logic_jtagLogic_dmiRsp_valid) begin
-      logic_jtagLogic_pending <= 1'b0;
-    end
-    if(logic_jtagLogic_trigger_dmiHardReset) begin
-      logic_jtagLogic_pending <= 1'b0;
-    end
+    // naps_add: logic_jtagLogic_pending moved to the jtag_rstn block above
     if(logic_jtagLogic_dmiRsp_valid) begin
       logic_jtagLogic_rspLogic_buffer <= logic_jtagLogic_dmiRsp_payload_data;
     end
-    logic_jtagLogic_dmiStat_value <= logic_jtagLogic_dmiStat_value_aheadValue;
+    // naps_add: logic_jtagLogic_dmiStat_value moved to the jtag_rstn block above
   end
 
   always @(negedge io_jtag_tck) begin
