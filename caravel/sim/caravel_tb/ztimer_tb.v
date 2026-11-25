@@ -292,7 +292,7 @@ module ztimer_tb_wrapper(
     ////////////////////
     initial begin
         $dumpfile("ztimer_tb.vcd");
-        $dumpvars(0, ztimer_tb);
+       // $dumpvars(0, ztimer_tb);
 
         wait(!rst_n);
         $display("\n/////////////////////");

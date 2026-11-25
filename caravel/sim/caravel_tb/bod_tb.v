@@ -41,16 +41,15 @@ module bod_tb;
     `define CARAVEL `CORE.caravel
     `define BODW    `CARAVEL.bod              // brownout_wrapper inside caravel_core
 
-    // Probes that exist in both RTL and GL.
     // GL: hierarchy is flattened into escaped names; only the caravel_core
     // macro ports and the brownout macro instance survive.
-`ifdef GL
-    wire bod_en_w  = uut.chip.\i_chip_core.caravel .bod_enable;     // caravel_core port
-    wire bod_out_w = uut.chip.\i_chip_core.caravel .\bod.bod_out ;  // brownout macro output
-`else
-    wire bod_en_w  = `CARAVEL.bod_enable;
-    wire bod_out_w = `BODW.bod_out;
-`endif
+    `ifdef GL
+         wire bod_en_w  = uut.chip.\i_chip_core.caravel .bod_enable;     // caravel_core port
+         wire bod_out_w = uut.chip.\i_chip_core.caravel .\bod.bod_out ;  // brownout macro output
+    `else
+         wire bod_en_w  = `CARAVEL.bod_enable;
+         wire bod_out_w = `BODW.bod_out;
+    `endif
 
     // -timeout -
     // Pass completes at ~1.3 ms; 200k cycles @ 48 MHz = ~4.2 ms
@@ -70,34 +69,33 @@ module bod_tb;
         end
     endtask
 
-    // RTL: all of porb_bod/porb0/porb1/porb2 must equal `expected`
     // GL:  internal porb nets don't survive synthesis, look at  BOD macro output instead
     task check_porb(input expected, input [8*16-1:0] when);
         begin
-`ifdef GL
+	`ifdef GL
             if (bod_out_w !== expected) begin
                 $display("%c[1;31mMonitor: Test BOD FAILED: %0s: bod_out=%b, expected %b%c[0m",
                          27, when, bod_out_w, expected, 27);
                 $finish;
             end
-`else
+       `else
             if ({`CARAVEL.porb_bod, `CARAVEL.porb0, `CARAVEL.porb1, `CARAVEL.porb2} !== {4{expected}}) begin
                 $display("%c[1;31mMonitor: Test BOD FAILED: %0s: porb_bod=%b porb0(hk)=%b porb1(soc)=%b porb2(npor)=%b, expected %b%c[0m",
                          27, when, `CARAVEL.porb_bod, `CARAVEL.porb0, `CARAVEL.porb1, `CARAVEL.porb2, expected, 27);
                 $finish;
             end
-`endif
+       `endif
         end
     endtask
 
     // Drive the behavioural model's internal event, model is used in GL too
     task set_brownout(input v);
         begin
-`ifdef GL
+	`ifdef GL
             uut.chip.\i_chip_core.caravel .\bod.u_bod .brownout_event = v;
-`else
+	`else
             `BODW.u_bod.brownout_event = v;
-`endif
+	`endif
         end
     endtask
 
@@ -146,7 +144,11 @@ module bod_tb;
         if (`BODW.enable_reg !== 1'b1) fail("enable_reg not set after boot 2");
 `endif
         $display("BOD: boot 2 done after brownout reset");
-        $display("BOD Test (RTL) finished");
+`ifndef GL
+        $display("Monitor: BOD Test (RTL) finished");
+`else
+	$display("Monitor: BOD Test (GL) finished");
+`endif
         test_success <= 1'b1;
     end
 
