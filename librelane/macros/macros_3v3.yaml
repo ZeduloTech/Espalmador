@@ -120,11 +120,10 @@ MACROS:
       "*tt*" : [ dir::../caravel/final/lib/nom_tt_025C_3v30/caravel_core__nom_tt_025C_3v30.lib ]
       "*ff*" : [ dir::../caravel/final/lib/min_ff_n40C_3v60/caravel_core__min_ff_n40C_3v60.lib ]
       "*ss*" : [ dir::../caravel/final/lib/max_ss_125C_3v00/caravel_core__max_ss_125C_3v00.lib ]
-    # ! macro SPEF is broken in current librelane https://github.com/librelane/librelane/issues/1075 !
-    #spef:
-      #"*tt*" : [ dir::../caravel/final/spef/nom/caravel_core.nom.spef.gz ]
-      #"*ff*" : [ dir::../caravel/final/spef/min/caravel_core.min.spef.gz ]
-      #"*ss*" : [ dir::../caravel/final/spef/max/caravel_core.max.spef.gz ]
+    spef:
+      "*tt*" : [ dir::../caravel/final/spef/nom/caravel_core.nom.spef.gz ]
+      "*ff*" : [ dir::../caravel/final/spef/min/caravel_core.min.spef.gz ]
+      "*ss*" : [ dir::../caravel/final/spef/max/caravel_core.max.spef.gz ]
     instances:
       i_chip_core.caravel:
         location: [490, 475]
@@ -142,6 +141,7 @@ MACROS:
         location: [492.5, 2002.5]
         orientation: N
 
+  # Analog pad helpers are necessary for automatic routing from analog pads
   apad_helper:
     gds:
       - dir::../ip/apad_helper/apad_helper.gds

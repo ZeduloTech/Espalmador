@@ -42,12 +42,14 @@ jobs:
         run: |
           echo "# Manufacturability" > ${{ env.REPORT_FILE }}
           cat librelane/runs/*/*-misc-reportmanufacturability/manufacturability.rpt >> ${{ env.REPORT_FILE }}
+          echo "# Timing" >> ${{ env.REPORT_FILE }}
+          cat librelane/runs/*/*-openroad-stapostpnr/summary.rpt >> ${{ env.REPORT_FILE }}
       - name: Upload GDS
         if: success() || failure()
         uses: https://data.forgejo.org/forgejo/upload-artifact@v4
         with:
           name: chip_gds
-          path: final/gds/${{ env.CHIP_NAME }}.*"
+          path: final/gds/${{ env.CHIP_NAME }}.*
       - name: Upload image
         if: success() || failure()
         uses: https://data.forgejo.org/forgejo/upload-artifact@v4
