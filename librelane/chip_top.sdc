@@ -62,7 +62,7 @@ if {$hierarchical_sta} {
     set wb_inputs [get_pins [list $cvl/user_wb_*_i* ]]
     
     # Set Caravel WB delays
-    set delta 0.5
+    set delta 1.5
     set_input_delay_from_macro $wb_outputs $wb_clock_name $clk_source \
         [expr $caravel_out_min_delay - $delta] [expr $caravel_period - $caravel_out_max_delay + $delta]
     set_output_delay_to_macro $wb_inputs $wb_clock_name $clk_source \
@@ -77,6 +77,12 @@ create_clock [get_pin i_chip_core.u_ztimer.clk_buf/Y] -name ztimer_clk -period 2
 
 set_false_path -through [get_pins $cvl/user_wb_rst_o]
 #set_case_analysis 0 [get_pins $cvl/user_wb_rst_o]
+
+# add false paths for some caravel direction control pins
+foreach pin [list 0 1 2 3 4] {
+    set_false_path -through [get_pins $cvl/caravel_io_oe\[$pin\]]
+    set_false_path -through [get_pins $cvl/caravel_io_ie\[$pin\]]
+}
 
 set clocks [all_clocks]
 set_max_fanout $::env(MAX_FANOUT_CONSTRAINT) [current_design]

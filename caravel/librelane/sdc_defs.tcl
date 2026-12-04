@@ -4,7 +4,7 @@ set caravel_clk_start clock_ctrl.caravel_clk_buf/Y
 
 set caravel_period 20
 set caravel_out_max_delay 10
-set caravel_out_min_delay 5
+set caravel_out_min_delay 3
 set caravel_in_max_delay 15
 set caravel_in_min_delay 2
 
