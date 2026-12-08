@@ -223,6 +223,7 @@ def test_chip_top_runner(test : str):
     defines.update({
         "SIM" : 1, 
         "SIM_FAST" : 1, 
+        "BIT_ADC" : 6,  # 6bit adc 
         "SLOT_" + slot : "", 
         "HEX_PREFIX" : hex_prefix,
         "FINAL_PREFIX" : str(proj_path / "../final") + "/",
@@ -253,6 +254,9 @@ def test_chip_top_runner(test : str):
         # BOD
         sources.append(proj_path / "../brownout/verilog/brownout_wrapper.v")
         sources.append(proj_path / "../brownout/verilog/aux_regs.v")
+
+        # ADC
+        sources.append(proj_path / "../sar_adc/verilog/adc_wb.v")
 
         sources += (proj_path / "../caravel/verilog/").glob("*.v")
         
@@ -319,6 +323,7 @@ def test_chip_top_runner(test : str):
     includes.append(proj_path / "../caravel/verilog/")
     includes.append(proj_path / "../caravel/sim/common/")
     includes.append(proj_path / "../otUSB/src/prim_fifo/")
+    includes.append(proj_path / "../sar_adc/verilog/")
 
     sources += [
         # IO pad models
@@ -334,6 +339,10 @@ def test_chip_top_runner(test : str):
 
         # BOD
         proj_path / "../brownout/verilog/brownout.v",
+
+        # ADC
+        proj_path / "../sar_adc/verilog/sar_adc_model.v",
+        proj_path / "../sar_adc/verilog/SAR_LOGIC.v",
 
         # TDC
         proj_path / "../pstdc/sim/pstdc_models.sv",

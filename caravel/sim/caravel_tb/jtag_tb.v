@@ -1,5 +1,5 @@
 /*
- *  ZEDULO-FileCopyrightText: 2026  Samuel Napaa
+ *  ZEDULO-FileCopyrightText: 2026
  *
 */
 
@@ -10,8 +10,8 @@
 
 module jtag_tb;
     parameter NUM_INPUT_PADS  = 4;
-    parameter NUM_BIDIR_PADS  = 45;
-    parameter NUM_ANALOG_PADS = 5;
+    parameter NUM_BIDIR_PADS  = 43;
+    parameter NUM_ANALOG_PADS = 7;
 
     reg clock_r = 1'b0;
     reg rstb_r;

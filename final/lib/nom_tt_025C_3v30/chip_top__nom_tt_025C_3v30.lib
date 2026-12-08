@@ -28,15 +28,15 @@ library (chip_top) {
   type ("analog_PAD") {
     base_type : array;
     data_type : bit;
-    bit_width : 5;
-    bit_from : 4;
+    bit_width : 7;
+    bit_from : 6;
     bit_to : 0;
   }
   type ("bidir_PAD") {
     base_type : array;
     data_type : bit;
-    bit_width : 45;
-    bit_from : 44;
+    bit_width : 43;
+    bit_from : 42;
     bit_to : 0;
   }
   type ("input_PAD") {
@@ -48,7 +48,7 @@ library (chip_top) {
   }
 
   cell ("chip_top") {
-    area : 9220755.000 
+    area : 7528241.000 
     is_macro_cell : true;
     pin("clk_PAD") {
       direction : inout;
@@ -62,6 +62,14 @@ library (chip_top) {
       bus_type : analog_PAD;
       direction : inout;
       capacitance : 0.0000;
+    pin("analog_PAD[6]") {
+      direction : inout;
+      capacitance : 0.0000;
+    }
+    pin("analog_PAD[5]") {
+      direction : inout;
+      capacitance : 0.0000;
+    }
     pin("analog_PAD[4]") {
       direction : inout;
       capacitance : 0.0000;
@@ -87,14 +95,6 @@ library (chip_top) {
       bus_type : bidir_PAD;
       direction : inout;
       capacitance : 0.0000;
-    pin("bidir_PAD[44]") {
-      direction : inout;
-      capacitance : 3.5630;
-    }
-    pin("bidir_PAD[43]") {
-      direction : inout;
-      capacitance : 3.5630;
-    }
     pin("bidir_PAD[42]") {
       direction : inout;
       capacitance : 3.5630;

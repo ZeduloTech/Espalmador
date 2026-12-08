@@ -165,6 +165,12 @@ MACROS:
       i_chip_core.apad_helper_osc2:
         location: [589.34, 2154.2]
         orientation: N
+      i_chip_core.apad_helper_adc6_vin:
+        location: [1492.34, 2154.2]
+        orientation: N
+      i_chip_core.apad_helper_adc10_vin:
+        location: [1621.34, 2154.2]
+        orientation: N
 
   compensated_psTDC:
     gds:
@@ -202,6 +208,18 @@ MACROS:
         location: [1612, 1690]
         orientation: N
 
+  SAR_ADC:
+    gds:
+      - dir::../sar_adc/gds/SAR_ADC.gds
+    lef:
+      - dir::../sar_adc/lef/SAR_ADC.lef
+    vh:
+      - dir::../sar_adc/verilog/sar_adc.v
+    instances:
+      i_chip_core.u_adc:
+        location: [1200, 1880] # 472, 1557
+        orientation: N
+
 ## This is an alternative method compared to
 ## specifying the power connections in the RTL
 PDN_MACRO_CONNECTIONS:
@@ -213,4 +231,5 @@ PDN_MACRO_CONNECTIONS:
 - "i_chip_core.u_ztimer.sc_start.c_tdc VDD VSS VDD VSS "
 - "i_chip_core.u_ztimer.sc_direct.u_tdc VDD VSS VDD VSS"
 - "i_chip_core.u_ztimer.sc_stop.pstdc VDD VSS VDD VSS"
+- "i_chip_core.u_adc VDD VSS VDD VSS"
 

@@ -62,6 +62,14 @@ module chip_core #(
     wire [63:0] aux_reg_out;
     wire bod_enable = aux_reg_out[0];
 
+    // ADC
+    wire [31:0] adc_wb_dat_rd;
+    wire	adc_wb_ack;
+    wire 	adc_xrst;
+    wire [5:0]  adc_out;
+    wire	adc_eoc;
+    wire	adc6_vin;
+    wire	adc10_vin;
     
     // Additional Caravel signals
     wire npor;
@@ -130,6 +138,7 @@ module chip_core #(
     assign bidir_ie[`PAD_ZTIMER_SPI_HI:`PAD_ZTIMER_SPI_LO] = 4'b1110; // inputs enabled
     assign bidir_oe[`PAD_ZTIMER_SPI_HI:`PAD_ZTIMER_SPI_LO] = 4'b0001; // SDO output enabled
 
+/*
     // bidir 39 to 38
     assign bidir_pu[`PAD_ZTIMER_BEGIN-1:`PAD_USB_END+1] = 2'b00;
     assign bidir_pd[`PAD_ZTIMER_BEGIN-1:`PAD_USB_END+1] = 2'b11;
@@ -137,6 +146,7 @@ module chip_core #(
     assign bidir_cs[`PAD_ZTIMER_BEGIN-1:`PAD_USB_END+1] = 2'b00;
     assign bidir_ie[`PAD_ZTIMER_BEGIN-1:`PAD_USB_END+1] = 2'b00;
     assign bidir_oe[`PAD_ZTIMER_BEGIN-1:`PAD_USB_END+1] = 2'b00;
+*/
 
     // Clock feedback pin
     assign bidir_pu[`PAD_SYS_CLK_FB] = 1'b0;
@@ -337,10 +347,55 @@ module chip_core #(
 
 
     // bod / usb
-    assign user_wb_dat_rd = usb_wb_dat_rd | aux_wb_dat_rd;
-    assign user_wb_ack = usb_wb_ack | aux_wb_ack;
+    assign user_wb_dat_rd = usb_wb_dat_rd | aux_wb_dat_rd | adc_wb_dat_rd;
+    assign user_wb_ack = usb_wb_ack | aux_wb_ack | adc_wb_ack;
+
+
+    //  ADC Digital interface + Macro
+    adc_wb #(
+	.BASE (32'h3000_2100),
+	.DEPTH (32)
+    ) u_adc_wb (
+	.wb_clk_i (user_wb_clk),
+	.wb_rst_i (user_wb_rst),
+	.wbs_stb_i (user_wb_stb),
+	.wbs_cyc_i (user_wb_cyc),
+	.wbs_we_i (user_wb_we),
+	.wbs_sel_i (user_wb_sel),
+	.wbs_adr_i (user_wb_adr),
+	.wbs_dat_i (user_wb_dat_wr),
+	.wbs_ack_o (adc_wb_ack),
+	.wbs_dat_o (adc_wb_dat_rd),
+
+	.adc_xrst (adc_xrst),
+	.adc_out  (adc_out),
+	.adc_eoc  (adc_eoc) 
+    );
+
+    (* keep, dont_touch *)
+    SAR_ADC u_adc (
+	`ifdef USE_POWEPINS
+	.VDD(VDD),
+	.VSS(VSS),
+	`endif
+	.VIN  (adc6_vin),
+	.CLK  (user_wb_clk),
+	.XRST (adc_xrst),
+	.OUT  (adc_out),
+	.EOC  (adc_eoc)
+    );
 
     // Analog pad helpers, necessary for analog signals to be routed by OpenROAD
+    apad_helper apad_helper_adc6_vin (
+        .PAD(analog[`PADA_ADC6_VIN]),
+        .SIG(adc6_vin)
+    );
+
+    apad_helper apad_helper_adc10_vin (
+        .PAD(analog[`PADA_ADC10_VIN]),
+        .SIG(adc10_vin)
+    );
+
     apad_helper apad_helper_extpulse (
         .PAD(analog[`PADA_ZTIMER_EXTPULSE]),
         .SIG(ztimer_extpulse)

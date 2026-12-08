@@ -7,7 +7,7 @@
 
 // System
 `define PADI_SYS_CLKSEL         3
-`define PAD_SYS_CLK_FB          44
+`define PAD_SYS_CLK_FB          42
 
 // Caravel
 `define PAD_CARAVELIO_0         0
@@ -28,10 +28,10 @@
 `define PADI_USB_SENSE          2
 
 // zTimer
-`define PAD_ZTIMER_SDO          40 //MISO
-`define PAD_ZTIMER_SCK          41 //SCK
-`define PAD_ZTIMER_SDI          42 //MOSI
-`define PAD_ZTIMER_CSB          43 //CS
+`define PAD_ZTIMER_SDO          38 //MISO
+`define PAD_ZTIMER_SCK          39 //SCK
+`define PAD_ZTIMER_SDI          40 //MOSI
+`define PAD_ZTIMER_CSB          41 //CS
 `define PADI_ZTIMER_ROSC_EN     1  //Rosc enable
 `define PADA_ZTIMER_START       2  //start_i
 `define PADA_ZTIMER_STOP        3
@@ -58,5 +58,8 @@
 `define PAD_JTAG_TDI 20
 `define PAD_JTAG_TDO 21
 
+//ADC
+`define PADA_ADC6_VIN 5
+`define PADA_ADC10_VIN 6
 
 `endif

@@ -243,6 +243,19 @@ add_pdn_connect \
     -grid tdc_macro \
     -layers "Metal4 Metal5"
 
+# ADC6
+define_pdn_grid \
+    -macro \
+    -instances i_chip_core.u_adc \
+    -name adc6 \
+    -starts_with POWER \
+    -halo "$::env(PDN_HORIZONTAL_HALO) $::env(PDN_VERTICAL_HALO)"
+
+add_pdn_connect \
+    -grid adc6 \
+    -layers "Metal4 Metal5"
+
+
 #puts "$::env(SRAM_DEFINE)"
 #if { [info exists ::env(SRAM_DEFINE)] } {
     #if {$::env(SRAM_DEFINE) == "SRAM_gf180mcu_ocd_ip_sram"} {

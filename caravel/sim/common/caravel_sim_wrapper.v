@@ -7,8 +7,8 @@
     
 module caravel #(
     parameter NUM_INPUT_PADS = 12,
-    parameter NUM_BIDIR_PADS = 44,
-    parameter NUM_ANALOG_PADS = 5
+    parameter NUM_BIDIR_PADS = 43,
+    parameter NUM_ANALOG_PADS = 7
     ) (
     `ifdef USE_POWER_PINS
     inout VDD,        

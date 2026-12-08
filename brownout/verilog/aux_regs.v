@@ -26,7 +26,8 @@ module aux_regs #(
 );
 
 	// 4 KB window decode
-	wire hit= (wb_adr_i[31:12] == BASE_ADDR[31:12]);
+	//wire hit= (wb_adr_i[31:12] == BASE_ADDR[31:12]);
+	wire hit=(wb_adr_i[31:8] == BASE_ADDR[31:8]); // double ack on ADC prevented
 	wire req= wb_stb_i & wb_cyc_i & hit & ~wb_ack_o;
 	wire [9:0] idx = wb_adr_i[11:2];
 

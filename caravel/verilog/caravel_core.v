@@ -784,7 +784,7 @@ module caravel_core (
     // Everything else (mostly unused)
     genvar i;
 	generate
-		for (i = 7; i < `MPRJ_IO_PADS; i = i + 1) begin
+		for (i = 7; i < `MPRJ_IO_PADS; i = i + 1) begin : std_bidir
           gpio_defaults_block #(
             .GPIO_CONFIG_INIT(`GPIO_MODE_MGMT_STD_BIDIRECTIONAL)
           ) gpio_defaults_block (
@@ -802,7 +802,7 @@ module caravel_core (
         assign gpio_mgmt_oeb = {gpio_buf_mgmt_io_oeb_buf, {(`MPRJ_IO_PADS-5){1'b0}}, mgmt_io_oeb[1:0]};
 
 	generate
-        for (i = 0; i < `MPRJ_IO_PADS; i = i + 1) begin
+        for (i = 0; i < `MPRJ_IO_PADS; i = i + 1) begin : pin_setter
             gpio_control_block gpio_control (
                 `ifdef USE_POWER_PINS
                 .VDD(VDD),
