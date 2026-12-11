@@ -1,0 +1,4 @@
+(* blackbox  *)
+
+module LOGO;
+endmodule
