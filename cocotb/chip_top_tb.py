@@ -363,6 +363,7 @@ def test_chip_top_runner(test : str):
         proj_path / "../ip/gf180mcu_ws_ip__shuttle_id/vh/gf180mcu_ws_ip__shuttle_id.v",
         proj_path / "../ip/gf180mcu_ws_ip__logo/vh/gf180mcu_ws_ip__logo.v",
         proj_path / "../ip/gf180mcu_ws_ip__marker/vh/gf180mcu_ws_ip__marker.v",
+        proj_path / "../ip/LOGO/LOGO.v",
     ]
 
     build_args = []

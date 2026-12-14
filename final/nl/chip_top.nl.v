@@ -13776,8 +13776,7 @@ module chip_top (clk_PAD,
  wire net5536;
  wire net5537;
  wire net5538;
- wire net5565;
- wire net5643;
+ wire net5571;
  wire net5644;
  wire net5645;
  wire net5646;
@@ -14745,6 +14744,7 @@ module chip_top (clk_PAD,
  wire net6608;
  wire net6609;
  wire net6610;
+ wire net6611;
  wire _NC1;
  wire _NC2;
  wire _NC3;
@@ -14811,96 +14811,85 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_143 (.DIODE(_02308_));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_144 (.DIODE(_02308_));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_145 (.DIODE(_02924_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_146 (.DIODE(_02941_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_147 (.DIODE(_02977_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_148 (.DIODE(_02986_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_149 (.DIODE(_03624_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_146 (.DIODE(_02935_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_147 (.DIODE(_02941_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_148 (.DIODE(_02977_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_149 (.DIODE(_02986_));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_15 (.DIODE(_04054_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_150 (.DIODE(_03847_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_151 (.DIODE(_03994_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_152 (.DIODE(_04018_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_153 (.DIODE(_04363_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_154 (.DIODE(_04835_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_155 (.DIODE(_05234_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_150 (.DIODE(_03624_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_151 (.DIODE(_03847_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_152 (.DIODE(_03994_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_153 (.DIODE(_04018_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_154 (.DIODE(_04363_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_155 (.DIODE(_04835_));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_156 (.DIODE(_05234_));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_157 (.DIODE(_05234_));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_158 (.DIODE(_05234_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_159 (.DIODE(_05350_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_159 (.DIODE(_05234_));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_16 (.DIODE(_04645_));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_160 (.DIODE(_05350_));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_161 (.DIODE(_05350_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_162 (.DIODE(_05401_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_163 (.DIODE(_05509_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_164 (.DIODE(_05575_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_165 (.DIODE(_05623_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_162 (.DIODE(_05350_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_163 (.DIODE(_05401_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_164 (.DIODE(_05509_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_165 (.DIODE(\bidir_CORE2PAD[42] ));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_166 (.DIODE(\bidir_CORE2PAD[42] ));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_167 (.DIODE(\bidir_CORE2PAD[42] ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_168 (.DIODE(\bidir_CORE2PAD[42] ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_169 (.DIODE(\bidir_CORE2PAD_IE[17] ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_168 (.DIODE(\bidir_CORE2PAD_IE[17] ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_169 (.DIODE(\bidir_CORE2PAD_OE[17] ));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_17 (.DIODE(_04645_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_170 (.DIODE(\bidir_CORE2PAD_OE[17] ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_171 (.DIODE(\i_chip_core.bod_enable ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_172 (.DIODE(\i_chip_core.u_ztimer.counters_i[100] ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_173 (.DIODE(\i_chip_core.u_ztimer.counters_i[103] ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_174 (.DIODE(\i_chip_core.u_ztimer.counters_i[106] ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_175 (.DIODE(\i_chip_core.u_ztimer.counters_i[107] ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_176 (.DIODE(\i_chip_core.u_ztimer.counters_i[108] ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_177 (.DIODE(\i_chip_core.u_ztimer.counters_i[97] ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_170 (.DIODE(\i_chip_core.bod_enable ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_171 (.DIODE(\i_chip_core.u_ztimer.counters_i[103] ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_172 (.DIODE(\i_chip_core.u_ztimer.counters_i[106] ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_173 (.DIODE(\i_chip_core.u_ztimer.counters_i[107] ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_174 (.DIODE(\i_chip_core.u_ztimer.counters_i[108] ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_175 (.DIODE(\i_chip_core.u_ztimer.counters_i[97] ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_176 (.DIODE(\i_chip_core.u_ztimer.sc_direct.A ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_177 (.DIODE(\i_chip_core.u_ztimer.sc_direct.A ));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_178 (.DIODE(\i_chip_core.u_ztimer.sc_direct.A ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_179 (.DIODE(\i_chip_core.u_ztimer.sc_direct.A ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_179 (.DIODE(\i_chip_core.u_ztimer.sc_direct.B ));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_18 (.DIODE(_04645_));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_180 (.DIODE(\i_chip_core.u_ztimer.sc_direct.B ));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_181 (.DIODE(\i_chip_core.u_ztimer.sc_direct.B ));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_182 (.DIODE(\i_chip_core.u_ztimer.sc_direct.B ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_183 (.DIODE(\i_chip_core.u_ztimer.sc_direct.B ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_184 (.DIODE(\i_chip_core.usb.sram_rdata[7] ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_185 (.DIODE(\i_chip_core.usb.sw_rdata_hold[15] ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_186 (.DIODE(\i_chip_core.usb.u_usbdev.host_lost ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_187 (.DIODE(\i_chip_core.usb.u_usbdev.in_size[22] ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_188 (.DIODE(\i_chip_core.usb.u_usbdev.intr_rx_full.g_intr_status.unused_reg2hw ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_189 (.DIODE(\i_chip_core.usb.u_usbdev.link_powered ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_183 (.DIODE(\i_chip_core.usb.u_usbdev.host_lost ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_184 (.DIODE(\i_chip_core.usb.u_usbdev.hw2reg[218] ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_185 (.DIODE(\i_chip_core.usb.u_usbdev.in_buf[10] ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_186 (.DIODE(\i_chip_core.usb.u_usbdev.in_size[22] ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_187 (.DIODE(\i_chip_core.usb.u_usbdev.intr_rx_full.g_intr_status.unused_reg2hw ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_188 (.DIODE(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.under_rst ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_189 (.DIODE(net48));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_19 (.DIODE(_04849_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_190 (.DIODE(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.under_rst ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_191 (.DIODE(net48));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_192 (.DIODE(net61));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_193 (.DIODE(net63));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_194 (.DIODE(net64));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_195 (.DIODE(net64));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_196 (.DIODE(net73));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_197 (.DIODE(net76));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_198 (.DIODE(net83));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_199 (.DIODE(net108));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_190 (.DIODE(net61));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_191 (.DIODE(net63));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_192 (.DIODE(net74));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_193 (.DIODE(net76));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_194 (.DIODE(net83));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_195 (.DIODE(net126));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_196 (.DIODE(net129));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_197 (.DIODE(net129));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_198 (.DIODE(net293));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_199 (.DIODE(net1615));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_2 (.DIODE(_00035_));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_20 (.DIODE(_04849_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_200 (.DIODE(net108));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_201 (.DIODE(net129));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_202 (.DIODE(net129));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_203 (.DIODE(net293));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_204 (.DIODE(net1615));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_205 (.DIODE(net3071));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_206 (.DIODE(net3071));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_207 (.DIODE(net3085));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_208 (.DIODE(net3085));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_209 (.DIODE(net4904));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_200 (.DIODE(net3071));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_201 (.DIODE(net3071));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_202 (.DIODE(net3085));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_203 (.DIODE(net3085));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_204 (.DIODE(net4904));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_205 (.DIODE(net5470));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_206 (.DIODE(net5472));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_207 (.DIODE(net5969));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_208 (.DIODE(net6118));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_209 (.DIODE(_02164_));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_21 (.DIODE(_04849_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_210 (.DIODE(net5470));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_211 (.DIODE(net6117));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_212 (.DIODE(_02064_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_213 (.DIODE(_02164_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_214 (.DIODE(_02164_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_215 (.DIODE(\i_chip_core.u_ztimer.sc_direct.A ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_216 (.DIODE(\i_chip_core.u_ztimer.sc_direct.A ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_217 (.DIODE(\i_chip_core.u_ztimer.sc_direct.B ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_218 (.DIODE(\i_chip_core.u_ztimer.sc_direct.B ));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_219 (.DIODE(\i_chip_core.usb.u_usbdev.host_lost ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_210 (.DIODE(_02164_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_211 (.DIODE(_04658_));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_212 (.DIODE(\i_chip_core.u_ztimer.sc_direct.B ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_213 (.DIODE(\i_chip_core.u_ztimer.sc_direct.B ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_214 (.DIODE(\i_chip_core.usb.u_usbdev.host_lost ));
+ gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_215 (.DIODE(net74));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_22 (.DIODE(_04849_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_220 (.DIODE(net76));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_221 (.DIODE(net76));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_222 (.DIODE(net4904));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_223 (.DIODE(_05523_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_224 (.DIODE(_05523_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_225 (.DIODE(_05523_));
- gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_226 (.DIODE(\i_chip_core.u_ztimer.sc_direct.A ));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_23 (.DIODE(_04920_));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_24 (.DIODE(_04920_));
  gf180mcu_as_sc_mcu7t3v3__diode_2 ANTENNA_25 (.DIODE(_04920_));
@@ -15297,12 +15286,10 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_512 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5136 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5152 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5170 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_0_5186 ();
- gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_0_5194 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_0_5199 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_0_5170 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_0_5178 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_0_5194 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_52 ();
- gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_0_5201 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5204 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5220 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5238 ();
@@ -15310,20 +15297,14 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5272 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_528 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5288 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_0_5306 ();
- gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_0_5308 ();
- gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_0_5313 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_0_5318 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_0_5326 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_0_5334 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5306 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5322 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5340 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5356 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5374 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5390 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5408 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_0_5424 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_0_5430 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_0_5438 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_5424 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_546 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_562 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_0_580 ();
@@ -17008,12 +16989,12 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_1_5144 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_1_5160 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_1_5176 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_1_5182 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_1_5198 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_1_5214 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_1_5230 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_1_5182 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_1_5194 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_1_5210 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_1_5226 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_1_524 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_1_5246 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_1_5242 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_1_5252 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_1_5268 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_1_5284 ();
@@ -17589,9 +17570,10 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_23_5373 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_23_5389 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_23_5405 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_23_5421 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_23_5437 ();
- gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_23_5439 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_23_5421 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_23_5425 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_23_5430 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_23_5438 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_23_58 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_23_62 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_23_64 ();
@@ -19243,7 +19225,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_267_2430 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_267_244 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_267_2446 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_267_2452 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_267_2452 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_267_2479 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_267_2483 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_267_2485 ();
@@ -19254,6 +19236,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_267_2592 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_267_260 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_267_2642 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_267_2646 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_267_2720 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_267_2728 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_267_2732 ();
@@ -21916,8 +21899,8 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_275_1915 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_275_1925 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_275_1938 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_275_1968 ();
- gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_275_1970 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_275_1968 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_275_1972 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_275_1986 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_275_2 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_275_2044 ();
@@ -22232,6 +22215,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_276_1918 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_276_193 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_276_1957 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_276_1997 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_276_2 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_276_2001 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_276_2039 ();
@@ -23488,7 +23472,6 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_280_193 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_280_1945 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_280_2 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_280_2015 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_280_2017 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_280_2030 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_280_2050 ();
@@ -23799,7 +23782,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_281_1904 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_281_1959 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_281_1974 ();
- gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_281_1992 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_281_1994 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_281_2 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_281_2013 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_281_2021 ();
@@ -26219,6 +26202,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_289_1959 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_289_1974 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_289_1976 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_289_1995 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_289_2 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_289_206 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_289_2067 ();
@@ -27129,7 +27113,8 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_292_2824 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_292_2832 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_292_2843 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_292_2862 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_292_2860 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_292_2864 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_292_2866 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_292_2878 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_292_2882 ();
@@ -28313,9 +28298,8 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_296_2917 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_296_2925 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_296_295 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_296_2953 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_296_2957 ();
- gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_296_2959 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_296_2953 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_296_2961 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_296_2999 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_296_3003 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_296_3020 ();
@@ -28579,6 +28563,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_297_1912 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_297_2 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_297_2028 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_297_2046 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_297_2048 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_297_206 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_297_212 ();
@@ -32304,7 +32289,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_308_247 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_308_263 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_308_279 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_308_2808 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_308_2808 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_308_2899 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_308_2901 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_308_2908 ();
@@ -32360,7 +32345,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_308_3781 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_308_3789 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_308_3791 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_308_3800 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_308_3800 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_308_3816 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_308_3820 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_308_3860 ();
@@ -32567,6 +32552,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_309_1904 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_309_1906 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_309_1925 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_309_1929 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_309_1953 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_309_1957 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_309_1959 ();
@@ -33548,8 +33534,8 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_312_3954 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_312_3958 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_312_3960 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_312_3975 ();
- gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_312_3979 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_312_3975 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_312_3977 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_312_399 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_312_4028 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_312_4030 ();
@@ -33768,7 +33754,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_313_244 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_313_260 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_313_276 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_313_2810 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_313_2808 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_313_282 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_313_2865 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_313_2869 ();
@@ -34065,11 +34051,12 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_314_2067 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_314_209 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_314_225 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_314_2372 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_314_2372 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_314_2401 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_314_241 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_314_2430 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_314_2438 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_314_2442 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_314_2446 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_314_2468 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_314_247 ();
@@ -34078,7 +34065,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_314_2542 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_314_2555 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_314_2559 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_314_2576 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_314_2576 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_314_2588 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_314_2607 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_314_2611 ();
@@ -34132,10 +34119,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_314_3341 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_314_3343 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_314_3375 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_314_3398 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_314_3398 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_314_34 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_314_3450 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_314_3462 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_314_3477 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_314_349 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_314_3495 ();
@@ -34973,8 +34959,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_317_1419 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_317_142 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_317_1466 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_317_1483 ();
- gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_317_1485 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_317_1483 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_317_1497 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_317_1513 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_317_1529 ();
@@ -35051,7 +35036,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_317_2624 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_317_2643 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_317_2647 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_317_2650 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_317_2650 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_317_2679 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_317_2681 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_317_2691 ();
@@ -35120,8 +35105,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_317_3636 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_317_3638 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_317_3645 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_317_3654 ();
- gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_317_3656 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_317_3654 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_317_3670 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_317_368 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_317_3689 ();
@@ -35396,7 +35380,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_318_2579 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_318_2589 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_318_263 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_318_2661 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_318_2659 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_318_2676 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_318_2684 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_318_2692 ();
@@ -35555,7 +35539,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_319_1966 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_319_1996 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_319_2 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_319_2002 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_319_2002 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_319_2027 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_319_2029 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_319_2032 ();
@@ -36718,7 +36702,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_325_2438 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_325_244 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_325_2462 ();
- gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_325_2521 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_325_2521 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_325_2525 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_325_2530 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_325_2539 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_325_2554 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_325_2556 ();
@@ -37922,7 +37908,8 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_331_2616 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_331_2620 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_331_2690 ();
- gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_331_2712 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_331_2712 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_331_2714 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_331_2752 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_331_2757 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_331_276 ();
@@ -38335,8 +38322,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_333_2593 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_333_260 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_333_2606 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_333_2624 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_333_2628 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_333_2624 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_333_2681 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_333_2691 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_333_2694 ();
@@ -39284,7 +39270,8 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_337_2830 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_337_2838 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_337_2854 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_337_2870 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_337_2868 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_337_2872 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_337_2874 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_337_298 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_337_314 ();
@@ -39910,8 +39897,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_340_1882 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_340_1898 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_340_193 ();
- gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_340_1949 ();
- gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_340_1957 ();
+ gf180mcu_as_sc_mcu7t3v3__fillcap_8 FILLER_340_1951 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_340_1977 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_340_1993 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_16 FILLER_340_2 ();
@@ -44883,7 +44869,8 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_362_2347 ();
  gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_362_2353 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_362_2355 ();
- gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_362_2367 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_2 FILLER_362_2367 ();
+ gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_362_2369 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_362_2380 ();
  gf180mcu_as_sc_mcu7t3v3__fill_1 FILLER_362_2384 ();
  gf180mcu_as_sc_mcu7t3v3__fillcap_4 FILLER_362_241 ();
@@ -69524,7 +69511,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _07473_ (.A(net3718),
     .Y(_01877_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _07474_ (.Y(_02911_),
-    .A(net5925));
+    .A(net5926));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _07475_ (.Y(_02912_),
     .B(_02708_),
     .A(_02373_));
@@ -69551,7 +69538,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _07483_ (.A(net3528),
     .Y(_01875_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _07484_ (.B(\i_chip_core.usb.u_usbdev.usbdev_impl.out_max_used_q[0] ),
-    .A(net6203),
+    .A(net6204),
     .Y(_02918_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _07485_ (.S(_02915_),
     .B(net3195),
@@ -69787,7 +69774,7 @@ module chip_top (clk_PAD,
     .Y(\i_chip_core.usb.sram_wdata[1] ));
  gf180mcu_as_sc_mcu7t3v3__nor3_2 _07567_ (.A(net4135),
     .B(_02199_),
-    .C(net6588),
+    .C(net6589),
     .Y(_02967_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _07568_ (.Y(_02213_),
     .B(_02209_),
@@ -70189,7 +70176,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__or2_2 _07732_ (.B(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[1] ),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[4] ),
     .Y(_03009_));
- gf180mcu_as_sc_mcu7t3v3__nand4_2 _07733_ (.A(net5727),
+ gf180mcu_as_sc_mcu7t3v3__nand4_2 _07733_ (.A(net5728),
     .B(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[6] ),
     .C(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[8] ),
     .D(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[5] ),
@@ -70201,8 +70188,8 @@ module chip_top (clk_PAD,
     .B(_02227_),
     .A(_02226_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _07736_ (.Y(_03012_),
-    .B(net6097),
-    .A(net5816));
+    .B(net6098),
+    .A(net5817));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _07737_ (.Y(_03013_),
     .B(_03011_),
     .A(_03010_),
@@ -70215,9 +70202,9 @@ module chip_top (clk_PAD,
     .C(\i_chip_core.usb.u_usbdev.frame[0] ),
     .D(\i_chip_core.usb.u_usbdev.frame[1] ),
     .Y(_03015_));
- gf180mcu_as_sc_mcu7t3v3__and4_2 _07740_ (.A(net5789),
+ gf180mcu_as_sc_mcu7t3v3__and4_2 _07740_ (.A(net5790),
     .C(_03005_),
-    .B(net5833),
+    .B(net5834),
     .D(_03015_),
     .Y(_03016_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _07741_ (.Y(_03017_),
@@ -70227,11 +70214,11 @@ module chip_top (clk_PAD,
     .A(\i_chip_core.usb.u_usbdev.frame[8] ),
     .Y(_03018_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _07743_ (.Y(_03019_),
-    .B(net6073),
+    .B(net6074),
     .A(_02586_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _07744_ (.Y(_03020_),
     .B(\i_chip_core.usb.u_usbdev.usb_rcvr_ok_counter_q[1] ),
-    .A(net6010));
+    .A(net6011));
  gf180mcu_as_sc_mcu7t3v3__aoi211_2 _07745_ (.A(_02607_),
     .B(_02610_),
     .C(_02614_),
@@ -70247,11 +70234,11 @@ module chip_top (clk_PAD,
     .A(net5416));
  gf180mcu_as_sc_mcu7t3v3__aoi211_2 _07748_ (.A(_03020_),
     .B(_03021_),
-    .C(net5904),
+    .C(net5905),
     .Y(_03023_),
     .D(_03022_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _07749_ (.B(_03023_),
-    .A(net6074),
+    .A(net6075),
     .Y(_03024_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _07750_ (.B(_03006_),
     .A(_03024_),
@@ -70349,14 +70336,14 @@ module chip_top (clk_PAD,
     .B(_02225_),
     .A(\i_chip_core.u_adc_wb.wbs_adr_i[6] ));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _07791_ (.Y(_03034_),
-    .A(net6098));
+    .A(net6099));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _07792_ (.A(_03008_),
     .B(_03034_),
     .C(\i_chip_core.usb.u_usbdev.frame[0] ),
     .D(\i_chip_core.usb.u_usbdev.frame[1] ),
     .Y(_03035_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _07793_ (.B(_03035_),
-    .A(net5789),
+    .A(net5790),
     .Y(_03036_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _07794_ (.Y(_03037_),
     .B(_03036_),
@@ -70370,7 +70357,7 @@ module chip_top (clk_PAD,
     .Y(_03039_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _07797_ (.A(_03039_),
     .Y(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_d[4] ));
- gf180mcu_as_sc_mcu7t3v3__xor2_2 _07798_ (.B(net5790),
+ gf180mcu_as_sc_mcu7t3v3__xor2_2 _07798_ (.B(net5791),
     .A(net5208),
     .Y(_03040_));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _07799_ (.Y(_03041_),
@@ -70393,10 +70380,10 @@ module chip_top (clk_PAD,
     .B(_03043_),
     .A(_03006_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _07805_ (.S(_03044_),
-    .B(net5791),
+    .B(net5792),
     .A(net4296),
     .Y(_03045_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _07806_ (.A(net5792),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _07806_ (.A(net5793),
     .Y(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_d[3] ));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _07807_ (.Y(_00629_),
     .A(net203));
@@ -70709,7 +70696,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__inv_2 _07938_ (.Y(_00544_),
     .A(net189));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _07939_ (.Y(_03074_),
-    .B(net5680),
+    .B(net5681),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_rst_timer_q[1] ));
  gf180mcu_as_sc_mcu7t3v3__or2_2 _07940_ (.B(_03074_),
     .A(net4086),
@@ -70899,7 +70886,7 @@ module chip_top (clk_PAD,
     .B(_03100_),
     .A(_03099_),
     .Y(_03101_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _08014_ (.A(net5834),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _08014_ (.A(net5835),
     .Y(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_d[7] ));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _08015_ (.Y(_00509_),
     .A(_03097_));
@@ -71018,9 +71005,9 @@ module chip_top (clk_PAD,
     .A(net179));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _08061_ (.Y(_00484_),
     .A(_03105_));
- gf180mcu_as_sc_mcu7t3v3__nor3_2 _08062_ (.A(net5742),
+ gf180mcu_as_sc_mcu7t3v3__nor3_2 _08062_ (.A(net5743),
     .B(net5261),
-    .C(net5880),
+    .C(net5881),
     .Y(_03112_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _08063_ (.A(net5262),
     .Y(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.filter_se0.filter_i ));
@@ -71098,7 +71085,7 @@ module chip_top (clk_PAD,
     .Y(_03120_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _08095_ (.Y(_03121_),
     .A(net5417));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _08096_ (.B(net5669),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _08096_ (.B(net5670),
     .A(net5408),
     .Y(_03122_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _08097_ (.Y(_03123_),
@@ -71187,7 +71174,7 @@ module chip_top (clk_PAD,
     .Y(_02263_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _08124_ (.A(net3433),
     .Y(_01614_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _08125_ (.A(net6111),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _08125_ (.A(net6112),
     .Y(_03143_));
  gf180mcu_as_sc_mcu7t3v3__and3_2 _08126_ (.Y(_03144_),
     .C(_02314_),
@@ -72168,7 +72155,7 @@ module chip_top (clk_PAD,
     .Y(_03284_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _08481_ (.A(net3437),
     .Y(_01505_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _08482_ (.A(net6155),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _08482_ (.A(net6156),
     .Y(_03285_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _08483_ (.S(_03283_),
     .B(net3442),
@@ -72352,7 +72339,7 @@ module chip_top (clk_PAD,
     .Y(_03317_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _08541_ (.A(net3649),
     .Y(_01484_));
- gf180mcu_as_sc_mcu7t3v3__and4_2 _08542_ (.A(net6017),
+ gf180mcu_as_sc_mcu7t3v3__and4_2 _08542_ (.A(net6018),
     .C(_03122_),
     .B(_02303_),
     .D(_03127_),
@@ -72370,7 +72357,7 @@ module chip_top (clk_PAD,
     .Y(_03321_));
  gf180mcu_as_sc_mcu7t3v3__buff_4 _08547_ (.A(net3931),
     .Y(_01483_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _08548_ (.A(net6111),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _08548_ (.A(net6112),
     .Y(_03322_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _08549_ (.S(_03299_),
     .B(net3573),
@@ -72610,7 +72597,7 @@ module chip_top (clk_PAD,
     .Y(_01451_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _08637_ (.Y(_00352_),
     .A(net276));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _08638_ (.A(net5692),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _08638_ (.A(net5693),
     .Y(_03354_));
  gf180mcu_as_sc_mcu7t3v3__nand3b_2 _08639_ (.A(_02515_),
     .B(_02316_),
@@ -72747,7 +72734,7 @@ module chip_top (clk_PAD,
     .A(_03373_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _08690_ (.Y(_00902_),
     .A(_02165_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _08691_ (.A(net6155),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _08691_ (.A(net6156),
     .Y(_02313_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _08692_ (.Y(_00335_),
     .A(_03373_));
@@ -72884,7 +72871,7 @@ module chip_top (clk_PAD,
     .Y(_03396_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _08739_ (.A(net3333),
     .Y(_01410_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _08740_ (.A(net6146),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _08740_ (.A(net6147),
     .Y(_03397_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _08741_ (.S(_03390_),
     .B(net3519),
@@ -73142,7 +73129,7 @@ module chip_top (clk_PAD,
     .Y(_03439_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _08828_ (.A(net3669),
     .Y(_01380_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _08829_ (.A(net6155),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _08829_ (.A(net6156),
     .Y(_03440_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _08830_ (.S(_03438_),
     .B(net3270),
@@ -73198,7 +73185,7 @@ module chip_top (clk_PAD,
     .Y(_02326_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _08847_ (.A(net3488),
     .Y(_01373_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _08848_ (.A(net6111),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _08848_ (.A(net6112),
     .Y(_03450_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _08849_ (.S(_03445_),
     .B(net3359),
@@ -73458,7 +73445,7 @@ module chip_top (clk_PAD,
     .Y(_03496_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _08939_ (.A(net3502),
     .Y(_01339_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _08940_ (.A(net6146),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _08940_ (.A(net6147),
     .Y(_03497_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _08941_ (.S(_03492_),
     .B(net3314),
@@ -73592,7 +73579,7 @@ module chip_top (clk_PAD,
     .Y(_03518_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _08985_ (.A(net3296),
     .Y(_01320_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _08986_ (.A(net5797),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _08986_ (.A(net5798),
     .Y(_03519_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _08987_ (.A(_03519_),
     .Y(_03520_));
@@ -73742,7 +73729,7 @@ module chip_top (clk_PAD,
     .Y(_01300_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09038_ (.S(_03140_),
     .B(net3470),
-    .A(net6608),
+    .A(net6609),
     .Y(_03544_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _09039_ (.A(net3471),
     .Y(_01299_));
@@ -73777,13 +73764,13 @@ module chip_top (clk_PAD,
     .Y(_01295_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09050_ (.S(_03528_),
     .B(net3265),
-    .A(net6610),
+    .A(net6611),
     .Y(_03550_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _09051_ (.A(net3266),
     .Y(_01294_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09052_ (.S(_03548_),
     .B(net3197),
-    .A(net6610),
+    .A(net6611),
     .Y(_03551_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _09053_ (.A(net3198),
     .Y(_01293_));
@@ -73879,7 +73866,7 @@ module chip_top (clk_PAD,
     .Y(_03570_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09083_ (.S(_02531_),
     .B(_03570_),
-    .A(net6525),
+    .A(net6526),
     .Y(_03571_));
  gf180mcu_as_sc_mcu7t3v3__ao22_2 _09084_ (.A(net4137),
     .B(_03560_),
@@ -73977,8 +73964,8 @@ module chip_top (clk_PAD,
     .B(_02820_),
     .A(net5103));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _09112_ (.Y(_02336_),
-    .B(net5844),
-    .A(net5827));
+    .B(net5845),
+    .A(net5828));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _09113_ (.Y(_03587_),
     .A(net4042));
  gf180mcu_as_sc_mcu7t3v3__oai21_2 _09114_ (.A(\i_chip_core.u_ztimer.spi_device.s_core.state[1] ),
@@ -74045,7 +74032,7 @@ module chip_top (clk_PAD,
     .Y(_01267_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _09134_ (.Y(_00898_),
     .A(net287));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _09135_ (.A(net5975),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _09135_ (.A(net5976),
     .Y(_02338_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _09136_ (.Y(_00314_),
     .A(_03455_));
@@ -74242,7 +74229,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and2_2 _09172_ (.B(_03625_),
     .A(_02512_),
     .Y(_03626_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _09173_ (.A(net6297),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _09173_ (.A(net6298),
     .Y(_01262_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _09174_ (.B(_02889_),
     .A(_02658_),
@@ -74289,7 +74276,7 @@ module chip_top (clk_PAD,
     .B(net4767),
     .A(net5363),
     .Y(_03635_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _09188_ (.B(net5943),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _09188_ (.B(net5944),
     .A(_02530_),
     .Y(_03636_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _09189_ (.A(_03636_),
@@ -74324,7 +74311,7 @@ module chip_top (clk_PAD,
     .B(net5363),
     .A(net4654),
     .Y(_03642_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _09200_ (.B(net5917),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _09200_ (.B(net5918),
     .A(_02530_),
     .Y(_03643_));
  gf180mcu_as_sc_mcu7t3v3__nand3_2 _09201_ (.A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_setup[3] ),
@@ -74531,13 +74518,13 @@ module chip_top (clk_PAD,
     .C(_03673_),
     .D(_02263_),
     .Y(_03674_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _09254_ (.B(net6037),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _09254_ (.B(net6038),
     .A(_02512_),
     .Y(_03675_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _09255_ (.Y(_02349_),
     .B(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_setup[0] ),
     .A(_02341_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _09256_ (.A(net6038),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _09256_ (.A(net6039),
     .Y(_01237_));
  gf180mcu_as_sc_mcu7t3v3__ao22_2 _09257_ (.A(net4568),
     .B(_03657_),
@@ -74763,7 +74750,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__mux4_2 _09322_ (.C(\i_chip_core.u_adc_wb.buffer[28][5] ),
     .D(\i_chip_core.u_adc_wb.buffer[29][5] ),
     .Y(_03711_),
-    .B(net5977),
+    .B(net5978),
     .A(\i_chip_core.u_adc_wb.buffer[20][5] ),
     .S0(net139),
     .S1(_02499_));
@@ -74784,7 +74771,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__mux4_2 _09325_ (.C(_03712_),
     .D(_03713_),
     .Y(_03714_),
-    .B(net5978),
+    .B(net5979),
     .A(_03710_),
     .S0(_02473_),
     .S1(net156));
@@ -74825,17 +74812,17 @@ module chip_top (clk_PAD,
     .S1(net156));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09331_ (.S(_02501_),
     .B(_03719_),
-    .A(net5979),
+    .A(net5980),
     .Y(_03720_));
  gf180mcu_as_sc_mcu7t3v3__nor3_2 _09332_ (.A(_02352_),
     .B(_02353_),
     .C(_02355_),
     .Y(_02356_));
  gf180mcu_as_sc_mcu7t3v3__and3_2 _09333_ (.Y(_03721_),
-    .C(net5980),
+    .C(net5981),
     .B(_02512_),
     .A(_02263_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _09334_ (.A(net5981),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _09334_ (.A(net5982),
     .Y(_01212_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09335_ (.S(_02704_),
     .B(net3434),
@@ -74993,16 +74980,16 @@ module chip_top (clk_PAD,
     .A(\i_chip_core.u_ztimer.spi_device.s_core.data_latch[23] ),
     .Y(_03744_));
  gf180mcu_as_sc_mcu7t3v3__or2_2 _09386_ (.B(\i_chip_core.u_ztimer.spi_device.s_core.data_latch[15] ),
-    .A(net5820),
+    .A(net5821),
     .Y(_03745_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09387_ (.S(_02439_),
     .B(_03745_),
     .A(_03744_),
     .Y(_03746_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _09388_ (.A(net5838),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _09388_ (.A(net5839),
     .Y(_02361_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _09389_ (.Y(_03747_),
-    .A(net6049));
+    .A(net6050));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09390_ (.S(\i_chip_core.u_ztimer.cnt_idx[1] ),
     .B(\i_chip_core.u_ztimer.counters_i[127] ),
     .A(\i_chip_core.u_ztimer.counters_i[63] ),
@@ -75034,7 +75021,7 @@ module chip_top (clk_PAD,
     .C(_03754_),
     .D(_02329_),
     .Y(_03755_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _09398_ (.A(net5841),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _09398_ (.A(net5842),
     .Y(_01193_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _09399_ (.B(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.fifo_wptr[2] ),
     .A(_02361_),
@@ -75045,7 +75032,7 @@ module chip_top (clk_PAD,
     .A(_03743_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09402_ (.S(_02521_),
     .B(net3817),
-    .A(net5692),
+    .A(net5693),
     .Y(_03756_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _09403_ (.A(net3818),
     .Y(_01190_));
@@ -75136,7 +75123,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__nor2b_2 _09433_ (.Y(_03769_),
     .B(_02445_),
     .A(net4223));
- gf180mcu_as_sc_mcu7t3v3__mux2_2 _09434_ (.S(net6606),
+ gf180mcu_as_sc_mcu7t3v3__mux2_2 _09434_ (.S(net6607),
     .B(_03769_),
     .A(_03768_),
     .Y(_03770_));
@@ -75186,7 +75173,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__inv_2 _09450_ (.Y(_03777_),
     .A(_02364_));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _09451_ (.Y(_03778_),
-    .A(net5842),
+    .A(net5843),
     .B(_03777_),
     .C(net3865));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _09452_ (.A(net3866),
@@ -75197,7 +75184,7 @@ module chip_top (clk_PAD,
     .B(_02307_),
     .A(_02304_));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _09455_ (.Y(_03780_),
-    .A(net5842),
+    .A(net5843),
     .B(_03779_),
     .C(net4024));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _09456_ (.A(net4025),
@@ -75231,7 +75218,7 @@ module chip_top (clk_PAD,
     .A(_02366_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _09467_ (.Y(_03789_),
     .B(_03788_),
-    .A(net6598));
+    .A(net6599));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _09468_ (.Y(_03790_),
     .B(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.state_q[1] ),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.byte_strobe_q ));
@@ -75311,7 +75298,7 @@ module chip_top (clk_PAD,
     .Y(_03805_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09493_ (.S(_03805_),
     .B(net3597),
-    .A(net6608),
+    .A(net6609),
     .Y(_03806_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _09494_ (.A(net3598),
     .Y(_01163_));
@@ -75405,7 +75392,7 @@ module chip_top (clk_PAD,
     .A(_02792_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _09520_ (.Y(_00283_),
     .A(net264));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _09521_ (.A(net5959),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _09521_ (.A(net5960),
     .Y(_02373_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _09522_ (.B(_03822_),
     .A(\i_chip_core.u_ztimer.u_timer_xtal.count[20] ),
@@ -75495,7 +75482,7 @@ module chip_top (clk_PAD,
     .Y(_03839_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _09553_ (.A(net4498),
     .Y(\i_chip_core.usb.u_usbdev.usb_mem_b_rdata[1] ));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _09554_ (.A(net6064),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _09554_ (.A(net6065),
     .Y(_02376_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09555_ (.S(net150),
     .B(\i_chip_core.usb.sram_rdata[9] ),
@@ -75594,7 +75581,7 @@ module chip_top (clk_PAD,
     .B(\i_chip_core.usb.u_usbdev.frame[4] ),
     .A(\i_chip_core.usb.u_usbdev.frame[3] ));
  gf180mcu_as_sc_mcu7t3v3__xor2_2 _09585_ (.B(_03851_),
-    .A(net6597),
+    .A(net6598),
     .Y(_03852_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09586_ (.S(_03026_),
     .B(net4978),
@@ -75608,7 +75595,7 @@ module chip_top (clk_PAD,
     .Y(_02379_),
     .D(_02378_));
  gf180mcu_as_sc_mcu7t3v3__xor2_2 _09589_ (.B(_03035_),
-    .A(net5789),
+    .A(net5790),
     .Y(_03854_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09590_ (.S(_03044_),
     .B(_03854_),
@@ -75682,7 +75669,7 @@ module chip_top (clk_PAD,
     .C(_02656_),
     .B(_02893_),
     .A(_03747_));
- gf180mcu_as_sc_mcu7t3v3__xor2_2 _09616_ (.B(net6050),
+ gf180mcu_as_sc_mcu7t3v3__xor2_2 _09616_ (.B(net6051),
     .A(net4344),
     .Y(_01130_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09617_ (.S(_03312_),
@@ -75724,7 +75711,7 @@ module chip_top (clk_PAD,
     .B(net5293),
     .A(net5263),
     .Y(_03871_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _09629_ (.B(net5912),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _09629_ (.B(net5913),
     .A(_02530_),
     .Y(_03872_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _09630_ (.A(_03872_),
@@ -75852,7 +75839,7 @@ module chip_top (clk_PAD,
     .Y(_01111_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09669_ (.S(_03299_),
     .B(net3686),
-    .A(net5692),
+    .A(net5693),
     .Y(_03892_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _09670_ (.A(net3687),
     .Y(_01110_));
@@ -75896,7 +75883,7 @@ module chip_top (clk_PAD,
     .C(_03896_),
     .D(_03897_),
     .Y(_03898_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _09683_ (.A(net6043),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _09683_ (.A(net6044),
     .Y(_01104_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _09684_ (.Y(_00261_),
     .A(net260));
@@ -76143,16 +76130,16 @@ module chip_top (clk_PAD,
     .Y(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_d[9] ));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _09770_ (.Y(_03931_),
     .A(_02616_));
- gf180mcu_as_sc_mcu7t3v3__xnor2_2 _09771_ (.B(net5750),
+ gf180mcu_as_sc_mcu7t3v3__xnor2_2 _09771_ (.B(net5751),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[272] ),
     .Y(_03932_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _09772_ (.B(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[1] ),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[273] ),
     .Y(_03933_));
- gf180mcu_as_sc_mcu7t3v3__xnor2_2 _09773_ (.B(net5859),
+ gf180mcu_as_sc_mcu7t3v3__xnor2_2 _09773_ (.B(net5860),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[277] ),
     .Y(_03934_));
- gf180mcu_as_sc_mcu7t3v3__xnor2_2 _09774_ (.B(net5740),
+ gf180mcu_as_sc_mcu7t3v3__xnor2_2 _09774_ (.B(net5741),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[278] ),
     .Y(_03935_));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _09775_ (.A(_03932_),
@@ -76169,7 +76156,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _09778_ (.B(\i_chip_core.usb.u_usbdev.reg2hw[275] ),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[3] ),
     .Y(_03938_));
- gf180mcu_as_sc_mcu7t3v3__xnor2_2 _09779_ (.B(net5837),
+ gf180mcu_as_sc_mcu7t3v3__xnor2_2 _09779_ (.B(net5838),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[276] ),
     .Y(_03939_));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _09780_ (.A(_02583_),
@@ -76177,15 +76164,15 @@ module chip_top (clk_PAD,
     .B(_03937_),
     .D(_03939_),
     .Y(_03940_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _09781_ (.B(net5891),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _09781_ (.B(net5892),
     .A(_03936_),
     .Y(_03941_));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _09782_ (.A(_02549_),
     .C(_03024_),
     .B(_03931_),
-    .D(net5892),
+    .D(net5893),
     .Y(_03942_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _09783_ (.A(net5893),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _09783_ (.A(net5894),
     .Y(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.in_token_received ));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09784_ (.S(_03799_),
     .B(net3841),
@@ -76299,12 +76286,12 @@ module chip_top (clk_PAD,
     .A(_02791_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _09820_ (.S(_03799_),
     .B(net3632),
-    .A(net6610),
+    .A(net6611),
     .Y(_03961_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _09821_ (.A(net3633),
     .Y(_01048_));
- gf180mcu_as_sc_mcu7t3v3__xnor2_2 _09822_ (.B(net6286),
-    .A(net6064),
+ gf180mcu_as_sc_mcu7t3v3__xnor2_2 _09822_ (.B(net6287),
+    .A(net6065),
     .Y(_02400_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _09823_ (.A(_03772_),
     .Y(_03962_));
@@ -76917,7 +76904,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10070_ (.A(_04022_),
     .Y(_04023_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10071_ (.B(_04023_),
-    .A(net6062),
+    .A(net6063),
     .Y(_04024_));
  gf180mcu_as_sc_mcu7t3v3__ao31_2 _10072_ (.D(_04024_),
     .A(net140),
@@ -76949,7 +76936,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10080_ (.A(net3076),
     .Y(\i_chip_core.usb.sram_addr[1] ));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10081_ (.B(_04023_),
-    .A(net5961),
+    .A(net5962),
     .Y(_04031_));
  gf180mcu_as_sc_mcu7t3v3__ao31_2 _10082_ (.D(_04031_),
     .A(net225),
@@ -77024,7 +77011,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10102_ (.A(net3087),
     .Y(\i_chip_core.usb.sram_addr[6] ));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10103_ (.B(_04023_),
-    .A(net6571),
+    .A(net6572),
     .Y(_04046_));
  gf180mcu_as_sc_mcu7t3v3__ao31_2 _10104_ (.D(_04046_),
     .A(net3071),
@@ -77074,7 +77061,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10118_ (.Y(\bidir_CORE2PAD_IE[36] ),
     .A(\bidir_CORE2PAD_OE[36] ));
  gf180mcu_as_sc_mcu7t3v3__nor2b_2 _10119_ (.Y(_04055_),
-    .B(net6579),
+    .B(net6580),
     .A(_02432_));
  gf180mcu_as_sc_mcu7t3v3__or4_2 _10120_ (.A(\i_chip_core.usb.wb_ack ),
     .B(net2876),
@@ -77103,14 +77090,14 @@ module chip_top (clk_PAD,
     .Y(_00034_));
  gf180mcu_as_sc_mcu7t3v3__nor3b_2 _10127_ (.A(\i_chip_core.usb.u_usbdev.reg2hw[61] ),
     .B(net165),
-    .C(net5704),
+    .C(net5705),
     .Y(_04060_));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _10128_ (.Y(_04061_),
     .C(_04060_),
     .B(\i_chip_core.usb.u_usbdev.reg2hw[72] ),
     .A(_03091_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10129_ (.B(_04061_),
-    .A(net6117),
+    .A(net6118),
     .Y(_04062_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _10130_ (.Y(_04063_),
     .B(net143),
@@ -77171,12 +77158,12 @@ module chip_top (clk_PAD,
     .Y(_04077_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10150_ (.A(_04077_),
     .Y(_04078_));
- gf180mcu_as_sc_mcu7t3v3__ao22_2 _10151_ (.A(net6304),
+ gf180mcu_as_sc_mcu7t3v3__ao22_2 _10151_ (.A(net6305),
     .B(_04075_),
     .C(_04078_),
     .D(\i_chip_core.usb.u_usbdev.reg2hw[159] ),
     .Y(_04079_));
- gf180mcu_as_sc_mcu7t3v3__ao211_2 _10152_ (.A(net5941),
+ gf180mcu_as_sc_mcu7t3v3__ao211_2 _10152_ (.A(net5942),
     .B(net127),
     .C(_04072_),
     .D(_04079_),
@@ -77199,7 +77186,7 @@ module chip_top (clk_PAD,
     .A(net5348),
     .Y(_04084_));
  gf180mcu_as_sc_mcu7t3v3__or4_2 _10159_ (.A(net3994),
-    .B(net6019),
+    .B(net6020),
     .C(net4056),
     .D(net4088),
     .Y(_04085_));
@@ -77207,7 +77194,7 @@ module chip_top (clk_PAD,
     .A(net4265),
     .Y(_04086_));
  gf180mcu_as_sc_mcu7t3v3__or4_2 _10161_ (.A(net3996),
-    .B(net5930),
+    .B(net5931),
     .C(_04085_),
     .D(_04086_),
     .Y(_04087_));
@@ -77216,19 +77203,19 @@ module chip_top (clk_PAD,
     .C(_04087_),
     .Y(_04088_));
  gf180mcu_as_sc_mcu7t3v3__nand2b_2 _10163_ (.Y(_04089_),
-    .B(net5718),
+    .B(net5719),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_d[4] ));
  gf180mcu_as_sc_mcu7t3v3__nand2b_2 _10164_ (.Y(_04090_),
     .B(net5178),
     .A(net5064));
- gf180mcu_as_sc_mcu7t3v3__or4_2 _10165_ (.A(net5997),
+ gf180mcu_as_sc_mcu7t3v3__or4_2 _10165_ (.A(net5998),
     .B(\i_chip_core.usb.u_usbdev.hw2reg[76] ),
     .C(_04089_),
     .D(_04090_),
     .Y(_04091_));
  gf180mcu_as_sc_mcu7t3v3__buff_4 _10166_ (.A(_02189_),
     .Y(_02429_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _10167_ (.A(net5998),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _10167_ (.A(net5999),
     .Y(_04092_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10168_ (.B(_04092_),
     .A(net5322),
@@ -77244,7 +77231,7 @@ module chip_top (clk_PAD,
     .Y(_04096_));
  gf180mcu_as_sc_mcu7t3v3__ao211_2 _10172_ (.A(_03020_),
     .B(_03021_),
-    .C(net5904),
+    .C(net5905),
     .D(_03022_),
     .Y(_04097_));
  gf180mcu_as_sc_mcu7t3v3__or4_2 _10173_ (.A(net5143),
@@ -77254,7 +77241,7 @@ module chip_top (clk_PAD,
     .Y(_04098_));
  gf180mcu_as_sc_mcu7t3v3__or4_2 _10174_ (.A(_02549_),
     .B(_02616_),
-    .C(net5905),
+    .C(net5906),
     .D(_04098_),
     .Y(_04099_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _10175_ (.A(_04084_),
@@ -77283,12 +77270,12 @@ module chip_top (clk_PAD,
     .Y(_00092_));
  gf180mcu_as_sc_mcu7t3v3__and3_2 _10183_ (.Y(_04103_),
     .C(net4094),
-    .B(net5664),
+    .B(net5665),
     .A(net3837));
  gf180mcu_as_sc_mcu7t3v3__xor2_2 _10184_ (.B(_04103_),
     .A(net4031),
     .Y(_00093_));
- gf180mcu_as_sc_mcu7t3v3__nor3_2 _10185_ (.A(net5783),
+ gf180mcu_as_sc_mcu7t3v3__nor3_2 _10185_ (.A(net5784),
     .B(net4746),
     .C(_03077_),
     .Y(_04104_));
@@ -77332,7 +77319,7 @@ module chip_top (clk_PAD,
     .A(\i_chip_core.usb.u_usbdev.reg2hw[258] ),
     .Y(_04111_));
  gf180mcu_as_sc_mcu7t3v3__aoi22_2 _10198_ (.Y(_04112_),
-    .A(net5851),
+    .A(net5852),
     .B(_04068_),
     .C(_04111_),
     .D(_02552_));
@@ -77371,9 +77358,9 @@ module chip_top (clk_PAD,
     .C(_04094_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10207_ (.Y(_04120_),
     .A(net4156));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _10208_ (.A(net5967),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _10208_ (.A(net5968),
     .Y(_04121_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _10209_ (.A(net6135),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _10209_ (.A(net6136),
     .Y(_04122_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10210_ (.Y(_00849_),
     .A(net170));
@@ -77401,7 +77388,7 @@ module chip_top (clk_PAD,
     .A(_02636_),
     .Y(_04129_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10218_ (.Y(_04130_),
-    .A(net5952));
+    .A(net5953));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10219_ (.B(_04125_),
     .A(_04130_),
     .Y(_04131_));
@@ -77431,7 +77418,7 @@ module chip_top (clk_PAD,
     .C(_04136_),
     .Y(_04137_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10227_ (.B(_04137_),
-    .A(net6110),
+    .A(net6111),
     .Y(_04138_));
  gf180mcu_as_sc_mcu7t3v3__oai21_2 _10228_ (.A(_04120_),
     .B(_04138_),
@@ -77449,7 +77436,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10232_ (.Y(_00847_),
     .A(net171));
  gf180mcu_as_sc_mcu7t3v3__or2_2 _10233_ (.B(_04093_),
-    .A(net6013),
+    .A(net6014),
     .Y(_04143_));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _10234_ (.A(_03042_),
     .C(_04142_),
@@ -77467,7 +77454,7 @@ module chip_top (clk_PAD,
     .A(_04099_),
     .B(_04119_),
     .C(_04146_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _10238_ (.A(net5906),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _10238_ (.A(net5907),
     .Y(_00028_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10239_ (.A(net5322),
     .Y(_04148_));
@@ -77481,7 +77468,7 @@ module chip_top (clk_PAD,
     .Y(_04150_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10243_ (.Y(_00889_),
     .A(net268));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _10244_ (.A(net6462),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _10244_ (.A(net6463),
     .Y(_02432_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10245_ (.B(_04150_),
     .A(_04148_),
@@ -77493,7 +77480,7 @@ module chip_top (clk_PAD,
     .A(net3994),
     .C(net4056));
  gf180mcu_as_sc_mcu7t3v3__oai21_2 _10248_ (.A(net3994),
-    .B(net6019),
+    .B(net6020),
     .C(net4056),
     .Y(_04153_));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _10249_ (.Y(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.timeout_cntdown_d[2] ),
@@ -77520,7 +77507,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10256_ (.A(net5323),
     .Y(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.timeout_cntdown_d[4] ));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _10257_ (.Y(_04158_),
-    .B(net5930),
+    .B(net5931),
     .A(net3996),
     .C(_04085_));
  gf180mcu_as_sc_mcu7t3v3__oai21_2 _10258_ (.A(net3996),
@@ -77528,7 +77515,7 @@ module chip_top (clk_PAD,
     .C(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.timeout_cntdown_q[5] ),
     .Y(_04159_));
  gf180mcu_as_sc_mcu7t3v3__nand3_2 _10259_ (.A(_04148_),
-    .B(net5931),
+    .B(net5932),
     .C(net3997),
     .Y(_04160_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10260_ (.A(net3998),
@@ -77640,13 +77627,13 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10292_ (.A(net5452),
     .Y(_00031_));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _10293_ (.Y(_04183_),
-    .A(net6011),
+    .A(net6012),
     .B(_03021_),
     .C(_03022_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10294_ (.Y(_04184_),
     .A(_04092_));
  gf180mcu_as_sc_mcu7t3v3__ao22_2 _10295_ (.A(net5348),
-    .B(net6012),
+    .B(net6013),
     .C(_04184_),
     .D(_04148_),
     .Y(_04185_));
@@ -77672,11 +77659,11 @@ module chip_top (clk_PAD,
     .Y(_04190_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _10304_ (.Y(_04191_),
     .B(net4053),
-    .A(net6007),
+    .A(net6008),
     .C(_04190_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _10305_ (.Y(_04192_),
     .B(net4062),
-    .A(net5919),
+    .A(net5920),
     .C(_04191_));
  gf180mcu_as_sc_mcu7t3v3__or2_2 _10306_ (.B(_04192_),
     .A(net4073),
@@ -77761,7 +77748,7 @@ module chip_top (clk_PAD,
     .Y(_00038_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10330_ (.A(_02538_),
     .Y(_04213_));
- gf180mcu_as_sc_mcu7t3v3__ao22_2 _10331_ (.A(net6455),
+ gf180mcu_as_sc_mcu7t3v3__ao22_2 _10331_ (.A(net6456),
     .B(_04183_),
     .C(_04184_),
     .D(net5307),
@@ -77876,7 +77863,7 @@ module chip_top (clk_PAD,
     .D(net5307),
     .Y(_04235_));
  gf180mcu_as_sc_mcu7t3v3__oa21_2 _10370_ (.A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.out_xact_start ),
-    .B(net5999),
+    .B(net6000),
     .C(_04213_),
     .Y(_04236_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10371_ (.A(_04236_),
@@ -77889,7 +77876,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and4_2 _10374_ (.A(_04237_),
     .C(_02618_),
     .B(_04238_),
-    .D(net6075),
+    .D(net6076),
     .Y(_04239_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10375_ (.A(_04239_),
     .Y(_00008_));
@@ -77905,7 +77892,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__ao22_2 _10380_ (.A(_02628_),
     .B(net5235),
     .C(_04242_),
-    .D(net5983),
+    .D(net5984),
     .Y(_04243_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10381_ (.B(net5236),
     .A(_04240_),
@@ -77923,7 +77910,7 @@ module chip_top (clk_PAD,
     .C(net4021),
     .D(net5243),
     .Y(_04247_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _10386_ (.B(net5867),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _10386_ (.B(net5868),
     .A(_04240_),
     .Y(_04248_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10387_ (.A(_04248_),
@@ -77932,7 +77919,7 @@ module chip_top (clk_PAD,
     .A(net167));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _10389_ (.Y(_04249_),
     .A(_02649_),
-    .B(net6084),
+    .B(net6085),
     .C(net5166));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10390_ (.A(_02624_),
     .Y(_04250_));
@@ -77963,11 +77950,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10399_ (.Y(_00837_),
     .A(net167));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _10400_ (.Y(_00016_),
-    .B(net5739),
+    .B(net5740),
     .A(net135));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _10401_ (.S(_02628_),
     .B(net5274),
-    .A(net6085),
+    .A(net6086),
     .Y(_04258_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10402_ (.B(net5275),
     .A(_04240_),
@@ -77999,7 +77986,7 @@ module chip_top (clk_PAD,
     .B(net5242),
     .C(_04263_),
     .Y(_04265_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _10412_ (.B(net6243),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _10412_ (.B(net6244),
     .A(_04240_),
     .Y(_04266_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10413_ (.A(_04266_),
@@ -78007,7 +77994,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _10414_ (.Y(_04267_),
     .B(net5280),
     .A(net4935));
- gf180mcu_as_sc_mcu7t3v3__ao211_2 _10415_ (.A(net6085),
+ gf180mcu_as_sc_mcu7t3v3__ao211_2 _10415_ (.A(net6086),
     .B(_04267_),
     .C(_04245_),
     .D(net5119),
@@ -78032,7 +78019,7 @@ module chip_top (clk_PAD,
     .Y(_04272_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10421_ (.Y(_00009_),
     .A(net4029));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _10422_ (.A(net6080),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _10422_ (.A(net6081),
     .Y(_00021_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10423_ (.Y(_04273_),
     .A(net4004));
@@ -78040,15 +78027,15 @@ module chip_top (clk_PAD,
     .B(net3968),
     .A(net3849));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _10425_ (.Y(_04275_),
-    .B(net5768),
+    .B(net5769),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[216] ));
- gf180mcu_as_sc_mcu7t3v3__and4_2 _10426_ (.A(net5809),
+ gf180mcu_as_sc_mcu7t3v3__and4_2 _10426_ (.A(net5810),
     .C(\i_chip_core.usb.u_usbdev.usbdev_impl.rx_idle_det ),
     .B(\i_chip_core.usb.u_usbdev.link_powered ),
     .D(_04275_),
     .Y(_04276_));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _10427_ (.Y(_00012_),
-    .C(net5810),
+    .C(net5811),
     .B(net3969),
     .A(_04273_));
  gf180mcu_as_sc_mcu7t3v3__nand2b_2 _10428_ (.Y(_04277_),
@@ -78076,7 +78063,7 @@ module chip_top (clk_PAD,
     .Y(_04281_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10434_ (.Y(_04282_),
     .A(_04281_));
- gf180mcu_as_sc_mcu7t3v3__nand4_2 _10435_ (.A(net6063),
+ gf180mcu_as_sc_mcu7t3v3__nand4_2 _10435_ (.A(net6064),
     .B(_03079_),
     .C(_04276_),
     .D(_04282_),
@@ -78099,7 +78086,7 @@ module chip_top (clk_PAD,
     .Y(_00014_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _10441_ (.Y(_04287_),
     .B(_02541_),
-    .A(net5983));
+    .A(net5984));
  gf180mcu_as_sc_mcu7t3v3__or2_2 _10442_ (.B(_04287_),
     .A(net4156),
     .Y(_04288_));
@@ -78111,7 +78098,7 @@ module chip_top (clk_PAD,
     .C(_04288_));
  gf180mcu_as_sc_mcu7t3v3__oai21_2 _10445_ (.A(_02548_),
     .B(_04288_),
-    .C(net5880),
+    .C(net5881),
     .Y(_04290_));
  gf180mcu_as_sc_mcu7t3v3__aoi21b_2 _10446_ (.Y(_04291_),
     .C(_04287_),
@@ -78193,7 +78180,7 @@ module chip_top (clk_PAD,
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_q[10] ));
  gf180mcu_as_sc_mcu7t3v3__or4_2 _10473_ (.A(net5212),
     .B(_04307_),
-    .C(net6126),
+    .C(net6127),
     .D(_04308_),
     .Y(_04309_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10474_ (.Y(_04310_),
@@ -78221,7 +78208,7 @@ module chip_top (clk_PAD,
     .C(net5397),
     .D(_03795_),
     .Y(_04315_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _10481_ (.A(net6103),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _10481_ (.A(net6104),
     .Y(_00070_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _10482_ (.Y(_04316_),
     .B(net4486),
@@ -78243,19 +78230,19 @@ module chip_top (clk_PAD,
     .Y(_04320_));
  gf180mcu_as_sc_mcu7t3v3__aoi22_2 _10487_ (.Y(_04321_),
     .A(net4955),
-    .B(net5705),
+    .B(net5706),
     .C(_04319_),
     .D(net4116));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10488_ (.Y(_00831_),
     .A(net166));
  gf180mcu_as_sc_mcu7t3v3__aoi22_2 _10489_ (.Y(_04322_),
     .A(net4486),
-    .B(net5705),
+    .B(net5706),
     .C(_04319_),
     .D(net5211));
  gf180mcu_as_sc_mcu7t3v3__ao31_2 _10490_ (.D(_04254_),
     .A(_04320_),
-    .B(net5706),
+    .B(net5707),
     .C(_04322_),
     .Y(_04323_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _10491_ (.Y(_00071_),
@@ -78265,7 +78252,7 @@ module chip_top (clk_PAD,
     .B(net5300),
     .A(net4008));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _10493_ (.Y(_00072_),
-    .C(net5707),
+    .C(net5708),
     .B(_04304_),
     .A(_04324_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10494_ (.B(net4486),
@@ -78326,7 +78313,7 @@ module chip_top (clk_PAD,
     .B(_03019_),
     .D(_04337_),
     .Y(_04338_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _10513_ (.A(net6106),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _10513_ (.A(net6107),
     .Y(_04339_));
  gf180mcu_as_sc_mcu7t3v3__nand2b_2 _10514_ (.Y(_04340_),
     .B(net103),
@@ -78390,7 +78377,7 @@ module chip_top (clk_PAD,
     .D(_03795_),
     .Y(_04356_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _10532_ (.B(net5366),
-    .A(net5947),
+    .A(net5948),
     .Y(_02438_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10533_ (.A(net4097),
     .Y(_00076_));
@@ -78510,11 +78497,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10565_ (.Y(_00827_),
     .A(_02436_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _10566_ (.Y(_04383_),
-    .B(net5762),
+    .B(net5763),
     .A(_04339_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _10567_ (.Y(_04384_),
     .B(_04383_),
-    .A(net6093));
+    .A(net6094));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _10568_ (.Y(_04385_),
     .B(_02347_),
     .A(_04335_));
@@ -78547,7 +78534,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__aoi21_4 _10578_ (.Y(_00080_),
     .C(_04392_),
     .B(_04390_),
-    .A(net6094));
+    .A(net6095));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10579_ (.B(_02347_),
     .A(_04330_),
     .Y(_04393_));
@@ -78621,7 +78608,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _10599_ (.Y(_02441_),
     .C(_02440_),
     .B(_02439_),
-    .A(net5820));
+    .A(net5821));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _10600_ (.S(_04121_),
     .B(_04410_),
     .A(_04409_),
@@ -78658,7 +78645,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10610_ (.B(net5103),
     .A(_02328_),
     .Y(_02442_));
- gf180mcu_as_sc_mcu7t3v3__oa211_2 _10611_ (.A(net6548),
+ gf180mcu_as_sc_mcu7t3v3__oa211_2 _10611_ (.A(net6549),
     .B(_04408_),
     .C(_04419_),
     .D(_04420_),
@@ -78689,7 +78676,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _10619_ (.Y(_04428_),
     .B(_04418_),
     .A(_04131_));
- gf180mcu_as_sc_mcu7t3v3__oa211_2 _10620_ (.A(net6576),
+ gf180mcu_as_sc_mcu7t3v3__oa211_2 _10620_ (.A(net6577),
     .B(_04427_),
     .C(_04428_),
     .D(_04420_),
@@ -78718,7 +78705,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _10627_ (.Y(_04434_),
     .B(_04418_),
     .A(_04134_));
- gf180mcu_as_sc_mcu7t3v3__oa211_2 _10628_ (.A(net6600),
+ gf180mcu_as_sc_mcu7t3v3__oa211_2 _10628_ (.A(net6601),
     .B(_04433_),
     .C(_04434_),
     .D(_04420_),
@@ -78776,7 +78763,7 @@ module chip_top (clk_PAD,
     .A(_04129_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10643_ (.A(_02439_),
     .Y(_02445_));
- gf180mcu_as_sc_mcu7t3v3__oa211_2 _10644_ (.A(net6594),
+ gf180mcu_as_sc_mcu7t3v3__oa211_2 _10644_ (.A(net6595),
     .B(_04445_),
     .C(_04446_),
     .D(_04420_),
@@ -78802,7 +78789,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _10650_ (.Y(_04452_),
     .B(_04418_),
     .A(_04126_));
- gf180mcu_as_sc_mcu7t3v3__oa211_2 _10651_ (.A(net6585),
+ gf180mcu_as_sc_mcu7t3v3__oa211_2 _10651_ (.A(net6586),
     .B(_04451_),
     .C(_04452_),
     .D(_04420_),
@@ -78824,9 +78811,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_4 _10656_ (.A(net4476),
     .Y(_00087_));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _10657_ (.A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_max_used_q[1] ),
-    .C(net5968),
+    .C(net5969),
     .B(\i_chip_core.usb.u_usbdev.usbdev_impl.out_max_used_q[0] ),
-    .D(net6150),
+    .D(net6151),
     .Y(_04457_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10658_ (.B(_04457_),
     .A(net3065),
@@ -78837,9 +78824,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _10660_ (.Y(_04460_),
     .B(_04459_),
     .A(net312));
- gf180mcu_as_sc_mcu7t3v3__and4_2 _10661_ (.A(net5894),
+ gf180mcu_as_sc_mcu7t3v3__and4_2 _10661_ (.A(net5895),
     .C(net223),
-    .B(net5753),
+    .B(net5754),
     .D(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data_put ),
     .Y(_04461_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10662_ (.A(_04461_),
@@ -78849,10 +78836,10 @@ module chip_top (clk_PAD,
     .Y(_04463_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10664_ (.A(_04463_),
     .Y(_00089_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _10665_ (.A(net5820),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _10665_ (.A(net5821),
     .Y(_02447_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10666_ (.Y(_04464_),
-    .A(net5862));
+    .A(net5863));
  gf180mcu_as_sc_mcu7t3v3__nand3_2 _10667_ (.A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.se0_shift_reg_q[0] ),
     .B(net5285),
     .C(_02541_),
@@ -78894,7 +78881,7 @@ module chip_top (clk_PAD,
     .Y(_02448_));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _10677_ (.Y(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.u_oe_flop.d_i ),
     .C(net135),
-    .B(net5881),
+    .B(net5882),
     .A(net4592));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _10678_ (.Y(_04471_),
     .B(_02624_),
@@ -78915,10 +78902,10 @@ module chip_top (clk_PAD,
     .B(_03787_),
     .C(_02651_),
     .Y(_04475_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _10684_ (.B(net6114),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _10684_ (.B(net6115),
     .A(net4891),
     .Y(_04476_));
- gf180mcu_as_sc_mcu7t3v3__ao211_2 _10685_ (.A(net6025),
+ gf180mcu_as_sc_mcu7t3v3__ao211_2 _10685_ (.A(net6026),
     .B(_04475_),
     .C(_04476_),
     .D(_04471_),
@@ -78950,14 +78937,14 @@ module chip_top (clk_PAD,
     .Y(_00043_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10693_ (.A(_02626_),
     .Y(_04481_));
- gf180mcu_as_sc_mcu7t3v3__ao211_2 _10694_ (.A(net6076),
+ gf180mcu_as_sc_mcu7t3v3__ao211_2 _10694_ (.A(net6077),
     .B(_04475_),
     .C(_04476_),
     .D(_04471_),
     .Y(_04482_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _10695_ (.A(net4046),
     .B(_04481_),
-    .C(net6077),
+    .C(net6078),
     .D(_04363_),
     .Y(_04483_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10696_ (.A(net4047),
@@ -78972,7 +78959,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _10699_ (.Y(_02450_),
     .B(net4821),
     .A(net3611));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _10700_ (.B(net5813),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _10700_ (.B(net5814),
     .A(_04326_),
     .Y(_04486_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10701_ (.A(_04486_),
@@ -78984,13 +78971,13 @@ module chip_top (clk_PAD,
     .B(_04487_),
     .A(net5282),
     .Y(_04488_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _10704_ (.B(net6023),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _10704_ (.B(net6024),
     .A(_04326_),
     .Y(_04489_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10705_ (.A(_04489_),
     .Y(_00046_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10706_ (.B(_04475_),
-    .A(net6022),
+    .A(net6023),
     .Y(_04490_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _10707_ (.S(_02626_),
     .B(_04490_),
@@ -79013,7 +79000,7 @@ module chip_top (clk_PAD,
     .B(_04493_),
     .A(net4122),
     .Y(_04494_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _10713_ (.B(net5951),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _10713_ (.B(net5952),
     .A(_04326_),
     .Y(_04495_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10714_ (.A(_04495_),
@@ -79046,7 +79033,7 @@ module chip_top (clk_PAD,
     .A(_04476_),
     .Y(_04501_));
  gf180mcu_as_sc_mcu7t3v3__or2_2 _10723_ (.B(_04501_),
-    .A(net5868),
+    .A(net5869),
     .Y(_04502_));
  gf180mcu_as_sc_mcu7t3v3__ao22_2 _10724_ (.A(net4133),
     .B(_04472_),
@@ -79066,7 +79053,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10728_ (.A(net4155),
     .Y(_00051_));
  gf180mcu_as_sc_mcu7t3v3__or2_2 _10729_ (.B(_04501_),
-    .A(net5870),
+    .A(net5871),
     .Y(_04506_));
  gf180mcu_as_sc_mcu7t3v3__ao22_2 _10730_ (.A(net4107),
     .B(_04472_),
@@ -79097,7 +79084,7 @@ module chip_top (clk_PAD,
     .Y(_04511_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10737_ (.A(net4994),
     .Y(_00053_));
- gf180mcu_as_sc_mcu7t3v3__ao211_2 _10738_ (.A(net6121),
+ gf180mcu_as_sc_mcu7t3v3__ao211_2 _10738_ (.A(net6122),
     .B(_04509_),
     .C(_04500_),
     .D(_04471_),
@@ -79125,7 +79112,7 @@ module chip_top (clk_PAD,
     .Y(_04516_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10745_ (.A(net4506),
     .Y(_00055_));
- gf180mcu_as_sc_mcu7t3v3__ao211_2 _10746_ (.A(net6089),
+ gf180mcu_as_sc_mcu7t3v3__ao211_2 _10746_ (.A(net6090),
     .B(_04509_),
     .C(_04500_),
     .D(_04471_),
@@ -79199,7 +79186,7 @@ module chip_top (clk_PAD,
     .Y(_04532_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _10767_ (.Y(_04533_),
     .B(_03788_),
-    .A(net6568));
+    .A(net6569));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _10768_ (.A(_03782_),
     .B(_04530_),
     .C(_04532_),
@@ -79233,7 +79220,7 @@ module chip_top (clk_PAD,
     .Y(_02454_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _10777_ (.Y(_04541_),
     .B(_03788_),
-    .A(net6518));
+    .A(net6519));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _10778_ (.A(_03782_),
     .B(_04538_),
     .C(_04540_),
@@ -79294,7 +79281,7 @@ module chip_top (clk_PAD,
     .Y(_04554_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _10794_ (.Y(_04555_),
     .B(_03788_),
-    .A(net6434));
+    .A(net6435));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _10795_ (.A(_03782_),
     .B(_04553_),
     .C(_04554_),
@@ -79482,7 +79469,7 @@ module chip_top (clk_PAD,
     .A(net5299),
     .Y(_04595_));
  gf180mcu_as_sc_mcu7t3v3__oa21_2 _10852_ (.A(_04250_),
-    .B(net6006),
+    .B(net6007),
     .C(_04213_),
     .Y(_04596_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10853_ (.A(_04596_),
@@ -79494,9 +79481,9 @@ module chip_top (clk_PAD,
     .Y(_02461_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _10856_ (.Y(_04598_),
     .B(_04597_),
-    .A(net5894));
+    .A(net5895));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10857_ (.B(_04598_),
-    .A(net5753),
+    .A(net5754),
     .Y(_04599_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10858_ (.A(_04599_),
     .Y(_04600_));
@@ -79637,7 +79624,7 @@ module chip_top (clk_PAD,
     .Y(_04637_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10903_ (.A(_04637_),
     .Y(_04638_));
- gf180mcu_as_sc_mcu7t3v3__ao22_2 _10904_ (.A(net6574),
+ gf180mcu_as_sc_mcu7t3v3__ao22_2 _10904_ (.A(net6575),
     .B(_04578_),
     .C(net101),
     .D(\i_chip_core.usb.u_usbdev.hw2reg[53] ),
@@ -79740,10 +79727,10 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10934_ (.A(_04662_),
     .Y(_00931_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _10935_ (.Y(_04663_),
-    .A(net5880));
+    .A(net5881));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _10936_ (.S(net314),
     .B(net5261),
-    .A(net5742),
+    .A(net5743),
     .Y(_04664_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10937_ (.B(_04664_),
     .A(_04663_),
@@ -79756,7 +79743,7 @@ module chip_top (clk_PAD,
     .C(_04666_),
     .D(net4955),
     .Y(_04667_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _10940_ (.B(net5742),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _10940_ (.B(net5743),
     .A(net314),
     .Y(_04668_));
  gf180mcu_as_sc_mcu7t3v3__ao211_2 _10941_ (.A(_03109_),
@@ -79768,7 +79755,7 @@ module chip_top (clk_PAD,
     .C(_04669_),
     .B(_04667_),
     .A(_04237_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _10943_ (.A(net5743),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _10943_ (.A(net5744),
     .Y(_00932_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _10944_ (.B(_02273_),
     .A(_02217_),
@@ -79792,7 +79779,7 @@ module chip_top (clk_PAD,
     .C(_04674_),
     .D(_04252_),
     .Y(_04675_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _10951_ (.A(net5719),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _10951_ (.A(net5720),
     .Y(_00934_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _10952_ (.Y(_04676_),
     .B(_02613_),
@@ -79821,10 +79808,10 @@ module chip_top (clk_PAD,
     .Y(_04682_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10960_ (.A(_04682_),
     .Y(_04683_));
- gf180mcu_as_sc_mcu7t3v3__and4_2 _10961_ (.A(net5990),
+ gf180mcu_as_sc_mcu7t3v3__and4_2 _10961_ (.A(net5991),
     .C(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[2] ),
-    .B(net5972),
-    .D(net5735),
+    .B(net5973),
+    .D(net5736),
     .Y(_04684_));
  gf180mcu_as_sc_mcu7t3v3__and3_2 _10962_ (.Y(_04685_),
     .C(_04684_),
@@ -79886,9 +79873,9 @@ module chip_top (clk_PAD,
     .Y(_04697_));
  gf180mcu_as_sc_mcu7t3v3__and3_2 _10979_ (.Y(_04698_),
     .C(_02583_),
-    .B(net5689),
+    .B(net5690),
     .A(_02537_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _10980_ (.A(net5690),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _10980_ (.A(net5691),
     .Y(_04699_));
  gf180mcu_as_sc_mcu7t3v3__ao22_2 _10981_ (.A(_02556_),
     .B(_04697_),
@@ -79933,11 +79920,11 @@ module chip_top (clk_PAD,
     .C(_04708_),
     .D(_04515_),
     .Y(_04709_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _10994_ (.A(net5879),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _10994_ (.A(net5880),
     .Y(_00939_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _10995_ (.Y(_04710_),
     .B(_04686_),
-    .A(net5773));
+    .A(net5774));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10996_ (.A(net5445),
     .Y(_04711_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _10997_ (.A(_04711_),
@@ -79953,7 +79940,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11001_ (.A(_04689_),
     .Y(_04715_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _11002_ (.B(_04686_),
-    .A(net5773),
+    .A(net5774),
     .Y(_04716_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11003_ (.A(_04716_),
     .Y(_04717_));
@@ -80030,7 +80017,7 @@ module chip_top (clk_PAD,
     .C(_04733_),
     .D(_04734_),
     .Y(_04735_));
- gf180mcu_as_sc_mcu7t3v3__ao211_2 _11028_ (.A(net6583),
+ gf180mcu_as_sc_mcu7t3v3__ao211_2 _11028_ (.A(net6584),
     .B(_04730_),
     .C(_04731_),
     .D(_04735_),
@@ -80098,7 +80085,7 @@ module chip_top (clk_PAD,
     .Y(_02474_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11045_ (.A(net4428),
     .Y(_00946_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _11046_ (.B(net5699),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _11046_ (.B(net5700),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[44] ),
     .Y(_04749_));
  gf180mcu_as_sc_mcu7t3v3__nor2b_2 _11047_ (.Y(_04750_),
@@ -80168,10 +80155,10 @@ module chip_top (clk_PAD,
     .B(_04759_),
     .C(_04764_));
  gf180mcu_as_sc_mcu7t3v3__and3_2 _11064_ (.Y(_04766_),
-    .C(net5700),
-    .B(net5756),
+    .C(net5701),
+    .B(net5757),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[46] ));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _11065_ (.B(net5757),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _11065_ (.B(net5758),
     .A(net5368),
     .Y(_04767_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _11066_ (.Y(_02476_),
@@ -80217,7 +80204,7 @@ module chip_top (clk_PAD,
     .C(_04776_),
     .D(net38),
     .Y(_04777_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11079_ (.A(net5679),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11079_ (.A(net5680),
     .Y(_00950_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _11080_ (.Y(_04778_),
     .B(_02287_),
@@ -80294,7 +80281,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and3_2 _11100_ (.Y(_04795_),
     .C(_04794_),
     .B(_04793_),
-    .A(net5759));
+    .A(net5760));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11101_ (.A(_04795_),
     .Y(_04796_));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _11102_ (.Y(_04797_),
@@ -80303,7 +80290,7 @@ module chip_top (clk_PAD,
     .A(_04783_));
  gf180mcu_as_sc_mcu7t3v3__and3_2 _11103_ (.Y(_04798_),
     .C(_04778_),
-    .B(net5647),
+    .B(net5648),
     .A(net81));
  gf180mcu_as_sc_mcu7t3v3__buff_4 _11104_ (.A(_04798_),
     .Y(_04799_));
@@ -80384,7 +80371,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _11129_ (.Y(_04816_),
     .B(_04145_),
     .A(_04126_));
- gf180mcu_as_sc_mcu7t3v3__or2_2 _11130_ (.B(net5863),
+ gf180mcu_as_sc_mcu7t3v3__or2_2 _11130_ (.B(net5864),
     .A(_02536_),
     .Y(_04817_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _11131_ (.A(_04815_),
@@ -80413,14 +80400,14 @@ module chip_top (clk_PAD,
     .A(_03008_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _11138_ (.Y(_04822_),
     .B(_03047_),
-    .A(net5828));
- gf180mcu_as_sc_mcu7t3v3__xor2_2 _11139_ (.B(net5829),
+    .A(net5829));
+ gf180mcu_as_sc_mcu7t3v3__xor2_2 _11139_ (.B(net5830),
     .A(net5257),
     .Y(_04823_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _11140_ (.B(net5830),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _11140_ (.B(net5831),
     .A(_04821_),
     .Y(_04824_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11141_ (.A(net5831),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11141_ (.A(net5832),
     .Y(_00959_));
  gf180mcu_as_sc_mcu7t3v3__and3_2 _11142_ (.Y(_04825_),
     .C(_04647_),
@@ -80517,7 +80504,7 @@ module chip_top (clk_PAD,
     .D(_04845_),
     .Y(_04846_));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _11171_ (.Y(_04847_),
-    .A(net5938),
+    .A(net5939),
     .B(_04838_),
     .C(_04846_));
  gf180mcu_as_sc_mcu7t3v3__oa22_2 _11172_ (.C(_04836_),
@@ -80633,7 +80620,7 @@ module chip_top (clk_PAD,
     .B(_04872_),
     .A(_04871_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _11209_ (.Y(_04874_),
-    .A(net5768));
+    .A(net5769));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11210_ (.S(_02470_),
     .B(\i_chip_core.u_adc_wb.buffer[19][0] ),
     .A(\i_chip_core.u_adc_wb.buffer[18][0] ),
@@ -80651,7 +80638,7 @@ module chip_top (clk_PAD,
     .C(_04876_),
     .Y(_04877_));
  gf180mcu_as_sc_mcu7t3v3__aoi22_2 _11214_ (.Y(_04878_),
-    .A(net5986),
+    .A(net5987),
     .B(_04875_),
     .C(_04877_),
     .D(\i_chip_core.usb.u_usbdev.hw2reg[216] ));
@@ -80700,7 +80687,7 @@ module chip_top (clk_PAD,
     .Y(_04888_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _11226_ (.A(_02526_),
     .B(_04885_),
-    .C(net5987),
+    .C(net5988),
     .D(_04888_),
     .Y(_04889_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11227_ (.A(_04889_),
@@ -80735,7 +80722,7 @@ module chip_top (clk_PAD,
     .Y(_00975_));
  gf180mcu_as_sc_mcu7t3v3__aoi21b_2 _11236_ (.Y(_04896_),
     .C(net3819),
-    .B(net6352),
+    .B(net6353),
     .A(_04894_));
  gf180mcu_as_sc_mcu7t3v3__aoi21_4 _11237_ (.Y(_00976_),
     .C(net3820),
@@ -80820,7 +80807,7 @@ module chip_top (clk_PAD,
     .A(net83));
  gf180mcu_as_sc_mcu7t3v3__aoi21b_2 _11260_ (.Y(_04911_),
     .C(net3706),
-    .B(net6281),
+    .B(net6282),
     .A(_04910_));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _11261_ (.Y(_00982_),
     .C(net3707),
@@ -80837,7 +80824,7 @@ module chip_top (clk_PAD,
     .C(_04699_),
     .D(net4104),
     .Y(_04913_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11265_ (.A(net5751),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11265_ (.A(net5752),
     .Y(_00984_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11266_ (.S(_02196_),
     .B(\i_chip_core.u_adc_wb.buffer[17][0] ),
@@ -80955,18 +80942,18 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and3_2 _11296_ (.Y(_04934_),
     .C(_04769_),
     .B(_04757_),
-    .A(net5700));
+    .A(net5701));
  gf180mcu_as_sc_mcu7t3v3__xor2_2 _11297_ (.B(_04934_),
     .A(net5371),
     .Y(_04935_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _11298_ (.B(net5701),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _11298_ (.B(net5702),
     .A(net38),
     .Y(_04936_));
  gf180mcu_as_sc_mcu7t3v3__mux4_2 _11299_ (.C(net3253),
     .D(net3171),
     .Y(_02497_),
     .B(net3688),
-    .A(net5803),
+    .A(net5804),
     .S0(_02477_),
     .S1(_02473_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11300_ (.A(_04936_),
@@ -81056,7 +81043,7 @@ module chip_top (clk_PAD,
     .Y(_01002_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _11327_ (.Y(_04952_),
     .B(_04715_),
-    .A(net5875),
+    .A(net5876),
     .C(_04718_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _11328_ (.A(net4594),
     .B(_04722_),
@@ -81068,7 +81055,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__inv_2 _11330_ (.Y(_04954_),
     .A(net5440));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _11331_ (.Y(_04955_),
-    .B(net5753),
+    .B(net5754),
     .A(_04954_),
     .C(_04597_));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _11332_ (.Y(_02500_),
@@ -81108,7 +81095,7 @@ module chip_top (clk_PAD,
     .Y(_04961_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _11343_ (.Y(_02501_),
     .A(_02224_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11344_ (.A(net5722),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11344_ (.A(net5723),
     .Y(_01008_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _11345_ (.Y(_04962_),
     .B(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.diff_state_q[0] ),
@@ -81144,7 +81131,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__inv_2 _11354_ (.Y(_00880_),
     .A(net231));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _11355_ (.Y(_02502_),
-    .A(net5804),
+    .A(net5805),
     .B(_02500_),
     .C(_02501_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11356_ (.A(net4545),
@@ -81178,7 +81165,7 @@ module chip_top (clk_PAD,
     .Y(_01015_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _11366_ (.A(net226),
     .B(_02487_),
-    .C(net5805),
+    .C(net5806),
     .D(_02263_),
     .Y(_02503_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _11367_ (.Y(_04974_),
@@ -81239,7 +81226,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _11384_ (.Y(_04985_),
     .C(net3832),
     .B(_04984_),
-    .A(net5918));
+    .A(net5919));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _11385_ (.Y(_01021_),
     .C(net3833),
     .B(net33),
@@ -81278,7 +81265,7 @@ module chip_top (clk_PAD,
     .Y(_01026_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _11397_ (.Y(_04991_),
     .B(_04793_),
-    .A(net5759));
+    .A(net5760));
  gf180mcu_as_sc_mcu7t3v3__nor3_2 _11398_ (.A(_04796_),
     .B(_04799_),
     .C(net5181),
@@ -81287,7 +81274,7 @@ module chip_top (clk_PAD,
     .B(\i_chip_core.u_adc_wb.wbs_adr_i[11] ),
     .A(net3071),
     .C(net3078));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11400_ (.A(net5760),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11400_ (.A(net5761),
     .Y(_01027_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _11401_ (.Y(_04993_),
     .A(net5182));
@@ -81361,7 +81348,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and3_2 _11422_ (.Y(_05008_),
     .C(\i_chip_core.usb.u_usbdev.event_nodata_in ),
     .B(_05007_),
-    .A(net5882));
+    .A(net5883));
  gf180mcu_as_sc_mcu7t3v3__ao31_2 _11423_ (.D(_05008_),
     .A(_04084_),
     .B(_04996_),
@@ -81391,8 +81378,8 @@ module chip_top (clk_PAD,
     .A(_05011_));
  gf180mcu_as_sc_mcu7t3v3__and3_2 _11430_ (.Y(_05016_),
     .C(\i_chip_core.usb.u_usbdev.hw2reg[27] ),
-    .B(net6068),
-    .A(net5732));
+    .B(net6069),
+    .A(net5733));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11431_ (.S(_04121_),
     .B(\i_chip_core.usb.u_usbdev.hw2reg[42] ),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[41] ),
@@ -81404,13 +81391,13 @@ module chip_top (clk_PAD,
     .Y(_02509_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11433_ (.S(_04415_),
     .B(_05017_),
-    .A(net5688),
+    .A(net5689),
     .Y(_05018_));
  gf180mcu_as_sc_mcu7t3v3__mux4_2 _11434_ (.C(\i_chip_core.usb.u_usbdev.hw2reg[38] ),
     .D(\i_chip_core.usb.u_usbdev.hw2reg[40] ),
     .Y(_05019_),
     .B(\i_chip_core.usb.u_usbdev.hw2reg[39] ),
-    .A(net5688),
+    .A(net5689),
     .S0(_04122_),
     .S1(_04121_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11435_ (.S(_04130_),
@@ -81418,7 +81405,7 @@ module chip_top (clk_PAD,
     .A(_05018_),
     .Y(_05020_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _11436_ (.B(net4145),
-    .A(net6041),
+    .A(net6042),
     .Y(_05021_));
  gf180mcu_as_sc_mcu7t3v3__and3_2 _11437_ (.Y(_05022_),
     .C(_05016_),
@@ -81443,9 +81430,9 @@ module chip_top (clk_PAD,
     .Y(_05027_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _11443_ (.Y(_02510_),
     .B(_02507_),
-    .A(net6587),
+    .A(net6588),
     .C(_02509_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _11444_ (.B(net6069),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _11444_ (.B(net6070),
     .A(_05002_),
     .Y(_05028_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11445_ (.A(_05028_),
@@ -81467,22 +81454,22 @@ module chip_top (clk_PAD,
     .Y(_01033_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _11450_ (.Y(_05032_),
     .B(net5132),
-    .A(net5732));
+    .A(net5733));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _11451_ (.A(_05009_),
     .B(_05015_),
     .C(_05025_),
-    .D(net5937),
+    .D(net5938),
     .Y(_05033_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11452_ (.S(_05033_),
     .B(_05032_),
     .A(net5132),
     .Y(_05034_));
- gf180mcu_as_sc_mcu7t3v3__oa211_2 _11453_ (.A(net5732),
+ gf180mcu_as_sc_mcu7t3v3__oa211_2 _11453_ (.A(net5733),
     .B(net5132),
     .C(_05002_),
     .D(_05034_),
     .Y(_05035_));
- gf180mcu_as_sc_mcu7t3v3__or4_2 _11454_ (.A(net6296),
+ gf180mcu_as_sc_mcu7t3v3__or4_2 _11454_ (.A(net6297),
     .B(_02505_),
     .C(net3145),
     .D(_02510_),
@@ -81584,7 +81571,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__inv_2 _11487_ (.Y(_05050_),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data_put ));
  gf180mcu_as_sc_mcu7t3v3__oa21_2 _11488_ (.A(net5126),
-    .B(net5806),
+    .B(net5807),
     .C(_02512_),
     .Y(_02513_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _11489_ (.A(_02588_),
@@ -81606,13 +81593,13 @@ module chip_top (clk_PAD,
     .C(_05054_),
     .D(net4614),
     .Y(_05055_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11494_ (.A(net5687),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11494_ (.A(net5688),
     .Y(_01066_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11495_ (.S(_04303_),
     .B(net5209),
     .A(net5287),
     .Y(_05056_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _11496_ (.B(net6034),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _11496_ (.B(net6035),
     .A(_04326_),
     .Y(_05057_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11497_ (.A(_05057_),
@@ -81622,7 +81609,7 @@ module chip_top (clk_PAD,
     .C(_04078_),
     .D(\i_chip_core.usb.u_usbdev.in_buf[18] ),
     .Y(_05058_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11499_ (.A(net5807),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11499_ (.A(net5808),
     .Y(_01973_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11500_ (.S(net142),
     .B(\i_chip_core.usb.u_usbdev.in_buf[3] ),
@@ -81684,7 +81671,7 @@ module chip_top (clk_PAD,
     .C(_05068_),
     .D(_04734_),
     .Y(_05069_));
- gf180mcu_as_sc_mcu7t3v3__ao211_2 _11517_ (.A(net6595),
+ gf180mcu_as_sc_mcu7t3v3__ao211_2 _11517_ (.A(net6596),
     .B(_04730_),
     .C(_05067_),
     .D(_05069_),
@@ -81700,7 +81687,7 @@ module chip_top (clk_PAD,
     .C(_04077_),
     .D(\i_chip_core.usb.u_usbdev.in_size[24] ),
     .Y(_05072_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11521_ (.A(net6146),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11521_ (.A(net6147),
     .Y(_02514_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11522_ (.S(net142),
     .B(\i_chip_core.usb.u_usbdev.in_size[3] ),
@@ -81711,7 +81698,7 @@ module chip_top (clk_PAD,
     .C(_05073_),
     .D(_04734_),
     .Y(_05074_));
- gf180mcu_as_sc_mcu7t3v3__ao211_2 _11524_ (.A(net6095),
+ gf180mcu_as_sc_mcu7t3v3__ao211_2 _11524_ (.A(net6096),
     .B(_04730_),
     .C(_05072_),
     .D(_05074_),
@@ -81875,7 +81862,7 @@ module chip_top (clk_PAD,
     .C(_05104_),
     .D(_04071_),
     .Y(_05105_));
- gf180mcu_as_sc_mcu7t3v3__ao211_2 _11568_ (.A(net6039),
+ gf180mcu_as_sc_mcu7t3v3__ao211_2 _11568_ (.A(net6040),
     .B(net127),
     .C(_05103_),
     .D(_05105_),
@@ -82039,7 +82026,7 @@ module chip_top (clk_PAD,
     .A(net4957));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _11616_ (.A(\i_chip_core.usb.u_usbdev.hw2reg[5] ),
     .C(\i_chip_core.usb.u_usbdev.hw2reg[4] ),
-    .B(net6148),
+    .B(net6149),
     .D(\i_chip_core.usb.u_usbdev.hw2reg[3] ),
     .Y(_05137_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _11617_ (.B(_05137_),
@@ -82048,7 +82035,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and3_2 _11618_ (.Y(_05139_),
     .C(_05138_),
     .B(net4001),
-    .A(net5910));
+    .A(net5911));
  gf180mcu_as_sc_mcu7t3v3__or2_2 _11619_ (.B(_05135_),
     .A(net4957),
     .Y(_05140_));
@@ -82060,7 +82047,7 @@ module chip_top (clk_PAD,
     .Y(_01971_));
  gf180mcu_as_sc_mcu7t3v3__and3_2 _11622_ (.Y(_05142_),
     .C(net99),
-    .B(net5647),
+    .B(net5648),
     .A(net80));
  gf180mcu_as_sc_mcu7t3v3__buff_8 _11623_ (.A(_05142_),
     .Y(_05143_));
@@ -82077,7 +82064,7 @@ module chip_top (clk_PAD,
     .D(net4163),
     .Y(_05146_));
  gf180mcu_as_sc_mcu7t3v3__aoi31_2 _11628_ (.A(net5396),
-    .B(net6109),
+    .B(net6110),
     .C(_02610_),
     .Y(_01136_),
     .D(net4164));
@@ -82102,13 +82089,13 @@ module chip_top (clk_PAD,
     .D(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_put_addr[2] ),
     .Y(_05149_));
  gf180mcu_as_sc_mcu7t3v3__nand3_2 _11635_ (.A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_put_addr[4] ),
-    .B(net5781),
+    .B(net5782),
     .C(_05149_),
     .Y(_05150_));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _11636_ (.A(_02417_),
-    .C(net5777),
+    .C(net5778),
     .B(net311),
-    .D(net5782),
+    .D(net5783),
     .Y(_05151_));
  gf180mcu_as_sc_mcu7t3v3__and3_2 _11637_ (.Y(_05152_),
     .C(_05151_),
@@ -82158,9 +82145,9 @@ module chip_top (clk_PAD,
     .Y(_05160_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11652_ (.A(_05160_),
     .Y(_01146_));
- gf180mcu_as_sc_mcu7t3v3__and4_2 _11653_ (.A(net5649),
-    .C(net5946),
-    .B(net5843),
+ gf180mcu_as_sc_mcu7t3v3__and4_2 _11653_ (.A(net5650),
+    .C(net5947),
+    .B(net5844),
     .D(_04796_),
     .Y(_05161_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11654_ (.A(\i_chip_core.u_adc_wb.out_r[4] ),
@@ -82216,7 +82203,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11670_ (.A(net4368),
     .Y(_01170_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _11671_ (.B(_04812_),
-    .A(net6133),
+    .A(net6134),
     .Y(_05171_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11672_ (.S(_04607_),
     .B(_05171_),
@@ -82225,7 +82212,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11673_ (.A(net5340),
     .Y(_01171_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _11674_ (.Y(_05173_),
-    .A(net6041));
+    .A(net6042));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _11675_ (.Y(_05174_),
     .A(net4145),
     .B(_05026_),
@@ -82241,14 +82228,14 @@ module chip_top (clk_PAD,
     .B(net4146),
     .A(_05174_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _11679_ (.Y(_05176_),
-    .A(net5910));
+    .A(net5911));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _11680_ (.Y(_05177_),
     .C(_05176_),
     .B(_05138_),
     .A(net4001));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _11681_ (.A(net4957),
     .C(_05134_),
-    .B(net5725),
+    .B(net5726),
     .D(_05177_),
     .Y(_05178_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11682_ (.A(_05178_),
@@ -82271,7 +82258,7 @@ module chip_top (clk_PAD,
     .A(net224));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _11688_ (.Y(_00818_),
     .A(net164));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11689_ (.A(net5711),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11689_ (.A(net5712),
     .Y(_01174_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _11690_ (.B(_05179_),
     .A(_05137_),
@@ -82287,7 +82274,7 @@ module chip_top (clk_PAD,
     .B(net5378),
     .D(_05179_),
     .Y(_05185_));
- gf180mcu_as_sc_mcu7t3v3__xnor2_2 _11694_ (.B(net5726),
+ gf180mcu_as_sc_mcu7t3v3__xnor2_2 _11694_ (.B(net5727),
     .A(net5383),
     .Y(_05186_));
  gf180mcu_as_sc_mcu7t3v3__nor2_4 _11695_ (.Y(_01177_),
@@ -82299,9 +82286,9 @@ module chip_top (clk_PAD,
     .B(net5122),
     .A(\i_chip_core.usb.sram_rdata[6] ),
     .Y(_05188_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11698_ (.A(net5780),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11698_ (.A(net5781),
     .Y(_01178_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11699_ (.A(net5947),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11699_ (.A(net5948),
     .Y(_02525_));
  gf180mcu_as_sc_mcu7t3v3__ao31_2 _11700_ (.D(net5244),
     .A(net4855),
@@ -82348,13 +82335,13 @@ module chip_top (clk_PAD,
     .B(net5190),
     .A(\i_chip_core.usb.sram_rdata[11] ),
     .Y(_05197_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11714_ (.A(net5928),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11714_ (.A(net5929),
     .Y(_01184_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11715_ (.S(_05187_),
     .B(net5258),
     .A(\i_chip_core.usb.sram_rdata[10] ),
     .Y(_05198_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11716_ (.A(net6032),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11716_ (.A(net6033),
     .Y(_01185_));
  gf180mcu_as_sc_mcu7t3v3__aoi211_4 _11717_ (.A(_05176_),
     .B(net4958),
@@ -82365,7 +82352,7 @@ module chip_top (clk_PAD,
     .B(net5152),
     .A(\i_chip_core.usb.sram_rdata[12] ),
     .Y(_05199_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11719_ (.A(net5858),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11719_ (.A(net5859),
     .Y(_01188_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11720_ (.S(_05187_),
     .B(net5214),
@@ -82375,13 +82362,13 @@ module chip_top (clk_PAD,
     .B(_02437_),
     .C(_02526_),
     .Y(_02527_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11722_ (.A(net5934),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11722_ (.A(net5935),
     .Y(_01191_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11723_ (.S(_05187_),
     .B(net5086),
     .A(\i_chip_core.usb.sram_rdata[7] ),
     .Y(_05201_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11724_ (.A(net5801),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11724_ (.A(net5802),
     .Y(_01192_));
  gf180mcu_as_sc_mcu7t3v3__nand3_2 _11725_ (.A(_04330_),
     .B(_02880_),
@@ -82405,7 +82392,7 @@ module chip_top (clk_PAD,
     .Y(_05206_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _11731_ (.Y(_01195_),
     .B(_05206_),
-    .A(net5993));
+    .A(net5994));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11732_ (.A(_02527_),
     .Y(\i_chip_core.usb.u_usbdev.link_disconnect ));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11733_ (.S(net33),
@@ -82421,7 +82408,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_4 _11736_ (.A(net4803),
     .Y(_01197_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _11737_ (.B(_04796_),
-    .A(net5843),
+    .A(net5844),
     .Y(_05209_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _11738_ (.B(_05209_),
     .A(net4889),
@@ -82433,7 +82420,7 @@ module chip_top (clk_PAD,
     .B(net5151),
     .A(\i_chip_core.usb.sram_rdata[15] ),
     .Y(_05211_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11741_ (.A(net5899),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11741_ (.A(net5900),
     .Y(_01199_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11742_ (.S(_05187_),
     .B(net4760),
@@ -82449,7 +82436,7 @@ module chip_top (clk_PAD,
     .B(net5131),
     .A(\i_chip_core.usb.sram_rdata[17] ),
     .Y(_05213_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11746_ (.A(net5747),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11746_ (.A(net5748),
     .Y(_01240_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11747_ (.S(_04830_),
     .B(net5057),
@@ -82483,9 +82470,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11756_ (.A(net4240),
     .Y(_01424_));
  gf180mcu_as_sc_mcu7t3v3__nor2b_2 _11757_ (.Y(_05219_),
-    .B(net5753),
+    .B(net5754),
     .A(_04598_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11758_ (.A(net5754),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11758_ (.A(net5755),
     .Y(_05220_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _11759_ (.S(_05220_),
     .B(net4219),
@@ -82503,7 +82490,7 @@ module chip_top (clk_PAD,
     .B(net4233),
     .A(net2992),
     .Y(_05223_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11764_ (.A(net5672),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11764_ (.A(net5674),
     .Y(_01427_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _11765_ (.Y(_00817_),
     .A(net164));
@@ -82535,7 +82522,7 @@ module chip_top (clk_PAD,
     .B(net4357),
     .A(net3004),
     .Y(_05228_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _11775_ (.A(net5755),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _11775_ (.A(net5756),
     .Y(_01432_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11776_ (.A(_02332_),
     .Y(_02529_));
@@ -82582,7 +82569,7 @@ module chip_top (clk_PAD,
     .Y(_05239_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11790_ (.A(_05239_),
     .Y(_01434_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _11791_ (.B(net5677),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _11791_ (.B(net5678),
     .A(net4762),
     .Y(_05240_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _11792_ (.B(_05237_),
@@ -82624,7 +82611,7 @@ module chip_top (clk_PAD,
     .Y(_05248_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _11805_ (.A(_05248_),
     .Y(_01438_));
- gf180mcu_as_sc_mcu7t3v3__xnor2_2 _11806_ (.B(net5960),
+ gf180mcu_as_sc_mcu7t3v3__xnor2_2 _11806_ (.B(net5961),
     .A(_02370_),
     .Y(_05249_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _11807_ (.B(_05249_),
@@ -82676,7 +82663,7 @@ module chip_top (clk_PAD,
     .C(_05259_),
     .D(\i_chip_core.usb.u_usbdev.reg2hw[205] ),
     .Y(_05260_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _11821_ (.B(net5660),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _11821_ (.B(net5661),
     .A(net5405),
     .Y(_02532_));
  gf180mcu_as_sc_mcu7t3v3__mux4_2 _11822_ (.C(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[34] ),
@@ -83064,7 +83051,7 @@ module chip_top (clk_PAD,
     .A(_02168_));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _11911_ (.A(net5534),
     .C(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[4] ),
-    .B(net5784),
+    .B(net5785),
     .D(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[0] ),
     .Y(_02539_));
  gf180mcu_as_sc_mcu7t3v3__ao22_2 _11912_ (.A(\i_chip_core.usb.u_usbdev.reg2hw[221] ),
@@ -83114,7 +83101,7 @@ module chip_top (clk_PAD,
     .Y(_05348_));
  gf180mcu_as_sc_mcu7t3v3__nand3_2 _11922_ (.A(net4394),
     .B(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[5] ),
-    .C(net5785),
+    .C(net5786),
     .Y(_02540_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _11923_ (.B(_04899_),
     .A(\i_chip_core.usb.u_usbdev.in_buf[27] ),
@@ -83156,7 +83143,7 @@ module chip_top (clk_PAD,
     .Y(_05355_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _11931_ (.Y(_05356_),
     .B(_04641_),
-    .A(net6087));
+    .A(net6088));
  gf180mcu_as_sc_mcu7t3v3__ao22_2 _11932_ (.A(\i_chip_core.usb.u_usbdev.i_usbdev_iomux.i_mux_tx_se0.clk1_i ),
     .B(net106),
     .C(_05356_),
@@ -83208,7 +83195,7 @@ module chip_top (clk_PAD,
     .A(_05365_),
     .Y(_05367_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _11944_ (.B(_02541_),
-    .A(net5786),
+    .A(net5787),
     .Y(_02542_));
  gf180mcu_as_sc_mcu7t3v3__or4_2 _11945_ (.A(_05358_),
     .B(_05359_),
@@ -83488,7 +83475,7 @@ module chip_top (clk_PAD,
     .C(_04826_),
     .D(\i_chip_core.usb.u_usbdev.hw2reg[6] ),
     .Y(_05423_));
- gf180mcu_as_sc_mcu7t3v3__ao211_2 _12009_ (.A(net6584),
+ gf180mcu_as_sc_mcu7t3v3__ao211_2 _12009_ (.A(net6585),
     .B(_04861_),
     .C(_05422_),
     .D(_05423_),
@@ -83527,10 +83514,10 @@ module chip_top (clk_PAD,
     .B(_05429_),
     .A(net4029));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12018_ (.B(_03074_),
-    .A(net5697),
+    .A(net5698),
     .Y(_05431_));
  gf180mcu_as_sc_mcu7t3v3__oa21_2 _12019_ (.A(_05430_),
-    .B(net5698),
+    .B(net5699),
     .C(net4086),
     .Y(_05432_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12020_ (.A(net4087),
@@ -83552,7 +83539,7 @@ module chip_top (clk_PAD,
     .B(_05435_),
     .C(_04213_),
     .Y(_05436_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12027_ (.A(net5886),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12027_ (.A(net5887),
     .Y(_01589_));
  gf180mcu_as_sc_mcu7t3v3__or4_2 _12028_ (.A(_02587_),
     .B(_02608_),
@@ -83592,8 +83579,8 @@ module chip_top (clk_PAD,
     .A(_04255_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _12040_ (.Y(_05446_),
     .A(_04689_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _12041_ (.B(net5902),
-    .A(net5922),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _12041_ (.B(net5903),
+    .A(net5923),
     .Y(_05447_));
  gf180mcu_as_sc_mcu7t3v3__xor2_2 _12042_ (.B(_05447_),
     .A(net5395),
@@ -83639,7 +83626,7 @@ module chip_top (clk_PAD,
     .D(net4989),
     .Y(_05456_));
  gf180mcu_as_sc_mcu7t3v3__nor3b_2 _12055_ (.A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[9] ),
-    .B(net5695),
+    .B(net5696),
     .C(_02551_),
     .Y(_02552_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12056_ (.A(_05456_),
@@ -83670,7 +83657,7 @@ module chip_top (clk_PAD,
     .B(net75),
     .A(net5185),
     .Y(_05462_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12066_ (.A(net5761),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12066_ (.A(net5762),
     .Y(_02553_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12067_ (.A(_05462_),
     .Y(_01599_));
@@ -83767,7 +83754,7 @@ module chip_top (clk_PAD,
     .Y(_05479_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12095_ (.A(_05479_),
     .Y(_01608_));
- gf180mcu_as_sc_mcu7t3v3__ao22_2 _12096_ (.A(net5859),
+ gf180mcu_as_sc_mcu7t3v3__ao22_2 _12096_ (.A(net5860),
     .B(_04697_),
     .C(_04699_),
     .D(net4131),
@@ -83816,7 +83803,7 @@ module chip_top (clk_PAD,
     .B(_02556_),
     .C(net4649),
     .Y(_02557_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12111_ (.A(net5765),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12111_ (.A(net5766),
     .Y(_01622_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12112_ (.A(net115),
     .Y(_05489_));
@@ -83847,7 +83834,7 @@ module chip_top (clk_PAD,
     .D(_05493_),
     .Y(_05494_));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _12118_ (.Y(_05495_),
-    .A(net6549),
+    .A(net6550),
     .B(_04861_),
     .C(_05494_));
  gf180mcu_as_sc_mcu7t3v3__ao22_2 _12119_ (.A(\i_chip_core.usb.u_usbdev.hw2reg[59] ),
@@ -83865,7 +83852,7 @@ module chip_top (clk_PAD,
     .A(\i_chip_core.usb.u_usbdev.hw2reg[92] ),
     .Y(_02558_));
  gf180mcu_as_sc_mcu7t3v3__oa22_2 _12122_ (.C(_05403_),
-    .D(net6550),
+    .D(net6551),
     .B(_05489_),
     .A(net4616),
     .Y(_05498_));
@@ -83881,7 +83868,7 @@ module chip_top (clk_PAD,
     .B(net4449),
     .A(net3028),
     .Y(_05500_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12127_ (.A(net5724),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12127_ (.A(net5725),
     .Y(_01626_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12128_ (.S(net117),
     .B(net4227),
@@ -83961,7 +83948,7 @@ module chip_top (clk_PAD,
     .C(_04725_),
     .D(\i_chip_core.usb.u_usbdev.in_size[32] ),
     .Y(_05513_));
- gf180mcu_as_sc_mcu7t3v3__ao211_2 _12149_ (.A(net6559),
+ gf180mcu_as_sc_mcu7t3v3__ao211_2 _12149_ (.A(net6560),
     .B(_04857_),
     .C(_05512_),
     .D(_05513_),
@@ -83987,7 +83974,7 @@ module chip_top (clk_PAD,
     .D(_05518_),
     .Y(_05519_));
  gf180mcu_as_sc_mcu7t3v3__nor2b_2 _12155_ (.Y(_02561_),
-    .B(net5695),
+    .B(net5696),
     .A(_02553_));
  gf180mcu_as_sc_mcu7t3v3__oa22_2 _12156_ (.C(_05403_),
     .D(_05519_),
@@ -84070,7 +84057,7 @@ module chip_top (clk_PAD,
     .Y(_01633_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _12174_ (.Y(_05535_),
     .B(_04715_),
-    .A(net5924),
+    .A(net5925),
     .C(_04718_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _12175_ (.A(net4211),
     .B(_04722_),
@@ -84082,16 +84069,16 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _12177_ (.Y(_02563_),
     .A(net5425),
     .B(net5441),
-    .C(net5695));
+    .C(net5696));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _12178_ (.Y(_05537_),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data_put ));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _12179_ (.Y(_05538_),
     .C(_05537_),
     .B(_02784_),
     .A(net312));
- gf180mcu_as_sc_mcu7t3v3__nor3b_2 _12180_ (.A(net5860),
+ gf180mcu_as_sc_mcu7t3v3__nor3b_2 _12180_ (.A(net5861),
     .B(_02397_),
-    .C(net5968),
+    .C(net5969),
     .Y(_05539_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12181_ (.S(_04460_),
     .B(net5325),
@@ -84108,7 +84095,7 @@ module chip_top (clk_PAD,
     .C(_05542_),
     .D(net3075),
     .Y(_05543_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _12185_ (.B(net5969),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _12185_ (.B(net5970),
     .A(net92),
     .Y(_05544_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12186_ (.A(_05544_),
@@ -84118,13 +84105,13 @@ module chip_top (clk_PAD,
     .A(net4706),
     .Y(_05545_));
  gf180mcu_as_sc_mcu7t3v3__nor3_2 _12188_ (.A(_02551_),
-    .B(net6471),
+    .B(net6472),
     .C(_02553_),
     .Y(_02564_));
  gf180mcu_as_sc_mcu7t3v3__buff_4 _12189_ (.A(net4707),
     .Y(_01636_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12190_ (.B(net143),
-    .A(net5816),
+    .A(net5817),
     .Y(_05546_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _12191_ (.B(_05546_),
     .A(net4425),
@@ -84241,7 +84228,7 @@ module chip_top (clk_PAD,
     .Y(_01639_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _12216_ (.Y(_05567_),
     .B(_04715_),
-    .A(net5821),
+    .A(net5822),
     .C(_04718_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _12217_ (.A(net4451),
     .B(_04722_),
@@ -84254,7 +84241,7 @@ module chip_top (clk_PAD,
     .Y(_05569_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _12220_ (.Y(_05570_),
     .B(_05569_),
-    .A(net5819),
+    .A(net5820),
     .C(_04718_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _12221_ (.B(_02566_),
     .A(_02550_),
@@ -84329,7 +84316,7 @@ module chip_top (clk_PAD,
     .A(net224));
  gf180mcu_as_sc_mcu7t3v3__nor2b_2 _12244_ (.Y(_02569_),
     .B(_02556_),
-    .A(net5992));
+    .A(net5993));
  gf180mcu_as_sc_mcu7t3v3__buff_4 _12245_ (.A(_05583_),
     .Y(_05584_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12246_ (.S(_05584_),
@@ -84454,18 +84441,18 @@ module chip_top (clk_PAD,
     .Y(_05604_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12282_ (.A(net4481),
     .Y(_01665_));
- gf180mcu_as_sc_mcu7t3v3__and4_2 _12283_ (.A(net5727),
+ gf180mcu_as_sc_mcu7t3v3__and4_2 _12283_ (.A(net5728),
     .C(net4626),
     .B(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[6] ),
-    .D(net6099),
+    .D(net6100),
     .Y(_05605_));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _12284_ (.A(net4734),
     .C(net4438),
-    .B(net5965),
+    .B(net5966),
     .D(_05485_),
     .Y(_05606_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12285_ (.B(_05606_),
-    .A(net6100),
+    .A(net6101),
     .Y(_05607_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _12286_ (.B(_05607_),
     .A(net4700),
@@ -84491,7 +84478,7 @@ module chip_top (clk_PAD,
     .Y(_01667_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _12293_ (.Y(_05612_),
     .B(_05569_),
-    .A(net5914),
+    .A(net5915),
     .C(_04718_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _12294_ (.A(net4681),
     .B(_04722_),
@@ -84573,7 +84560,7 @@ module chip_top (clk_PAD,
     .D(_05625_),
     .Y(_05626_));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _12313_ (.Y(_05627_),
-    .A(net6096),
+    .A(net6097),
     .B(net105),
     .C(_04835_));
  gf180mcu_as_sc_mcu7t3v3__oa22_2 _12314_ (.C(_05626_),
@@ -84591,7 +84578,7 @@ module chip_top (clk_PAD,
     .Y(_05630_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12318_ (.S(_04607_),
     .B(_05630_),
-    .A(net5645),
+    .A(net5646),
     .Y(_05631_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12319_ (.A(_05631_),
     .Y(_01672_));
@@ -84694,19 +84681,19 @@ module chip_top (clk_PAD,
     .B(_04283_),
     .A(_04874_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12347_ (.S(_02525_),
-    .B(net5769),
+    .B(net5770),
     .A(_05649_),
     .Y(_05651_));
  gf180mcu_as_sc_mcu7t3v3__nand3_2 _12348_ (.A(_02437_),
     .B(_04884_),
-    .C(net5770),
+    .C(net5771),
     .Y(_05652_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _12349_ (.A(_02437_),
     .B(_05647_),
-    .C(net5771),
+    .C(net5772),
     .D(_04888_),
     .Y(_05653_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12350_ (.A(net5772),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12350_ (.A(net5773),
     .Y(_01678_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12351_ (.S(net40),
     .B(net88),
@@ -84715,7 +84702,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12352_ (.A(net4932),
     .Y(_01679_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12353_ (.B(_04615_),
-    .A(net6091),
+    .A(net6092),
     .Y(_05655_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _12354_ (.Y(_00872_),
     .A(net224));
@@ -84725,7 +84712,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__ao22_2 _12356_ (.A(\i_chip_core.usb.u_usbdev.intr_powered.reg2hw_intr_enable_q_i ),
     .B(_04857_),
     .C(_04861_),
-    .D(net5774),
+    .D(net5775),
     .Y(_05656_));
  gf180mcu_as_sc_mcu7t3v3__ao22_2 _12357_ (.A(\i_chip_core.usb.u_usbdev.hw2reg[54] ),
     .B(net101),
@@ -84739,7 +84726,7 @@ module chip_top (clk_PAD,
     .Y(_05658_));
  gf180mcu_as_sc_mcu7t3v3__oa21_2 _12359_ (.A(net4251),
     .B(_04611_),
-    .C(net6092),
+    .C(net6093),
     .Y(_05659_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12360_ (.A(net4252),
     .Y(_01680_));
@@ -84818,7 +84805,7 @@ module chip_top (clk_PAD,
     .B(_05676_),
     .A(_05675_),
     .Y(_05678_));
- gf180mcu_as_sc_mcu7t3v3__buff_4 _12385_ (.A(net5670),
+ gf180mcu_as_sc_mcu7t3v3__buff_4 _12385_ (.A(net5671),
     .Y(_01684_));
  gf180mcu_as_sc_mcu7t3v3__and3_2 _12386_ (.Y(_05679_),
     .C(_02364_),
@@ -84838,7 +84825,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12391_ (.B(_05682_),
     .A(_05674_),
     .Y(_05683_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12392_ (.A(net5839),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12392_ (.A(net5840),
     .Y(_01685_));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _12393_ (.A(_04020_),
     .C(net82),
@@ -84852,7 +84839,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_4 _12395_ (.A(net4755),
     .Y(_01686_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12396_ (.B(_02537_),
-    .A(net5842),
+    .A(net5843),
     .Y(_05686_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12397_ (.B(_05686_),
     .A(net5461),
@@ -84861,7 +84848,7 @@ module chip_top (clk_PAD,
     .A(net104),
     .B(net58));
  gf180mcu_as_sc_mcu7t3v3__nor2b_2 _12399_ (.Y(_02583_),
-    .B(net5890),
+    .B(net5891),
     .A(_02582_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12400_ (.S(_05688_),
     .B(_05687_),
@@ -84889,7 +84876,7 @@ module chip_top (clk_PAD,
     .A(net4794),
     .Y(_05694_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12408_ (.B(_05694_),
-    .A(net5727),
+    .A(net5728),
     .Y(_05695_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _12409_ (.B(_05695_),
     .A(net4626),
@@ -84902,8 +84889,8 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and3_2 _12412_ (.Y(_05697_),
     .C(_05485_),
     .B(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[2] ),
-    .A(net5883));
- gf180mcu_as_sc_mcu7t3v3__xnor2_2 _12413_ (.B(net5884),
+    .A(net5884));
+ gf180mcu_as_sc_mcu7t3v3__xnor2_2 _12413_ (.B(net5885),
     .A(net4438),
     .Y(_05698_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _12414_ (.Y(_01690_),
@@ -84916,7 +84903,7 @@ module chip_top (clk_PAD,
     .B(net4795),
     .A(_05484_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12417_ (.B(_05485_),
-    .A(net5965),
+    .A(net5966),
     .Y(_05700_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _12418_ (.B(_05700_),
     .A(net4734),
@@ -84951,7 +84938,7 @@ module chip_top (clk_PAD,
     .B(_05705_),
     .C(_04685_),
     .Y(_05706_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _12428_ (.B(net6016),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _12428_ (.B(net6017),
     .A(_05446_),
     .Y(_05707_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12429_ (.A(_05707_),
@@ -85004,7 +84991,7 @@ module chip_top (clk_PAD,
     .D(\i_chip_core.usb.u_usbdev.in_size[31] ),
     .Y(_05716_));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _12440_ (.Y(_05717_),
-    .A(net6536),
+    .A(net6537),
     .B(_04857_),
     .C(_05716_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12441_ (.B(_04898_),
@@ -85021,7 +85008,7 @@ module chip_top (clk_PAD,
     .D(_05719_),
     .Y(_05720_));
  gf180mcu_as_sc_mcu7t3v3__oa22_2 _12445_ (.C(_05403_),
-    .D(net6537),
+    .D(net6538),
     .B(_05489_),
     .A(net4314),
     .Y(_05721_));
@@ -85057,7 +85044,7 @@ module chip_top (clk_PAD,
     .A(_02587_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _12455_ (.Y(_05727_),
     .B(_05151_),
-    .A(net5894));
+    .A(net5895));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _12456_ (.B(_05727_),
     .A(net5418),
     .Y(_05728_));
@@ -85070,7 +85057,7 @@ module chip_top (clk_PAD,
     .B(net4989),
     .A(net4337),
     .Y(_05730_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12460_ (.A(net5715),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12460_ (.A(net5716),
     .Y(_01702_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _12461_ (.Y(_05731_),
     .B(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data_put ),
@@ -85088,7 +85075,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__inv_2 _12465_ (.Y(_00871_),
     .A(net224));
  gf180mcu_as_sc_mcu7t3v3__nand2b_2 _12466_ (.Y(_02589_),
-    .B(net5907),
+    .B(net5908),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[12] ));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12467_ (.B(_05733_),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_get_addr[1] ),
@@ -85162,8 +85149,8 @@ module chip_top (clk_PAD,
     .B(\i_chip_core.usb.u_usbdev.reg2hw[206] ),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[207] ),
     .Y(_05749_));
- gf180mcu_as_sc_mcu7t3v3__or4_2 _12488_ (.A(net5871),
-    .B(net6072),
+ gf180mcu_as_sc_mcu7t3v3__or4_2 _12488_ (.A(net5872),
+    .B(net6073),
     .C(_02589_),
     .D(_02590_),
     .Y(_02591_));
@@ -85186,7 +85173,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12493_ (.A(_05753_),
     .Y(_05754_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12494_ (.S(_05754_),
-    .B(net6219),
+    .B(net6220),
     .A(net5339),
     .Y(_05755_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12495_ (.A(_05755_),
@@ -85269,7 +85256,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _12520_ (.Y(_05774_),
     .B(_02260_),
     .A(_02257_));
- gf180mcu_as_sc_mcu7t3v3__or4_2 _12521_ (.A(net5847),
+ gf180mcu_as_sc_mcu7t3v3__or4_2 _12521_ (.A(net5848),
     .B(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[6] ),
     .C(_02592_),
     .D(_02593_),
@@ -85350,10 +85337,10 @@ module chip_top (clk_PAD,
     .A(net5453));
  gf180mcu_as_sc_mcu7t3v3__ao31_2 _12544_ (.D(net312),
     .A(net3082),
-    .B(net5777),
+    .B(net5778),
     .C(_04458_),
     .Y(_05791_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _12545_ (.B(net5778),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _12545_ (.B(net5779),
     .A(net92),
     .Y(_05792_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12546_ (.A(_05792_),
@@ -85372,7 +85359,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12551_ (.B(_05674_),
     .A(_03305_),
     .Y(_05796_));
- gf180mcu_as_sc_mcu7t3v3__and4_2 _12552_ (.A(net5669),
+ gf180mcu_as_sc_mcu7t3v3__and4_2 _12552_ (.A(net5670),
     .C(_03271_),
     .B(net56),
     .D(_03127_),
@@ -85393,7 +85380,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12557_ (.B(_05799_),
     .A(_05674_),
     .Y(_05800_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12558_ (.A(net6453),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12558_ (.A(net6454),
     .Y(_01720_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12559_ (.S(net30),
     .B(net4792),
@@ -85415,7 +85402,7 @@ module chip_top (clk_PAD,
     .A(net5059),
     .Y(_05804_));
  gf180mcu_as_sc_mcu7t3v3__xor2_2 _12565_ (.B(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.full_pid_q[7] ),
-    .A(net6105),
+    .A(net6106),
     .Y(_02598_));
  gf180mcu_as_sc_mcu7t3v3__buff_4 _12566_ (.A(_05804_),
     .Y(_01723_));
@@ -85450,7 +85437,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12576_ (.A(_02162_),
     .Y(_02169_));
  gf180mcu_as_sc_mcu7t3v3__xor2_2 _12577_ (.B(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.full_pid_q[8] ),
-    .A(net6107),
+    .A(net6108),
     .Y(_02599_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12578_ (.S(net28),
     .B(_05474_),
@@ -85465,7 +85452,7 @@ module chip_top (clk_PAD,
     .A(_02602_),
     .Y(_05812_));
  gf180mcu_as_sc_mcu7t3v3__or2_2 _12582_ (.B(_05812_),
-    .A(net5696),
+    .A(net5697),
     .Y(_05813_));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _12583_ (.A(_02723_),
     .C(_02939_),
@@ -85521,7 +85508,7 @@ module chip_top (clk_PAD,
     .Y(_05822_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12598_ (.A(net4513),
     .Y(_01734_));
- gf180mcu_as_sc_mcu7t3v3__xor2_2 _12599_ (.B(net5890),
+ gf180mcu_as_sc_mcu7t3v3__xor2_2 _12599_ (.B(net5891),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.full_pid_q[6] ),
     .Y(_02601_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12600_ (.S(_04727_),
@@ -85569,14 +85556,14 @@ module chip_top (clk_PAD,
     .Y(_02602_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12611_ (.S(_04727_),
     .B(net84),
-    .A(net5864),
+    .A(net5865),
     .Y(_05831_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12612_ (.A(_05831_),
     .Y(_01737_));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _12613_ (.Y(_05832_),
     .C(net3731),
     .B(_05824_),
-    .A(net6449));
+    .A(net6450));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _12614_ (.Y(_01738_),
     .C(net3732),
     .B(net39),
@@ -85595,7 +85582,7 @@ module chip_top (clk_PAD,
     .Y(_01740_));
  gf180mcu_as_sc_mcu7t3v3__oa21_2 _12619_ (.A(_04374_),
     .B(_05751_),
-    .C(net6053),
+    .C(net6054),
     .Y(_05835_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12620_ (.S(_05754_),
     .B(_05835_),
@@ -85603,8 +85590,8 @@ module chip_top (clk_PAD,
     .Y(_05836_));
  gf180mcu_as_sc_mcu7t3v3__or4_2 _12621_ (.A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_error_q ),
     .B(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.rx_data_len_q[0] ),
-    .C(net5902),
-    .D(net5650),
+    .C(net5903),
+    .D(net5651),
     .Y(_02603_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12622_ (.A(net5157),
     .Y(_01741_));
@@ -85638,11 +85625,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__ao211_2 _12632_ (.A(_02584_),
     .B(_02597_),
     .C(_02602_),
-    .D(net5903),
+    .D(net5904),
     .Y(_02604_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _12633_ (.Y(_05843_),
     .B(_05132_),
-    .A(net6261),
+    .A(net6262),
     .C(_05842_));
  gf180mcu_as_sc_mcu7t3v3__ao31_2 _12634_ (.D(_05843_),
     .A(net57),
@@ -85663,13 +85650,13 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _12639_ (.Y(_05848_),
     .A(\i_chip_core.usb.u_usbdev.host_lost ),
     .B(_05847_),
-    .C(net5653));
+    .C(net5654));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _12640_ (.A(_02723_),
     .C(_02958_),
     .B(_02746_),
     .D(_05781_),
     .Y(_05849_));
- gf180mcu_as_sc_mcu7t3v3__oa22_2 _12641_ (.C(net5654),
+ gf180mcu_as_sc_mcu7t3v3__oa22_2 _12641_ (.C(net5655),
     .D(_05849_),
     .B(_05780_),
     .A(net3153),
@@ -85677,7 +85664,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12642_ (.A(net3154),
     .Y(_01746_));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _12643_ (.Y(_02605_),
-    .C(net5904),
+    .C(net5905),
     .B(_02595_),
     .A(_02586_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12644_ (.S(net28),
@@ -85702,7 +85689,7 @@ module chip_top (clk_PAD,
     .A(net4163),
     .Y(_05855_));
  gf180mcu_as_sc_mcu7t3v3__or2_2 _12651_ (.B(_05855_),
-    .A(net6028),
+    .A(net6029),
     .Y(_05856_));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _12652_ (.A(_02723_),
     .C(_02936_),
@@ -85750,7 +85737,7 @@ module chip_top (clk_PAD,
     .Y(_05867_));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _12665_ (.A(_02598_),
     .C(_02600_),
-    .B(net6108),
+    .B(net6109),
     .D(_02601_),
     .Y(_02607_));
  gf180mcu_as_sc_mcu7t3v3__or4_2 _12666_ (.A(\i_chip_core.usb.u_usbdev.intr_frame.reg2hw_intr_state_q_i ),
@@ -85828,7 +85815,7 @@ module chip_top (clk_PAD,
     .Y(_01754_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _12687_ (.Y(_00870_),
     .A(_02169_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _12688_ (.B(net6105),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _12688_ (.B(net6106),
     .A(_02549_),
     .Y(_02609_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12689_ (.S(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.out_xact_start ),
@@ -85851,7 +85838,7 @@ module chip_top (clk_PAD,
     .Y(_01757_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _12695_ (.Y(_05886_),
     .B(_02397_),
-    .A(net5860));
+    .A(net5861));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12696_ (.S(_04460_),
     .B(net5350),
     .A(_05886_),
@@ -85861,7 +85848,7 @@ module chip_top (clk_PAD,
     .C(_05887_),
     .D(_05538_),
     .Y(_05888_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _12698_ (.B(net5861),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _12698_ (.B(net5862),
     .A(net92),
     .Y(_05889_));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _12699_ (.A(net5444),
@@ -85904,7 +85891,7 @@ module chip_top (clk_PAD,
     .Y(_05897_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _12710_ (.Y(_02611_),
     .B(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_d[4] ),
-    .A(net5718));
+    .A(net5719));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12711_ (.S(_05897_),
     .B(_05896_),
     .A(_05895_),
@@ -85931,19 +85918,19 @@ module chip_top (clk_PAD,
     .A(net58));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12719_ (.S(_05903_),
     .B(_05902_),
-    .A(net6481),
+    .A(net6482),
     .Y(_05904_));
  gf180mcu_as_sc_mcu7t3v3__buff_4 _12720_ (.A(_05904_),
     .Y(_01762_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _12721_ (.Y(_02612_),
-    .A(net5796));
+    .A(net5797));
  gf180mcu_as_sc_mcu7t3v3__xor2_2 _12722_ (.B(_05679_),
     .A(_02697_),
     .Y(_05905_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _12723_ (.B(net6059),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _12723_ (.B(net6060),
     .A(_05674_),
     .Y(_05906_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12724_ (.A(net6060),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12724_ (.A(net6061),
     .Y(_01763_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12725_ (.S(net30),
     .B(net313),
@@ -85967,7 +85954,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_4 _12731_ (.A(_05910_),
     .Y(_01766_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _12732_ (.Y(_02613_),
-    .A(net6101));
+    .A(net6102));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12733_ (.S(_05691_),
     .B(_05591_),
     .A(net4949),
@@ -85980,7 +85967,7 @@ module chip_top (clk_PAD,
     .Y(_05912_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12736_ (.S(_05754_),
     .B(_05912_),
-    .A(net5645),
+    .A(net5646),
     .Y(_05913_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12737_ (.A(_05913_),
     .Y(_01768_));
@@ -86008,7 +85995,7 @@ module chip_top (clk_PAD,
     .B(_04979_),
     .A(_05916_),
     .Y(_05917_));
- gf180mcu_as_sc_mcu7t3v3__buff_4 _12745_ (.A(net6056),
+ gf180mcu_as_sc_mcu7t3v3__buff_4 _12745_ (.A(net6057),
     .Y(_01771_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _12746_ (.Y(_05918_),
     .B(_05768_),
@@ -86038,14 +86025,14 @@ module chip_top (clk_PAD,
     .A(\i_chip_core.usb.u_usbdev.gen_event.q_sync_q[4] ));
  gf180mcu_as_sc_mcu7t3v3__ao211_2 _12754_ (.A(_02607_),
     .B(_02610_),
-    .C(net6102),
+    .C(net6103),
     .D(net4163),
     .Y(_02615_));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _12755_ (.Y(_05925_),
     .A(_05924_),
     .B(\i_chip_core.usb.u_usbdev.link_disconnect ),
-    .C(net6081));
- gf180mcu_as_sc_mcu7t3v3__ao31_2 _12756_ (.D(net6082),
+    .C(net6082));
+ gf180mcu_as_sc_mcu7t3v3__ao31_2 _12756_ (.D(net6083),
     .A(_04388_),
     .B(_02961_),
     .C(_05781_),
@@ -86065,7 +86052,7 @@ module chip_top (clk_PAD,
     .Y(_05929_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _12761_ (.Y(_01774_),
     .B(net5026),
-    .A(net5763));
+    .A(net5764));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _12762_ (.Y(_05930_),
     .A(net5198));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _12763_ (.A(_02587_),
@@ -86083,7 +86070,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and3_2 _12766_ (.Y(_05932_),
     .C(_05447_),
     .B(_04717_),
-    .A(net5650));
+    .A(net5651));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _12767_ (.Y(_05933_),
     .A(net5077),
     .B(_05932_),
@@ -86198,14 +86185,14 @@ module chip_top (clk_PAD,
     .C(_05952_),
     .D(_05953_),
     .Y(_05954_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12803_ (.A(net5877),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12803_ (.A(net5878),
     .Y(_01786_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _12804_ (.B(net6012),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _12804_ (.B(net6013),
     .A(_02538_),
     .Y(_05955_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12805_ (.S(_04683_),
     .B(net5278),
-    .A(net5995),
+    .A(net5996),
     .Y(_05956_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12806_ (.B(net5279),
     .A(_05955_),
@@ -86213,25 +86200,25 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12807_ (.A(_05957_),
     .Y(_01787_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12808_ (.S(_04683_),
-    .B(net5995),
+    .B(net5996),
     .A(net5291),
     .Y(_05958_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12809_ (.B(net5292),
     .A(_05955_),
     .Y(_05959_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12810_ (.B(_02619_),
-    .A(net5872),
+    .A(net5873),
     .Y(_02620_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12811_ (.A(net5996),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12811_ (.A(net5997),
     .Y(_01788_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12812_ (.S(_04683_),
-    .B(net5990),
+    .B(net5991),
     .A(net5240),
     .Y(_05960_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12813_ (.B(net5241),
     .A(_05955_),
     .Y(_05961_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12814_ (.A(net5991),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12814_ (.A(net5992),
     .Y(_01789_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12815_ (.S(_05144_),
     .B(net4800),
@@ -86247,7 +86234,7 @@ module chip_top (clk_PAD,
     .C(_05955_),
     .D(_05963_),
     .Y(_05964_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12819_ (.A(net5736),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12819_ (.A(net5737),
     .Y(_01791_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _12820_ (.Y(_05965_),
     .A(net4859));
@@ -86307,7 +86294,7 @@ module chip_top (clk_PAD,
     .B(net4328),
     .A(net3043),
     .Y(_05973_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12837_ (.A(net5846),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12837_ (.A(net5847),
     .Y(_01798_));
  gf180mcu_as_sc_mcu7t3v3__ao31_2 _12838_ (.D(_04584_),
     .A(_04330_),
@@ -86332,13 +86319,13 @@ module chip_top (clk_PAD,
     .Y(_01799_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _12843_ (.Y(_02623_),
     .B(_02548_),
-    .A(net5964),
+    .A(net5965),
     .C(_02622_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12844_ (.S(_04569_),
     .B(_04979_),
     .A(net5168),
     .Y(_05978_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12845_ (.A(net5836),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12845_ (.A(net5837),
     .Y(_01800_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12846_ (.S(net41),
     .B(_02933_),
@@ -86387,27 +86374,27 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12860_ (.A(net4797),
     .Y(_01806_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _12861_ (.Y(_05987_),
-    .B(net5829),
+    .B(net5830),
     .A(net5257));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _12862_ (.B(_05987_),
     .A(net5171),
     .Y(_05988_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12863_ (.B(_05988_),
-    .A(net5873),
+    .A(net5874),
     .Y(_05989_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12864_ (.A(net5874),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12864_ (.A(net5875),
     .Y(_01807_));
  gf180mcu_as_sc_mcu7t3v3__or2_2 _12865_ (.B(_02624_),
     .A(_02543_),
     .Y(_02625_));
  gf180mcu_as_sc_mcu7t3v3__and3_2 _12866_ (.Y(_05990_),
     .C(_04769_),
-    .B(net5757),
+    .B(net5758),
     .A(_04757_));
  gf180mcu_as_sc_mcu7t3v3__xor2_2 _12867_ (.B(_05990_),
     .A(net5368),
     .Y(_05991_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _12868_ (.B(net5758),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _12868_ (.B(net5759),
     .A(net38),
     .Y(_05992_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12869_ (.A(_05992_),
@@ -86441,7 +86428,7 @@ module chip_top (clk_PAD,
     .Y(_01811_));
  gf180mcu_as_sc_mcu7t3v3__and3_2 _12879_ (.Y(_05998_),
     .C(_04796_),
-    .B(net5843),
+    .B(net5844),
     .A(net4889));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _12880_ (.B(_05998_),
     .A(net4927),
@@ -86455,7 +86442,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _12883_ (.Y(_01813_),
     .B(net4848),
     .A(_05484_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _12884_ (.B(net6047),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _12884_ (.B(net6048),
     .A(_00009_),
     .Y(_06001_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _12885_ (.A(_02526_),
@@ -86484,13 +86471,13 @@ module chip_top (clk_PAD,
     .B(_05430_),
     .A(_03085_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _12892_ (.B(_06006_),
-    .A(net5680),
+    .A(net5681),
     .Y(_06007_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _12893_ (.Y(_06008_),
     .A(net5130));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _12894_ (.Y(_06009_),
     .A(_06008_),
-    .B(net5697),
+    .B(net5698),
     .C(_05430_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _12895_ (.S(net4516),
     .B(_06009_),
@@ -86585,7 +86572,7 @@ module chip_top (clk_PAD,
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_get_addr[1] ),
     .Y(_02630_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _12922_ (.Y(_06027_),
-    .B(net6591),
+    .B(net6592),
     .A(_02545_));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _12923_ (.Y(_06028_),
     .A(_04813_),
@@ -86662,7 +86649,7 @@ module chip_top (clk_PAD,
     .B(net5219),
     .A(net5224),
     .Y(_06041_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _12945_ (.B(net6003),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _12945_ (.B(net6004),
     .A(_06038_),
     .Y(_06042_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12946_ (.A(_06042_),
@@ -86682,10 +86669,10 @@ module chip_top (clk_PAD,
     .A(_04324_),
     .C(_06044_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _12951_ (.B(net5193),
-    .A(net6173),
+    .A(net6174),
     .Y(_06046_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _12952_ (.B(_06046_),
-    .A(net6004),
+    .A(net6005),
     .Y(_06047_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12953_ (.A(_02624_),
     .Y(_06048_));
@@ -86713,7 +86700,7 @@ module chip_top (clk_PAD,
     .Y(_06053_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _12961_ (.Y(_06054_),
     .B(_06048_),
-    .A(net6004),
+    .A(net6005),
     .C(_06050_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _12962_ (.A(net5105),
     .B(_06053_),
@@ -86724,7 +86711,7 @@ module chip_top (clk_PAD,
     .Y(_01830_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _12964_ (.Y(_06056_),
     .B(_06048_),
-    .A(net5921),
+    .A(net5922),
     .C(_06050_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _12965_ (.B(\i_chip_core.usb.u_usbdev.in_size_q[0] ),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_get_addr[0] ),
@@ -86738,7 +86725,7 @@ module chip_top (clk_PAD,
     .Y(_01831_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _12968_ (.Y(_06058_),
     .B(_06048_),
-    .A(net5889),
+    .A(net5890),
     .C(_06050_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _12969_ (.A(net5036),
     .B(_06053_),
@@ -86749,7 +86736,7 @@ module chip_top (clk_PAD,
     .Y(_01832_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _12971_ (.Y(_06060_),
     .B(_06048_),
-    .A(net5888),
+    .A(net5889),
     .C(_06050_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _12972_ (.A(net4514),
     .B(_06053_),
@@ -86770,11 +86757,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _12976_ (.B(\i_chip_core.usb.u_usbdev.in_size_q[5] ),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_get_addr[5] ),
     .Y(_02635_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12977_ (.A(net5767),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12977_ (.A(net5768),
     .Y(_01834_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _12978_ (.Y(_06064_),
     .B(_06048_),
-    .A(net5766),
+    .A(net5767),
     .C(_06050_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12979_ (.A(net223),
     .Y(_06065_));
@@ -86798,20 +86785,20 @@ module chip_top (clk_PAD,
     .Y(_01836_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _12985_ (.Y(_06069_),
     .B(_04263_),
-    .A(net5795),
+    .A(net5796),
     .C(_06049_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _12986_ (.A(net5114),
     .B(_06053_),
     .C(_06069_),
     .D(_06065_),
     .Y(_06070_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _12987_ (.A(net5952),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _12987_ (.A(net5953),
     .Y(_02636_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _12988_ (.A(net5115),
     .Y(_01837_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _12989_ (.Y(_06071_),
     .B(_04263_),
-    .A(net5901),
+    .A(net5902),
     .C(_06049_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _12990_ (.A(net5053),
     .B(_06053_),
@@ -86822,7 +86809,7 @@ module chip_top (clk_PAD,
     .Y(_01838_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _12992_ (.Y(_06073_),
     .B(_04263_),
-    .A(net5869),
+    .A(net5870),
     .C(_06049_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _12993_ (.A(net4464),
     .B(_06045_),
@@ -86847,7 +86834,7 @@ module chip_top (clk_PAD,
     .A(_02636_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _12999_ (.Y(_06077_),
     .B(_04263_),
-    .A(net5895),
+    .A(net5896),
     .C(_06049_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _13000_ (.A(net4288),
     .B(_06045_),
@@ -86868,7 +86855,7 @@ module chip_top (clk_PAD,
     .C(_06080_),
     .D(_06065_),
     .Y(_06081_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _13005_ (.A(net5989),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _13005_ (.A(net5990),
     .Y(_01842_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _13006_ (.Y(_06082_),
     .B(_04263_),
@@ -86917,7 +86904,7 @@ module chip_top (clk_PAD,
     .B(net5233),
     .A(net4394),
     .Y(_06089_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _13019_ (.B(net6009),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _13019_ (.B(net6010),
     .A(_06038_),
     .Y(_06090_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _13020_ (.Y(_00914_),
@@ -86932,7 +86919,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13023_ (.A(_06090_),
     .Y(_01847_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13024_ (.S(_04324_),
-    .B(net5784),
+    .B(net5785),
     .A(net5233),
     .Y(_06091_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _13025_ (.B(net5234),
@@ -86941,7 +86928,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13026_ (.A(_06092_),
     .Y(_01848_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13027_ (.S(_04324_),
-    .B(net6020),
+    .B(net6021),
     .A(net5283),
     .Y(_06093_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _13028_ (.B(net5284),
@@ -86975,7 +86962,7 @@ module chip_top (clk_PAD,
     .C(_06098_),
     .D(_06099_),
     .Y(_06100_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _13037_ (.A(net5936),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _13037_ (.A(net5937),
     .Y(_01850_));
  gf180mcu_as_sc_mcu7t3v3__ao22_2 _13038_ (.A(net5091),
     .B(_05052_),
@@ -86996,7 +86983,7 @@ module chip_top (clk_PAD,
     .Y(_01852_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13043_ (.S(_04673_),
     .B(net5209),
-    .A(net5940),
+    .A(net5941),
     .Y(_06104_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _13044_ (.B(_02640_),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.in_xact_state[2] ),
@@ -87007,7 +86994,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13046_ (.A(_06105_),
     .Y(_01853_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _13047_ (.Y(_06106_),
-    .B(net5706),
+    .B(net5707),
     .A(_04304_));
  gf180mcu_as_sc_mcu7t3v3__ao211_2 _13048_ (.A(net5064),
     .B(_04304_),
@@ -87044,7 +87031,7 @@ module chip_top (clk_PAD,
     .C(_04699_),
     .D(net4750),
     .Y(_06111_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _13058_ (.A(net5691),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _13058_ (.A(net5692),
     .Y(_01858_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _13059_ (.Y(_06112_),
     .B(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.diff_state_q[0] ),
@@ -87069,7 +87056,7 @@ module chip_top (clk_PAD,
     .Y(_01860_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _13065_ (.Y(_06116_),
     .B(_05569_),
-    .A(net5929),
+    .A(net5930),
     .C(_05951_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13066_ (.S(_02642_),
     .B(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.tx_data[7] ),
@@ -87169,13 +87156,13 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13094_ (.A(net4836),
     .Y(_01868_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13095_ (.S(_04683_),
-    .B(net5972),
+    .B(net5973),
     .A(net5141),
     .Y(_06135_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _13096_ (.B(net5142),
     .A(_05955_),
     .Y(_06136_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _13097_ (.A(net5973),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _13097_ (.A(net5974),
     .Y(_01869_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _13098_ (.B(_05686_),
     .A(net5447),
@@ -87195,12 +87182,12 @@ module chip_top (clk_PAD,
     .B(_06006_),
     .A(_05430_),
     .Y(_06139_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _13103_ (.A(net5681),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _13103_ (.A(net5682),
     .Y(_01871_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _13104_ (.Y(_06140_),
     .B(_05446_),
     .A(net5077));
- gf180mcu_as_sc_mcu7t3v3__mux2_2 _13105_ (.S(net5651),
+ gf180mcu_as_sc_mcu7t3v3__mux2_2 _13105_ (.S(net5652),
     .B(net5077),
     .A(_06140_),
     .Y(_06141_));
@@ -87226,7 +87213,7 @@ module chip_top (clk_PAD,
     .B(_06143_),
     .A(_03519_),
     .Y(_06144_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _13112_ (.A(net5798),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _13112_ (.A(net5799),
     .Y(_01890_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13113_ (.S(_05757_),
     .B(net86),
@@ -87261,8 +87248,8 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _13123_ (.Y(_06151_),
     .A(_06150_),
     .B(net165),
-    .C(net6026));
- gf180mcu_as_sc_mcu7t3v3__ao31_2 _13124_ (.D(net6027),
+    .C(net6027));
+ gf180mcu_as_sc_mcu7t3v3__ao31_2 _13124_ (.D(net6028),
     .A(_04345_),
     .B(_02954_),
     .C(_04866_),
@@ -87298,7 +87285,7 @@ module chip_top (clk_PAD,
     .A(net222));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _13133_ (.Y(_02649_),
     .A(net5195));
- gf180mcu_as_sc_mcu7t3v3__ao31_2 _13134_ (.D(net6024),
+ gf180mcu_as_sc_mcu7t3v3__ao31_2 _13134_ (.D(net6025),
     .A(_02723_),
     .B(_02746_),
     .C(_06158_),
@@ -87313,13 +87300,13 @@ module chip_top (clk_PAD,
     .B(net5127),
     .A(net4227),
     .Y(_06161_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _13138_ (.A(net5731),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _13138_ (.A(net5732),
     .Y(_01896_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13139_ (.S(_04211_),
     .B(net5091),
     .A(net4328),
     .Y(_06162_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _13140_ (.A(net5713),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _13140_ (.A(net5714),
     .Y(_01897_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13141_ (.S(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.out_xact_start ),
     .B(_02557_),
@@ -87452,7 +87439,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _13181_ (.Y(_06184_),
     .C(net3568),
     .B(_04585_),
-    .A(net6500));
+    .A(net6501));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _13182_ (.Y(_01913_),
     .C(net3569),
     .B(net41),
@@ -87464,7 +87451,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13184_ (.A(_06185_),
     .Y(_01914_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13185_ (.S(_05575_),
-    .B(net5645),
+    .B(net5646),
     .A(net4904),
     .Y(_06186_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13186_ (.A(_06186_),
@@ -87518,7 +87505,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and2_2 _13202_ (.B(net3968),
     .A(_04273_),
     .Y(_06194_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _13203_ (.A(net5897),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _13203_ (.A(net5898),
     .Y(_06195_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13204_ (.A(_06195_),
     .Y(_06196_));
@@ -87553,7 +87540,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _13213_ (.Y(_06203_),
     .C(net3844),
     .B(_05974_),
-    .A(net5941));
+    .A(net5942));
  gf180mcu_as_sc_mcu7t3v3__aoi21_4 _13214_ (.Y(_01924_),
     .C(net3845),
     .B(_04570_),
@@ -87590,7 +87577,7 @@ module chip_top (clk_PAD,
     .D(_06200_),
     .Y(_06208_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _13224_ (.B(_06208_),
-    .A(net5775),
+    .A(net5776),
     .Y(_06209_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _13225_ (.B(_06209_),
     .A(net4784),
@@ -87611,7 +87598,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13230_ (.A(_06212_),
     .Y(_01931_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13231_ (.S(_04303_),
-    .B(net6040),
+    .B(net6041),
     .A(net5212),
     .Y(_06213_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _13232_ (.Y(_02655_),
@@ -87623,7 +87610,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13234_ (.A(_06214_),
     .Y(_01933_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _13235_ (.B(_06198_),
-    .A(net5887),
+    .A(net5888),
     .Y(_06215_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _13236_ (.B(_06215_),
     .A(net4570),
@@ -87631,9 +87618,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _13237_ (.Y(_01934_),
     .B(net4571),
     .A(_06196_));
- gf180mcu_as_sc_mcu7t3v3__and4_2 _13238_ (.A(net5775),
-    .C(net5799),
-    .B(net5913),
+ gf180mcu_as_sc_mcu7t3v3__and4_2 _13238_ (.A(net5776),
+    .C(net5800),
+    .B(net5914),
     .D(_06208_),
     .Y(_06217_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _13239_ (.B(_06217_),
@@ -87652,7 +87639,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__inv_2 _13243_ (.Y(_00865_),
     .A(net222));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _13244_ (.B(_02655_),
-    .A(net6547),
+    .A(net6548),
     .Y(_02656_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13245_ (.A(_06220_),
     .Y(_01936_));
@@ -87670,7 +87657,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _13249_ (.Y(_01938_),
     .B(net5161),
     .A(_04252_));
- gf180mcu_as_sc_mcu7t3v3__ao22_2 _13250_ (.A(net5740),
+ gf180mcu_as_sc_mcu7t3v3__ao22_2 _13250_ (.A(net5741),
     .B(_04696_),
     .C(_04698_),
     .D(net4542),
@@ -87696,7 +87683,7 @@ module chip_top (clk_PAD,
     .B(net4222),
     .A(_06196_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _13258_ (.B(_06200_),
-    .A(net5666),
+    .A(net5667),
     .Y(_06227_));
  gf180mcu_as_sc_mcu7t3v3__xnor2_2 _13259_ (.B(_06227_),
     .A(net4673),
@@ -87707,8 +87694,8 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and3_2 _13261_ (.Y(_06229_),
     .C(_06208_),
     .B(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_timer_q[8] ),
-    .A(net5775));
- gf180mcu_as_sc_mcu7t3v3__xnor2_2 _13262_ (.B(net5776),
+    .A(net5776));
+ gf180mcu_as_sc_mcu7t3v3__xnor2_2 _13262_ (.B(net5777),
     .A(net4458),
     .Y(_06230_));
  gf180mcu_as_sc_mcu7t3v3__nor2_2 _13263_ (.Y(_01946_),
@@ -87765,7 +87752,7 @@ module chip_top (clk_PAD,
     .A(_06196_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _13280_ (.Y(_06239_),
     .B(_05569_),
-    .A(net5900),
+    .A(net5901),
     .C(_05951_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _13281_ (.A(net4976),
     .B(_04712_),
@@ -87790,7 +87777,7 @@ module chip_top (clk_PAD,
     .Y(_01967_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _13287_ (.Y(_06244_),
     .B(_04689_),
-    .A(net5794),
+    .A(net5795),
     .C(_05951_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13288_ (.A(_02659_),
     .Y(_02660_));
@@ -87803,7 +87790,7 @@ module chip_top (clk_PAD,
     .Y(_01969_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _13291_ (.Y(_06246_),
     .B(_04689_),
-    .A(net5871),
+    .A(net5872),
     .C(_04717_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _13292_ (.A(net4190),
     .B(_04712_),
@@ -87814,7 +87801,7 @@ module chip_top (clk_PAD,
     .Y(_01970_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _13294_ (.Y(_06248_),
     .B(_04689_),
-    .A(net5825),
+    .A(net5826),
     .C(_04717_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _13295_ (.A(net4139),
     .B(_04712_),
@@ -87825,7 +87812,7 @@ module chip_top (clk_PAD,
     .Y(_01972_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _13297_ (.Y(_06250_),
     .B(_04689_),
-    .A(net5847),
+    .A(net5848),
     .C(_04717_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _13298_ (.A(net4702),
     .B(_04712_),
@@ -88041,18 +88028,18 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__xor2_2 _13356_ (.B(_02046_),
     .A(_02363_),
     .Y(_02047_));
- gf180mcu_as_sc_mcu7t3v3__ao22_2 _13357_ (.A(net6338),
+ gf180mcu_as_sc_mcu7t3v3__ao22_2 _13357_ (.A(net6339),
     .B(_04838_),
     .C(_02047_),
     .D(_04614_),
     .Y(_02048_));
- gf180mcu_as_sc_mcu7t3v3__ao211_2 _13358_ (.A(net5733),
+ gf180mcu_as_sc_mcu7t3v3__ao211_2 _13358_ (.A(net5734),
     .B(_04839_),
     .C(_02045_),
     .D(_02048_),
     .Y(_02049_));
  gf180mcu_as_sc_mcu7t3v3__oa22_2 _13359_ (.C(_05403_),
-    .D(net6339),
+    .D(net6340),
     .B(_05489_),
     .A(net4540),
     .Y(_02050_));
@@ -88133,7 +88120,7 @@ module chip_top (clk_PAD,
     .D(_02064_),
     .Y(_02065_));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _13379_ (.Y(_02066_),
-    .A(net6575),
+    .A(net6576),
     .B(_04861_),
     .C(_02065_));
  gf180mcu_as_sc_mcu7t3v3__ao211_2 _13380_ (.A(\i_chip_core.usb.u_usbdev.hw2reg[60] ),
@@ -88314,7 +88301,7 @@ module chip_top (clk_PAD,
     .A(net57));
  gf180mcu_as_sc_mcu7t3v3__oa21_2 _13429_ (.A(_05009_),
     .B(_05015_),
-    .C(net5953),
+    .C(net5954),
     .Y(_02099_));
  gf180mcu_as_sc_mcu7t3v3__aoi21_2 _13430_ (.Y(_02100_),
     .C(\i_chip_core.usb.u_usbdev.hw2reg[27] ),
@@ -88343,14 +88330,14 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13438_ (.A(net4524),
     .Y(_02009_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _13439_ (.Y(_02105_),
-    .B(net5954),
+    .B(net5955),
     .A(_05024_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _13440_ (.A(net5254),
-    .B(net5954),
-    .C(net5955),
+    .B(net5955),
+    .C(net5956),
     .D(_05002_),
     .Y(_02106_));
- gf180mcu_as_sc_mcu7t3v3__buff_4 _13441_ (.A(net5956),
+ gf180mcu_as_sc_mcu7t3v3__buff_4 _13441_ (.A(net5957),
     .Y(_02010_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13442_ (.S(_04828_),
     .B(net67),
@@ -88367,7 +88354,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13446_ (.A(net4641),
     .Y(_02012_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _13447_ (.B(_05152_),
-    .A(net6522),
+    .A(net6523),
     .Y(_02109_));
  gf180mcu_as_sc_mcu7t3v3__xor2_2 _13448_ (.B(_02109_),
     .A(net5325),
@@ -88443,13 +88430,13 @@ module chip_top (clk_PAD,
     .B(_02119_),
     .C(_02120_),
     .Y(_02122_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _13471_ (.B(net6423),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _13471_ (.B(net6424),
     .A(net92),
     .Y(_02123_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13472_ (.A(_02123_),
     .Y(_02023_));
  gf180mcu_as_sc_mcu7t3v3__ao21_2 _13473_ (.Y(_02124_),
-    .A(net5894),
+    .A(net5895),
     .B(_04460_),
     .C(_05542_));
  gf180mcu_as_sc_mcu7t3v3__oa211_2 _13474_ (.A(net5327),
@@ -88507,7 +88494,7 @@ module chip_top (clk_PAD,
     .B(_02134_),
     .A(_02132_),
     .Y(_02135_));
- gf180mcu_as_sc_mcu7t3v3__buff_4 _13490_ (.A(net6018),
+ gf180mcu_as_sc_mcu7t3v3__buff_4 _13490_ (.A(net6019),
     .Y(_02027_));
  gf180mcu_as_sc_mcu7t3v3__nand2_2 _13491_ (.Y(_02136_),
     .B(_05681_),
@@ -88518,7 +88505,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and2_2 _13493_ (.B(_02137_),
     .A(_05674_),
     .Y(_02138_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _13494_ (.A(net5985),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _13494_ (.A(net5986),
     .Y(_02028_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13495_ (.S(_05684_),
     .B(net61),
@@ -88568,7 +88555,7 @@ module chip_top (clk_PAD,
     .C(net5333),
     .Y(_02146_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13509_ (.S(_05754_),
-    .B(net5976),
+    .B(net5977),
     .A(net62),
     .Y(_02147_));
  gf180mcu_as_sc_mcu7t3v3__mux4_2 _13510_ (.C(\i_chip_core.u_adc_wb.buffer[8][4] ),
@@ -88682,10 +88669,10 @@ module chip_top (clk_PAD,
     .C(_02684_),
     .D(_02263_),
     .Y(_02685_));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _13538_ (.B(net6137),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _13538_ (.B(net6138),
     .A(_02512_),
     .Y(_02686_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _13539_ (.A(net6138),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _13539_ (.A(net6139),
     .Y(_01959_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _13540_ (.Y(_00812_),
     .A(_02529_));
@@ -88721,12 +88708,12 @@ module chip_top (clk_PAD,
     .D(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[15] ),
     .Y(_02696_),
     .B(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[5] ),
-    .A(net6341),
+    .A(net6342),
     .S0(net221),
     .S1(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.fifo_rptr[1] ));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _13553_ (.A(net6058),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _13553_ (.A(net6059),
     .Y(_02697_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _13554_ (.A(net6452),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _13554_ (.A(net6453),
     .Y(_02698_));
  gf180mcu_as_sc_mcu7t3v3__mux4_2 _13555_ (.C(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[10] ),
     .D(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[15] ),
@@ -88752,7 +88739,7 @@ module chip_top (clk_PAD,
     .Y(_02701_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13559_ (.S(_02358_),
     .B(_02701_),
-    .A(net6342),
+    .A(net6343),
     .Y(_02702_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _13560_ (.Y(_02703_),
     .B(_02371_),
@@ -88946,7 +88933,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13614_ (.A(_02748_),
     .Y(\i_chip_core.usb.u_usbdev.u_reg.u_usbctrl0_qe.d_i ));
  gf180mcu_as_sc_mcu7t3v3__mux4_2 _13615_ (.C(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[12] ),
-    .D(net6309),
+    .D(net6310),
     .Y(_02749_),
     .B(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[7] ),
     .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[2] ),
@@ -88972,7 +88959,7 @@ module chip_top (clk_PAD,
     .Y(_02752_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13619_ (.S(_02358_),
     .B(_02752_),
-    .A(net6310),
+    .A(net6311),
     .Y(_02753_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13620_ (.S(net3),
     .B(net3847),
@@ -88984,7 +88971,7 @@ module chip_top (clk_PAD,
     .D(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[16] ),
     .Y(_02755_),
     .B(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[6] ),
-    .A(net6466),
+    .A(net6467),
     .S0(net221),
     .S1(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.fifo_rptr[1] ));
  gf180mcu_as_sc_mcu7t3v3__mux4_2 _13623_ (.C(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[11] ),
@@ -89012,7 +88999,7 @@ module chip_top (clk_PAD,
     .Y(_02758_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13627_ (.S(_02358_),
     .B(_02758_),
-    .A(net6467),
+    .A(net6468),
     .Y(_02759_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13628_ (.S(net3),
     .B(net3861),
@@ -89020,11 +89007,11 @@ module chip_top (clk_PAD,
     .Y(_02760_));
  gf180mcu_as_sc_mcu7t3v3__buff_8 _13629_ (.A(net3862),
     .Y(_01954_));
- gf180mcu_as_sc_mcu7t3v3__mux4_2 _13630_ (.C(net6441),
-    .D(net6515),
+ gf180mcu_as_sc_mcu7t3v3__mux4_2 _13630_ (.C(net6442),
+    .D(net6516),
     .Y(_02761_),
-    .B(net6551),
-    .A(net6540),
+    .B(net6552),
+    .A(net6541),
     .S0(net221),
     .S1(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.fifo_rptr[1] ));
  gf180mcu_as_sc_mcu7t3v3__mux4_2 _13631_ (.C(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[14] ),
@@ -89060,11 +89047,11 @@ module chip_top (clk_PAD,
     .Y(_02766_));
  gf180mcu_as_sc_mcu7t3v3__buff_8 _13637_ (.A(net3853),
     .Y(_01953_));
- gf180mcu_as_sc_mcu7t3v3__mux4_2 _13638_ (.C(net6563),
-    .D(net6514),
+ gf180mcu_as_sc_mcu7t3v3__mux4_2 _13638_ (.C(net6564),
+    .D(net6515),
     .Y(_02767_),
-    .B(net6555),
-    .A(net6531),
+    .B(net6556),
+    .A(net6532),
     .S0(net221),
     .S1(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.fifo_rptr[1] ));
  gf180mcu_as_sc_mcu7t3v3__mux4_2 _13639_ (.C(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[13] ),
@@ -89095,8 +89082,8 @@ module chip_top (clk_PAD,
     .Y(_02772_));
  gf180mcu_as_sc_mcu7t3v3__buff_8 _13644_ (.A(net3868),
     .Y(_01952_));
- gf180mcu_as_sc_mcu7t3v3__oai21_2 _13645_ (.A(net6203),
-    .B(net5925),
+ gf180mcu_as_sc_mcu7t3v3__oai21_2 _13645_ (.A(net6204),
+    .B(net5926),
     .C(net3068),
     .Y(_02773_));
  gf180mcu_as_sc_mcu7t3v3__or4_2 _13646_ (.A(\i_chip_core.u_adc_wb.wbs_adr_i[19] ),
@@ -89163,7 +89150,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13665_ (.A(_02783_),
     .Y(_01944_));
  gf180mcu_as_sc_mcu7t3v3__or3_2 _13666_ (.Y(_02784_),
-    .B(net6422),
+    .B(net6423),
     .A(net3089),
     .C(_02454_));
  gf180mcu_as_sc_mcu7t3v3__oai21_2 _13667_ (.A(net3082),
@@ -89259,7 +89246,7 @@ module chip_top (clk_PAD,
     .A(net151));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _13705_ (.Y(_00787_),
     .A(net151));
- gf180mcu_as_sc_mcu7t3v3__and2_2 _13706_ (.B(net6130),
+ gf180mcu_as_sc_mcu7t3v3__and2_2 _13706_ (.B(net6131),
     .A(_02258_),
     .Y(_02795_));
  gf180mcu_as_sc_mcu7t3v3__and2_2 _13707_ (.B(_02248_),
@@ -89445,7 +89432,7 @@ module chip_top (clk_PAD,
     .A(net144));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _13778_ (.Y(_00757_),
     .A(net144));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _13779_ (.A(net5855),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _13779_ (.A(net5856),
     .Y(_02191_));
  gf180mcu_as_sc_mcu7t3v3__inv_2 _13780_ (.Y(_00756_),
     .A(_02819_));
@@ -89475,7 +89462,7 @@ module chip_top (clk_PAD,
     .A(net3855));
  gf180mcu_as_sc_mcu7t3v3__nor2b_2 _13789_ (.Y(_02824_),
     .B(net5304),
-    .A(net5911));
+    .A(net5912));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13790_ (.A(_02191_),
     .Y(_02192_));
  gf180mcu_as_sc_mcu7t3v3__and4_2 _13791_ (.A(_02328_),
@@ -89483,7 +89470,7 @@ module chip_top (clk_PAD,
     .B(net5422),
     .D(_02824_),
     .Y(_02825_));
- gf180mcu_as_sc_mcu7t3v3__buff_2 _13792_ (.A(net5661),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 _13792_ (.A(net5662),
     .Y(_00007_));
  gf180mcu_as_sc_mcu7t3v3__mux2_2 _13793_ (.S(net233),
     .B(\i_chip_core.usb.sram_rdata[22] ),
@@ -89783,7 +89770,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__and3_2 _13895_ (.Y(_02889_),
     .C(_02655_),
     .B(_02442_),
-    .A(net6599));
+    .A(net6600));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13896_ (.A(_02889_),
     .Y(_02890_));
  gf180mcu_as_sc_mcu7t3v3__buff_2 _13897_ (.A(_02657_),
@@ -90616,7 +90603,7 @@ module chip_top (clk_PAD,
     .Q(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bit_phase_q[1] ),
     .RN(_00414_),
     .SN(net1998),
-    .D(net5708));
+    .D(net5709));
  gf180mcu_as_sc_mcu7t3v3__tieh_4 _14048__1999 (.ONE(net1998));
  gf180mcu_as_sc_mcu7t3v3__dfsrtp_2 _14049_ (.CLK(\clknet_leaf_61_i_chip_core.u_adc_wb.wb_clk_i_regs ),
     .Q(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_state_qq[0] ),
@@ -94250,7 +94237,7 @@ module chip_top (clk_PAD,
     .Q(\i_chip_core.usb.u_usbdev.reg2hw[203] ),
     .RN(_00496_),
     .SN(net2126),
-    .D(net6088));
+    .D(net6089));
  gf180mcu_as_sc_mcu7t3v3__tieh_4 _14863__2127 (.ONE(net2126));
  gf180mcu_as_sc_mcu7t3v3__dfsrtp_2 _14864_ (.CLK(\clknet_leaf_24_i_chip_core.u_adc_wb.wb_clk_i_regs ),
     .Q(\i_chip_core.usb.u_usbdev.reg2hw[202] ),
@@ -94988,7 +94975,7 @@ module chip_top (clk_PAD,
     .Q(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_get_addr[4] ),
     .RN(_00875_),
     .SN(net2743),
-    .D(net5824));
+    .D(net5825));
  gf180mcu_as_sc_mcu7t3v3__tieh_4 _14986__2744 (.ONE(net2743));
  gf180mcu_as_sc_mcu7t3v3__dfsrtp_2 _14987_ (.CLK(\clknet_leaf_79_i_chip_core.u_adc_wb.wb_clk_i_regs ),
     .Q(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_get_addr[5] ),
@@ -100401,7 +100388,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold2984 (.Y(net2983),
     .A(net4478));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold2985 (.Y(net2984),
-    .A(net5856));
+    .A(net5857));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold2986 (.Y(net2985),
     .A(\i_chip_core.usb.sram_wdata[4] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold2987 (.Y(net2986),
@@ -100411,7 +100398,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold2989 (.Y(net2988),
     .A(\i_chip_core.usb.sram_wdata[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold2990 (.Y(net2989),
-    .A(net6499));
+    .A(net6500));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold2991 (.Y(net2990),
     .A(net5507));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold2992 (.Y(net2991),
@@ -100429,13 +100416,13 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold2998 (.Y(net2997),
     .A(\i_chip_core.usb.sram_wdata[11] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold2999 (.Y(net2998),
-    .A(net6502));
+    .A(net6503));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3000 (.Y(net2999),
     .A(net5486));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3001 (.Y(net3000),
     .A(\i_chip_core.usb.sram_wdata[10] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3002 (.Y(net3001),
-    .A(net6447));
+    .A(net6448));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3003 (.Y(net3002),
     .A(net5481));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3004 (.Y(net3003),
@@ -100465,7 +100452,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3016 (.Y(net3015),
     .A(\i_chip_core.usb.sram_wdata[9] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3017 (.Y(net3016),
-    .A(net6578));
+    .A(net6579));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3018 (.Y(net3017),
     .A(net5484));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3019 (.Y(net3018),
@@ -100503,7 +100490,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3035 (.Y(net3034),
     .A(_02423_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3036 (.Y(net3035),
-    .A(net5908));
+    .A(net5909));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3037 (.Y(net3036),
     .A(_02929_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3038 (.Y(net3037),
@@ -100531,7 +100518,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3049 (.Y(net3048),
     .A(\i_chip_core.usb.sram_wdata[16] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3050 (.Y(net3049),
-    .A(net6044));
+    .A(net6045));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3051 (.Y(net3050),
     .A(_02927_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3052 (.Y(net3051),
@@ -100541,9 +100528,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3054 (.Y(net3053),
     .A(net5500));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3055 (.Y(net3054),
-    .A(net5643));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3056 (.Y(net3055),
     .A(net5644));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3056 (.Y(net3055),
+    .A(net5645));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3057 (.Y(net3056),
     .A(net4417));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3058 (.Y(net3057),
@@ -100563,13 +100550,13 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3065 (.Y(net3064),
     .A(net1));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3066 (.Y(net3065),
-    .A(net6119));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3067 (.Y(net3066),
     .A(net6120));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3067 (.Y(net3066),
+    .A(net6121));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3068 (.Y(net3067),
     .A(\i_chip_core.usb.sram_addr[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3069 (.Y(net3068),
-    .A(net5860));
+    .A(net5861));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3070 (.Y(net3069),
     .A(_04027_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3071 (.Y(net3070),
@@ -100583,7 +100570,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3075 (.Y(net3074),
     .A(\i_chip_core.usb.sram_addr[7] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3076 (.Y(net3075),
-    .A(net5968));
+    .A(net5969));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3077 (.Y(net3076),
     .A(_04030_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3078 (.Y(net3077),
@@ -100599,7 +100586,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3083 (.Y(net3082),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.mem_waddr[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3084 (.Y(net3083),
-    .A(net5962));
+    .A(net5963));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3085 (.Y(net3084),
     .A(\i_chip_core.usb.sram_addr[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3086 (.Y(net3085),
@@ -100705,7 +100692,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3136 (.Y(net3135),
     .A(net5514));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3137 (.Y(net3136),
-    .A(net6555));
+    .A(net6556));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3138 (.Y(net3137),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.mem_waddr[1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3139 (.Y(net3138),
@@ -100713,11 +100700,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3140 (.Y(net3139),
     .A(net5515));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3141 (.Y(net3140),
-    .A(net6551));
+    .A(net6552));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3142 (.Y(net3141),
     .A(net5332));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3143 (.Y(net3142),
-    .A(net6538));
+    .A(net6539));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3144 (.Y(net3143),
     .A(_05811_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3145 (.Y(net3144),
@@ -100729,7 +100716,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3148 (.Y(net3147),
     .A(_01694_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3149 (.Y(net3148),
-    .A(net6104));
+    .A(net6105));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3150 (.Y(net3149),
     .A(_03646_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3151 (.Y(net3150),
@@ -100737,7 +100724,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3152 (.Y(net3151),
     .A(_05845_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3153 (.Y(net3152),
-    .A(net5648));
+    .A(net5649));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3154 (.Y(net3153),
     .A(_05846_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3155 (.Y(net3154),
@@ -100747,85 +100734,85 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3157 (.Y(net3156),
     .A(_06160_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3158 (.Y(net3157),
-    .A(net6199));
+    .A(net6200));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3159 (.Y(net3158),
     .A(_02712_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3160 (.Y(net3159),
-    .A(net6429));
+    .A(net6430));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3161 (.Y(net3160),
     .A(_03290_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3162 (.Y(net3161),
-    .A(net6211));
+    .A(net6212));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3163 (.Y(net3162),
     .A(_03890_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3164 (.Y(net3163),
-    .A(net6468));
+    .A(net6469));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3165 (.Y(net3164),
     .A(_02882_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3166 (.Y(net3165),
-    .A(net6213));
+    .A(net6214));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3167 (.Y(net3166),
     .A(_03453_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3168 (.Y(net3167),
-    .A(net6165));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3169 (.Y(net3168),
     .A(net6166));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3169 (.Y(net3168),
+    .A(net6167));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3170 (.Y(net3169),
-    .A(net6250));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3171 (.Y(net3170),
     .A(net6251));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3171 (.Y(net3170),
+    .A(net6252));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3172 (.Y(net3171),
-    .A(net6132));
+    .A(net6133));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3173 (.Y(net3172),
     .A(_03192_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3174 (.Y(net3173),
-    .A(net6416));
+    .A(net6417));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3175 (.Y(net3174),
     .A(_03363_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3176 (.Y(net3175),
-    .A(net6492));
+    .A(net6493));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3177 (.Y(net3176),
     .A(_03529_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3178 (.Y(net3177),
-    .A(net6193));
+    .A(net6194));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3179 (.Y(net3178),
     .A(_03549_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3180 (.Y(net3179),
-    .A(net6151));
+    .A(net6152));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3181 (.Y(net3180),
     .A(_03546_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3182 (.Y(net3181),
-    .A(net6282));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3183 (.Y(net3182),
     .A(net6283));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3183 (.Y(net3182),
+    .A(net6284));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3184 (.Y(net3183),
-    .A(net6248));
+    .A(net6249));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3185 (.Y(net3184),
     .A(_03216_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3186 (.Y(net3185),
-    .A(net6141));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3187 (.Y(net3186),
     .A(net6142));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3187 (.Y(net3186),
+    .A(net6143));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3188 (.Y(net3187),
-    .A(net6407));
+    .A(net6408));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3189 (.Y(net3188),
     .A(_03502_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3190 (.Y(net3189),
     .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[58] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3191 (.Y(net3190),
-    .A(net6204));
+    .A(net6205));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3192 (.Y(net3191),
-    .A(net6152));
+    .A(net6153));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3193 (.Y(net3192),
     .A(_03488_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3194 (.Y(net3193),
-    .A(net5939));
+    .A(net5940));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3195 (.Y(net3194),
     .A(_03245_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3196 (.Y(net3195),
-    .A(net6160));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3197 (.Y(net3196),
     .A(net6161));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3197 (.Y(net3196),
+    .A(net6162));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3198 (.Y(net3197),
     .A(\i_chip_core.u_adc_wb.buffer[5][0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3199 (.Y(net3198),
@@ -100833,41 +100820,41 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3200 (.Y(net3199),
     .A(_01293_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3201 (.Y(net3200),
-    .A(net6460));
+    .A(net6461));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3202 (.Y(net3201),
     .A(_03593_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3203 (.Y(net3202),
-    .A(net6172));
+    .A(net6173));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3204 (.Y(net3203),
     .A(_03153_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3205 (.Y(net3204),
-    .A(net6331));
+    .A(net6332));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3206 (.Y(net3205),
     .A(_03517_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3207 (.Y(net3206),
-    .A(net6205));
+    .A(net6206));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3208 (.Y(net3207),
     .A(_03415_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3209 (.Y(net3208),
-    .A(net6399));
+    .A(net6400));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3210 (.Y(net3209),
     .A(_03182_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3211 (.Y(net3210),
     .A(\i_chip_core.u_adc_wb.buffer[19][5] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3212 (.Y(net3211),
-    .A(net6147));
+    .A(net6148));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3213 (.Y(net3212),
-    .A(net6208));
+    .A(net6209));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3214 (.Y(net3213),
     .A(_03336_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3215 (.Y(net3214),
-    .A(net6167));
+    .A(net6168));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3216 (.Y(net3215),
     .A(_03442_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3217 (.Y(net3216),
-    .A(net6311));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3218 (.Y(net3217),
     .A(net6312));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3218 (.Y(net3217),
+    .A(net6313));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3219 (.Y(net3218),
     .A(\i_chip_core.u_adc_wb.buffer[8][3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3220 (.Y(net3219),
@@ -100881,39 +100868,39 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3224 (.Y(net3223),
     .A(_01296_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3225 (.Y(net3224),
-    .A(net5958));
+    .A(net5959));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3226 (.Y(net3225),
     .A(_03164_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3227 (.Y(net3226),
-    .A(net6320));
+    .A(net6321));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3228 (.Y(net3227),
     .A(_03644_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3229 (.Y(net3228),
-    .A(net6229));
+    .A(net6230));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3230 (.Y(net3229),
     .A(_03358_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3231 (.Y(net3230),
-    .A(net6346));
+    .A(net6347));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3232 (.Y(net3231),
     .A(_03523_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3233 (.Y(net3232),
-    .A(net6231));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3234 (.Y(net3233),
     .A(net6232));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3234 (.Y(net3233),
+    .A(net6233));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3235 (.Y(net3234),
-    .A(net6378));
+    .A(net6379));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3236 (.Y(net3235),
     .A(_03325_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3237 (.Y(net3236),
-    .A(net6386));
+    .A(net6387));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3238 (.Y(net3237),
     .A(_03454_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3239 (.Y(net3238),
-    .A(net6154));
+    .A(net6155));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3240 (.Y(net3239),
     .A(_03856_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3241 (.Y(net3240),
-    .A(net6358));
+    .A(net6359));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3242 (.Y(net3241),
     .A(_03465_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3243 (.Y(net3242),
@@ -100923,45 +100910,45 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3245 (.Y(net3244),
     .A(_01238_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3246 (.Y(net3245),
-    .A(net6182));
+    .A(net6183));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3247 (.Y(net3246),
     .A(_03470_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3248 (.Y(net3247),
-    .A(net6183));
+    .A(net6184));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3249 (.Y(net3248),
     .A(_03471_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3250 (.Y(net3249),
-    .A(net6239));
+    .A(net6240));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3251 (.Y(net3250),
     .A(_03436_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3252 (.Y(net3251),
-    .A(net6217));
+    .A(net6218));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3253 (.Y(net3252),
     .A(_03338_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3254 (.Y(net3253),
-    .A(net6131));
+    .A(net6132));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3255 (.Y(net3254),
     .A(_03213_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3256 (.Y(net3255),
-    .A(net6298));
+    .A(net6299));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3257 (.Y(net3256),
     .A(_03241_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3258 (.Y(net3257),
-    .A(net6233));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3259 (.Y(net3258),
     .A(net6234));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3259 (.Y(net3258),
+    .A(net6235));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3260 (.Y(net3259),
-    .A(net6271));
+    .A(net6272));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3261 (.Y(net3260),
     .A(_03645_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3262 (.Y(net3261),
-    .A(net6428));
+    .A(net6429));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3263 (.Y(net3262),
     .A(_03420_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3264 (.Y(net3263),
-    .A(net6179));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3265 (.Y(net3264),
     .A(net6180));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3265 (.Y(net3264),
+    .A(net6181));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3266 (.Y(net3265),
     .A(\i_chip_core.u_adc_wb.buffer[4][0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3267 (.Y(net3266),
@@ -100969,39 +100956,39 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3268 (.Y(net3267),
     .A(_01294_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3269 (.Y(net3268),
-    .A(net6184));
+    .A(net6185));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3270 (.Y(net3269),
     .A(_03345_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3271 (.Y(net3270),
-    .A(net6313));
+    .A(net6314));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3272 (.Y(net3271),
     .A(_03441_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3273 (.Y(net3272),
-    .A(net6139));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3274 (.Y(net3273),
     .A(net6140));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3274 (.Y(net3273),
+    .A(net6141));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3275 (.Y(net3274),
-    .A(net6244));
+    .A(net6245));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3276 (.Y(net3275),
     .A(_03176_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3277 (.Y(net3276),
-    .A(net6541));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3278 (.Y(net3277),
     .A(net6542));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3278 (.Y(net3277),
+    .A(net6543));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3279 (.Y(net3278),
-    .A(net6381));
+    .A(net6382));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3280 (.Y(net3279),
     .A(_03884_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3281 (.Y(net3280),
-    .A(net6355));
+    .A(net6356));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3282 (.Y(net3281),
     .A(_03294_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3283 (.Y(net3282),
-    .A(net6361));
+    .A(net6362));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3284 (.Y(net3283),
     .A(_03437_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3285 (.Y(net3284),
-    .A(net6388));
+    .A(net6389));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3286 (.Y(net3285),
     .A(_02522_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3287 (.Y(net3286),
@@ -101011,23 +100998,23 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3289 (.Y(net3288),
     .A(_01119_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3290 (.Y(net3289),
-    .A(net6326));
+    .A(net6327));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3291 (.Y(net3290),
     .A(_03532_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3292 (.Y(net3291),
-    .A(net6303));
+    .A(net6304));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3293 (.Y(net3292),
     .A(_03513_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3294 (.Y(net3293),
-    .A(net6262));
+    .A(net6263));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3295 (.Y(net3294),
     .A(_03468_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3296 (.Y(net3295),
-    .A(net5803));
+    .A(net5804));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3297 (.Y(net3296),
     .A(_03518_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3298 (.Y(net3297),
-    .A(net6187));
+    .A(net6188));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3299 (.Y(net3298),
     .A(_03475_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3300 (.Y(net3299),
@@ -101037,51 +101024,51 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3302 (.Y(net3301),
     .A(_01304_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3303 (.Y(net3302),
-    .A(net6299));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3304 (.Y(net3303),
     .A(net6300));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3304 (.Y(net3303),
+    .A(net6301));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3305 (.Y(net3304),
-    .A(net6350));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3306 (.Y(net3305),
     .A(net6351));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3306 (.Y(net3305),
+    .A(net6352));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3307 (.Y(net3306),
-    .A(net6363));
+    .A(net6364));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3308 (.Y(net3307),
     .A(_03346_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3309 (.Y(net3308),
-    .A(net6324));
+    .A(net6325));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3310 (.Y(net3309),
     .A(_03257_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3311 (.Y(net3310),
-    .A(net6252));
+    .A(net6253));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3312 (.Y(net3311),
     .A(_03372_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3313 (.Y(net3312),
-    .A(net6327));
+    .A(net6328));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3314 (.Y(net3313),
     .A(_03300_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3315 (.Y(net3314),
-    .A(net6278));
+    .A(net6279));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3316 (.Y(net3315),
     .A(_03498_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3317 (.Y(net3316),
-    .A(net6277));
+    .A(net6278));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3318 (.Y(net3317),
     .A(_03543_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3319 (.Y(net3318),
-    .A(net6256));
+    .A(net6257));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3320 (.Y(net3319),
     .A(_03405_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3321 (.Y(net3320),
-    .A(net6419));
+    .A(net6420));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3322 (.Y(net3321),
     .A(_03428_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3323 (.Y(net3322),
-    .A(net6328));
+    .A(net6329));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3324 (.Y(net3323),
     .A(_03385_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3325 (.Y(net3324),
-    .A(net6301));
+    .A(net6302));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3326 (.Y(net3325),
     .A(_03591_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3327 (.Y(net3326),
@@ -101097,35 +101084,35 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3332 (.Y(net3331),
     .A(_01266_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3333 (.Y(net3332),
-    .A(net6424));
+    .A(net6425));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3334 (.Y(net3333),
     .A(_03396_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3335 (.Y(net3334),
-    .A(net6473));
+    .A(net6474));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3336 (.Y(net3335),
     .A(_03505_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3337 (.Y(net3336),
-    .A(net6209));
+    .A(net6210));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3338 (.Y(net3337),
     .A(_03464_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3339 (.Y(net3338),
-    .A(net6401));
+    .A(net6402));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3340 (.Y(net3339),
     .A(_03220_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3341 (.Y(net3340),
-    .A(net6195));
+    .A(net6196));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3342 (.Y(net3341),
     .A(_03576_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3343 (.Y(net3342),
-    .A(net6408));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3344 (.Y(net3343),
     .A(net6409));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3344 (.Y(net3343),
+    .A(net6410));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3345 (.Y(net3344),
-    .A(net6470));
+    .A(net6471));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3346 (.Y(net3345),
     .A(_03493_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3347 (.Y(net3346),
-    .A(net6241));
+    .A(net6242));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3348 (.Y(net3347),
     .A(_03194_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3349 (.Y(net3348),
@@ -101135,91 +101122,91 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3351 (.Y(net3350),
     .A(_01289_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3352 (.Y(net3351),
-    .A(net6368));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3353 (.Y(net3352),
     .A(net6369));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3353 (.Y(net3352),
+    .A(net6370));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3354 (.Y(net3353),
-    .A(net6178));
+    .A(net6179));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3355 (.Y(net3354),
     .A(_03590_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3356 (.Y(net3355),
-    .A(net6227));
+    .A(net6228));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3357 (.Y(net3356),
     .A(_03706_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3358 (.Y(net3357),
-    .A(net6158));
+    .A(net6159));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3359 (.Y(net3358),
     .A(_03394_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3360 (.Y(net3359),
-    .A(net6237));
+    .A(net6238));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3361 (.Y(net3360),
     .A(_03451_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3362 (.Y(net3361),
-    .A(net6170));
+    .A(net6171));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3363 (.Y(net3362),
     .A(_03282_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3364 (.Y(net3363),
-    .A(net6168));
+    .A(net6169));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3365 (.Y(net3364),
     .A(_03412_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3366 (.Y(net3365),
-    .A(net6412));
+    .A(net6413));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3367 (.Y(net3366),
     .A(_03256_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3368 (.Y(net3367),
-    .A(net6375));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3369 (.Y(net3368),
     .A(net6376));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3369 (.Y(net3368),
+    .A(net6377));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3370 (.Y(net3369),
-    .A(net6153));
+    .A(net6154));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3371 (.Y(net3370),
     .A(_03419_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3372 (.Y(net3371),
-    .A(net6307));
+    .A(net6308));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3373 (.Y(net3372),
     .A(_03244_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3374 (.Y(net3373),
-    .A(net6314));
+    .A(net6315));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3375 (.Y(net3374),
     .A(_02528_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3376 (.Y(net3375),
-    .A(net5982));
+    .A(net5983));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3377 (.Y(net3376),
     .A(_02916_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3378 (.Y(net3377),
-    .A(net6426));
+    .A(net6427));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3379 (.Y(net3378),
     .A(_03553_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3380 (.Y(net3379),
-    .A(net6347));
+    .A(net6348));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3381 (.Y(net3380),
     .A(_03247_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3382 (.Y(net3381),
-    .A(net6247));
+    .A(net6248));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3383 (.Y(net3382),
     .A(_03301_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3384 (.Y(net3383),
-    .A(net6257));
+    .A(net6258));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3385 (.Y(net3384),
     .A(_03554_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3386 (.Y(net3385),
-    .A(net6519));
+    .A(net6520));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3387 (.Y(net3386),
     .A(_03541_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3388 (.Y(net3387),
-    .A(net6255));
+    .A(net6256));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3389 (.Y(net3388),
     .A(_03392_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3390 (.Y(net3389),
-    .A(net6264));
+    .A(net6265));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3391 (.Y(net3390),
     .A(_03224_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3392 (.Y(net3391),
-    .A(net6190));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3393 (.Y(net3392),
     .A(net6191));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3393 (.Y(net3392),
+    .A(net6192));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3394 (.Y(net3393),
-    .A(net6212));
+    .A(net6213));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3395 (.Y(net3394),
     .A(_03452_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3396 (.Y(net3395),
@@ -101229,39 +101216,39 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3398 (.Y(net3397),
     .A(_01287_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3399 (.Y(net3398),
-    .A(net6511));
+    .A(net6512));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3400 (.Y(net3399),
     .A(_03535_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3401 (.Y(net3400),
-    .A(net6344));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3402 (.Y(net3401),
     .A(net6345));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3402 (.Y(net3401),
+    .A(net6346));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3403 (.Y(net3402),
-    .A(net6258));
+    .A(net6259));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3404 (.Y(net3403),
     .A(_03863_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3405 (.Y(net3404),
-    .A(net6395));
+    .A(net6396));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3406 (.Y(net3405),
     .A(_03240_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3407 (.Y(net3406),
-    .A(net6306));
+    .A(net6307));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3408 (.Y(net3407),
     .A(_03329_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3409 (.Y(net3408),
-    .A(net6274));
+    .A(net6275));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3410 (.Y(net3409),
     .A(_03862_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3411 (.Y(net3410),
-    .A(net6440));
+    .A(net6441));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3412 (.Y(net3411),
     .A(_03175_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3413 (.Y(net3412),
-    .A(net6383));
+    .A(net6384));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3414 (.Y(net3413),
     .A(_03141_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3415 (.Y(net3414),
-    .A(net6294));
+    .A(net6295));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3416 (.Y(net3415),
     .A(_03477_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3417 (.Y(net3416),
@@ -101271,11 +101258,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3419 (.Y(net3418),
     .A(_01123_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3420 (.Y(net3419),
-    .A(net6433));
+    .A(net6434));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3421 (.Y(net3420),
     .A(_03371_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3422 (.Y(net3421),
-    .A(net6176));
+    .A(net6177));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3423 (.Y(net3422),
     .A(_02524_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3424 (.Y(net3423),
@@ -101285,51 +101272,51 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3426 (.Y(net3425),
     .A(_01114_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3427 (.Y(net3426),
-    .A(net6501));
+    .A(net6502));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3428 (.Y(net3427),
     .A(_03983_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3429 (.Y(net3428),
-    .A(net6284));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3430 (.Y(net3429),
     .A(net6285));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3430 (.Y(net3429),
+    .A(net6286));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3431 (.Y(net3430),
-    .A(net6144));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3432 (.Y(net3431),
     .A(net6145));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3432 (.Y(net3431),
+    .A(net6146));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3433 (.Y(net3432),
-    .A(net6317));
+    .A(net6318));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3434 (.Y(net3433),
     .A(_03142_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3435 (.Y(net3434),
-    .A(net6192));
+    .A(net6193));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3436 (.Y(net3435),
     .A(_03722_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3437 (.Y(net3436),
-    .A(net6396));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3438 (.Y(net3437),
     .A(net6397));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3438 (.Y(net3437),
+    .A(net6398));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3439 (.Y(net3438),
-    .A(net6143));
+    .A(net6144));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3440 (.Y(net3439),
     .A(_03267_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3441 (.Y(net3440),
-    .A(net6325));
+    .A(net6326));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3442 (.Y(net3441),
     .A(_03163_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3443 (.Y(net3442),
-    .A(net6454));
+    .A(net6455));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3444 (.Y(net3443),
     .A(_03286_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3445 (.Y(net3444),
-    .A(net6189));
+    .A(net6190));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3446 (.Y(net3445),
     .A(_03698_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3447 (.Y(net3446),
-    .A(net6402));
+    .A(net6403));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3448 (.Y(net3447),
     .A(_03236_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3449 (.Y(net3448),
-    .A(net6206));
+    .A(net6207));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3450 (.Y(net3449),
     .A(_03337_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3451 (.Y(net3450),
@@ -101339,11 +101326,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3453 (.Y(net3452),
     .A(_01109_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3454 (.Y(net3453),
-    .A(net6235));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3455 (.Y(net3454),
     .A(net6236));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3455 (.Y(net3454),
+    .A(net6237));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3456 (.Y(net3455),
-    .A(net6442));
+    .A(net6443));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3457 (.Y(net3456),
     .A(_03228_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3458 (.Y(net3457),
@@ -101353,23 +101340,23 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3460 (.Y(net3459),
     .A(_01292_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3461 (.Y(net3460),
-    .A(net6157));
+    .A(net6158));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3462 (.Y(net3461),
     .A(_03478_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3463 (.Y(net3462),
-    .A(net6430));
+    .A(net6431));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3464 (.Y(net3463),
     .A(_03360_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3465 (.Y(net3464),
-    .A(net6330));
+    .A(net6331));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3466 (.Y(net3465),
     .A(_03467_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3467 (.Y(net3466),
-    .A(net6175));
+    .A(net6176));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3468 (.Y(net3467),
     .A(_03268_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3469 (.Y(net3468),
-    .A(net6392));
+    .A(net6393));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3470 (.Y(net3469),
     .A(_03328_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3471 (.Y(net3470),
@@ -101379,179 +101366,179 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3473 (.Y(net3472),
     .A(_01299_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3474 (.Y(net3473),
-    .A(net6196));
+    .A(net6197));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3475 (.Y(net3474),
     .A(_03485_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3476 (.Y(net3475),
-    .A(net6496));
+    .A(net6497));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3477 (.Y(net3476),
     .A(_03526_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3478 (.Y(net3477),
-    .A(net6413));
+    .A(net6414));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3479 (.Y(net3478),
     .A(_03472_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3480 (.Y(net3479),
-    .A(net6288));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3481 (.Y(net3480),
     .A(net6289));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3481 (.Y(net3480),
+    .A(net6290));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3482 (.Y(net3481),
-    .A(net6474));
+    .A(net6475));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3483 (.Y(net3482),
     .A(_03483_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3484 (.Y(net3483),
-    .A(net6181));
+    .A(net6182));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3485 (.Y(net3484),
     .A(_03413_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3486 (.Y(net3485),
-    .A(net6293));
+    .A(net6294));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3487 (.Y(net3486),
     .A(_03261_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3488 (.Y(net3487),
-    .A(net6448));
+    .A(net6449));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3489 (.Y(net3488),
     .A(_03449_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3490 (.Y(net3489),
-    .A(net6223));
+    .A(net6224));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3491 (.Y(net3490),
     .A(_03195_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3492 (.Y(net3491),
-    .A(net6188));
+    .A(net6189));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3493 (.Y(net3492),
     .A(_03416_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3494 (.Y(net3493),
-    .A(net6125));
+    .A(net6126));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3495 (.Y(net3494),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.timeout_cntdown_d[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3496 (.Y(net3495),
-    .A(net6431));
+    .A(net6432));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3497 (.Y(net3496),
     .A(_03479_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3498 (.Y(net3497),
-    .A(net6510));
+    .A(net6511));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3499 (.Y(net3498),
     .A(_03135_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3500 (.Y(net3499),
-    .A(net6295));
+    .A(net6296));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3501 (.Y(net3500),
     .A(_03515_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3502 (.Y(net3501),
-    .A(net6230));
+    .A(net6231));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3503 (.Y(net3502),
     .A(_03496_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3504 (.Y(net3503),
-    .A(net6335));
+    .A(net6336));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3505 (.Y(net3504),
     .A(_03393_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3506 (.Y(net3505),
-    .A(net6197));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3507 (.Y(net3506),
     .A(net6198));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3507 (.Y(net3506),
+    .A(net6199));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3508 (.Y(net3507),
-    .A(net6279));
+    .A(net6280));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3509 (.Y(net3508),
     .A(_03558_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3510 (.Y(net3509),
-    .A(net6159));
+    .A(net6160));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3511 (.Y(net3510),
     .A(_03239_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3512 (.Y(net3511),
-    .A(net6246));
+    .A(net6247));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3513 (.Y(net3512),
     .A(_03661_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3514 (.Y(net3513),
-    .A(net6319));
+    .A(net6320));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3515 (.Y(net3514),
     .A(_03495_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3516 (.Y(net3515),
-    .A(net6479));
+    .A(net6480));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3517 (.Y(net3516),
     .A(_03227_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3518 (.Y(net3517),
-    .A(net6393));
+    .A(net6394));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3519 (.Y(net3518),
     .A(_03443_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3520 (.Y(net3519),
-    .A(net6487));
+    .A(net6488));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3521 (.Y(net3520),
     .A(_03398_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3522 (.Y(net3521),
-    .A(net6194));
+    .A(net6195));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3523 (.Y(net3522),
     .A(_03167_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3524 (.Y(net3523),
-    .A(net6259));
+    .A(net6260));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3525 (.Y(net3524),
     .A(_03096_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3526 (.Y(net3525),
-    .A(net6379));
+    .A(net6380));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3527 (.Y(net3526),
     .A(_03218_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3528 (.Y(net3527),
-    .A(net6221));
+    .A(net6222));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3529 (.Y(net3528),
     .A(_02917_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3530 (.Y(net3529),
-    .A(net6349));
+    .A(net6350));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3531 (.Y(net3530),
     .A(_03508_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3532 (.Y(net3531),
-    .A(net6268));
+    .A(net6269));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3533 (.Y(net3532),
     .A(_03512_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3534 (.Y(net3533),
-    .A(net6224));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3535 (.Y(net3534),
     .A(net6225));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3535 (.Y(net3534),
+    .A(net6226));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3536 (.Y(net3535),
-    .A(net6450));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3537 (.Y(net3536),
     .A(net6451));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3537 (.Y(net3536),
+    .A(net6452));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3538 (.Y(net3537),
     .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[22] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3539 (.Y(net3538),
-    .A(net5926));
+    .A(net5927));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3540 (.Y(net3539),
-    .A(net6214));
+    .A(net6215));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3541 (.Y(net3540),
     .A(_03104_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3542 (.Y(net3541),
-    .A(net6305));
+    .A(net6306));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3543 (.Y(net3542),
     .A(_03486_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3544 (.Y(net3543),
-    .A(net6249));
+    .A(net6250));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3545 (.Y(net3544),
     .A(_03340_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3546 (.Y(net3545),
-    .A(net6265));
+    .A(net6266));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3547 (.Y(net3546),
     .A(_03212_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3548 (.Y(net3547),
-    .A(net6332));
+    .A(net6333));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3549 (.Y(net3548),
     .A(_03235_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3550 (.Y(net3549),
-    .A(net6554));
+    .A(net6555));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3551 (.Y(net3550),
     .A(_03480_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3552 (.Y(net3551),
-    .A(net6000));
+    .A(net6001));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3553 (.Y(net3552),
     .A(_03914_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3554 (.Y(net3553),
-    .A(net6348));
+    .A(net6349));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3555 (.Y(net3554),
     .A(_03503_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3556 (.Y(net3555),
-    .A(net6485));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3557 (.Y(net3556),
     .A(net6486));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3557 (.Y(net3556),
+    .A(net6487));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3558 (.Y(net3557),
-    .A(net6318));
+    .A(net6319));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3559 (.Y(net3558),
     .A(_03430_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3560 (.Y(net3559),
-    .A(net6373));
+    .A(net6374));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3561 (.Y(net3560),
     .A(_03708_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3562 (.Y(net3561),
@@ -101561,11 +101548,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3564 (.Y(net3563),
     .A(_01264_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3565 (.Y(net3564),
-    .A(net6329));
+    .A(net6330));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3566 (.Y(net3565),
     .A(_03540_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3567 (.Y(net3566),
-    .A(net6343));
+    .A(net6344));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3568 (.Y(net3567),
     .A(_03409_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3569 (.Y(net3568),
@@ -101575,15 +101562,15 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3571 (.Y(net3570),
     .A(_01913_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3572 (.Y(net3571),
-    .A(net5963));
+    .A(net5964));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3573 (.Y(net3572),
     .A(_03331_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3574 (.Y(net3573),
-    .A(net6489));
+    .A(net6490));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3575 (.Y(net3574),
     .A(_03323_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3576 (.Y(net3575),
-    .A(net6129));
+    .A(net6130));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3577 (.Y(net3576),
     .A(_03295_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3578 (.Y(net3577),
@@ -101599,31 +101586,31 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3583 (.Y(net3582),
     .A(_01050_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3584 (.Y(net3583),
-    .A(net6353));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3585 (.Y(net3584),
     .A(net6354));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3585 (.Y(net3584),
+    .A(net6355));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3586 (.Y(net3585),
-    .A(net6427));
+    .A(net6428));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3587 (.Y(net3586),
     .A(_03341_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3588 (.Y(net3587),
-    .A(net6380));
+    .A(net6381));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3589 (.Y(net3588),
     .A(_03302_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3590 (.Y(net3589),
-    .A(net6372));
+    .A(net6373));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3591 (.Y(net3590),
     .A(_03476_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3592 (.Y(net3591),
-    .A(net6390));
+    .A(net6391));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3593 (.Y(net3592),
     .A(_03637_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3594 (.Y(net3593),
-    .A(net6506));
+    .A(net6507));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3595 (.Y(net3594),
     .A(_03530_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3596 (.Y(net3595),
-    .A(net6512));
+    .A(net6513));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3597 (.Y(net3596),
     .A(_03456_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3598 (.Y(net3597),
@@ -101633,11 +101620,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3600 (.Y(net3599),
     .A(_01163_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3601 (.Y(net3600),
-    .A(net6410));
+    .A(net6411));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3602 (.Y(net3601),
     .A(_03226_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3603 (.Y(net3602),
-    .A(net6177));
+    .A(net6178));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3604 (.Y(net3603),
     .A(_03382_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3605 (.Y(net3604),
@@ -101647,53 +101634,53 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3607 (.Y(net3606),
     .A(_01288_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3608 (.Y(net3607),
-    .A(net6336));
+    .A(net6337));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3609 (.Y(net3608),
     .A(_03504_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3610 (.Y(net3609),
-    .A(net6385));
+    .A(net6386));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3611 (.Y(net3610),
     .A(_03118_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3612 (.Y(net3611),
     .A(net5521));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3613 (.Y(net3612),
-    .A(net6226));
+    .A(net6227));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3614 (.Y(net3613),
     .A(_03650_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3615 (.Y(net3614),
-    .A(net6275));
+    .A(net6276));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3616 (.Y(net3615),
     .A(_03537_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3617 (.Y(net3616),
-    .A(net6267));
+    .A(net6268));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3618 (.Y(net3617),
     .A(_03334_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3619 (.Y(net3618),
-    .A(net6387));
+    .A(net6388));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3620 (.Y(net3619),
     .A(_03150_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3621 (.Y(net3620),
-    .A(net6322));
+    .A(net6323));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3622 (.Y(net3621),
     .A(_03542_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3623 (.Y(net3622),
-    .A(net6494));
+    .A(net6495));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3624 (.Y(net3623),
     .A(_03697_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3625 (.Y(net3624),
-    .A(net6414));
+    .A(net6415));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3626 (.Y(net3625),
     .A(_03269_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3627 (.Y(net3626),
-    .A(net6472));
+    .A(net6473));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3628 (.Y(net3627),
     .A(_03359_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3629 (.Y(net3628),
-    .A(net6174));
+    .A(net6175));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3630 (.Y(net3629),
     .A(_03304_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3631 (.Y(net3630),
-    .A(net6391));
+    .A(net6392));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3632 (.Y(net3631),
     .A(_03516_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3633 (.Y(net3632),
@@ -101703,19 +101690,19 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3635 (.Y(net3634),
     .A(_01048_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3636 (.Y(net3635),
-    .A(net6270));
+    .A(net6271));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3637 (.Y(net3636),
     .A(_03648_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3638 (.Y(net3637),
-    .A(net6210));
+    .A(net6211));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3639 (.Y(net3638),
     .A(_02694_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3640 (.Y(net3639),
-    .A(net6374));
+    .A(net6375));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3641 (.Y(net3640),
     .A(_03260_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3642 (.Y(net3641),
-    .A(net6149));
+    .A(net6150));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3643 (.Y(net3642),
     .A(_03225_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3644 (.Y(net3643),
@@ -101725,123 +101712,123 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3646 (.Y(net3645),
     .A(_01310_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3647 (.Y(net3646),
-    .A(net6269));
+    .A(net6270));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3648 (.Y(net3647),
     .A(_03169_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3649 (.Y(net3648),
-    .A(net6116));
+    .A(net6117));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3650 (.Y(net3649),
     .A(_03317_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3651 (.Y(net3650),
-    .A(net6315));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3652 (.Y(net3651),
     .A(net6316));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3652 (.Y(net3651),
+    .A(net6317));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3653 (.Y(net3652),
-    .A(net6287));
+    .A(net6288));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3654 (.Y(net3653),
     .A(_03327_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3655 (.Y(net3654),
-    .A(net6260));
+    .A(net6261));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3656 (.Y(net3655),
     .A(_03315_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3657 (.Y(net3656),
-    .A(net6215));
+    .A(net6216));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3658 (.Y(net3657),
     .A(_03707_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3659 (.Y(net3658),
-    .A(net6272));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3660 (.Y(net3659),
     .A(net6273));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3660 (.Y(net3659),
+    .A(net6274));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3661 (.Y(net3660),
-    .A(net6436));
+    .A(net6437));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3662 (.Y(net3661),
     .A(_03522_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3663 (.Y(net3662),
-    .A(net6127));
+    .A(net6128));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3664 (.Y(net3663),
     .A(_03183_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3665 (.Y(net3664),
-    .A(net6420));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3666 (.Y(net3665),
     .A(net6421));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3666 (.Y(net3665),
+    .A(net6422));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3667 (.Y(net3666),
-    .A(net6337));
+    .A(net6338));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3668 (.Y(net3667),
     .A(_03366_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3669 (.Y(net3668),
-    .A(net6457));
+    .A(net6458));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3670 (.Y(net3669),
     .A(_03439_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3671 (.Y(net3670),
-    .A(net6425));
+    .A(net6426));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3672 (.Y(net3671),
     .A(_03527_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3673 (.Y(net3672),
-    .A(net6238));
+    .A(net6239));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3674 (.Y(net3673),
     .A(_03333_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3675 (.Y(net3674),
-    .A(net6228));
+    .A(net6229));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3676 (.Y(net3675),
     .A(_03435_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3677 (.Y(net3676),
-    .A(net6245));
+    .A(net6246));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3678 (.Y(net3677),
     .A(_03489_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3679 (.Y(net3678),
-    .A(net6483));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3680 (.Y(net3679),
     .A(net6484));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3680 (.Y(net3679),
+    .A(net6485));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3681 (.Y(net3680),
-    .A(net5957));
+    .A(net5958));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3682 (.Y(net3681),
     .A(_03678_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3683 (.Y(net3682),
-    .A(net6290));
+    .A(net6291));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3684 (.Y(net3683),
     .A(_03289_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3685 (.Y(net3684),
-    .A(net6323));
+    .A(net6324));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3686 (.Y(net3685),
     .A(_03649_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3687 (.Y(net3686),
-    .A(net5744));
+    .A(net5745));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3688 (.Y(net3687),
     .A(_03892_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3689 (.Y(net3688),
-    .A(net6263));
+    .A(net6264));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3690 (.Y(net3689),
     .A(_03407_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3691 (.Y(net3690),
-    .A(net6308));
+    .A(net6309));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3692 (.Y(net3691),
     .A(_03534_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3693 (.Y(net3692),
-    .A(net6377));
+    .A(net6378));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3694 (.Y(net3693),
     .A(_03699_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3695 (.Y(net3694),
-    .A(net6128));
+    .A(net6129));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3696 (.Y(net3695),
     .A(_03255_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3697 (.Y(net3696),
     .A(\i_chip_core.u_adc_wb.buffer[21][0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3698 (.Y(net3697),
-    .A(net6112));
+    .A(net6113));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3699 (.Y(net3698),
-    .A(net6463));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3700 (.Y(net3699),
     .A(net6464));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3700 (.Y(net3699),
+    .A(net6465));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3701 (.Y(net3700),
-    .A(net6445));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3702 (.Y(net3701),
     .A(net6446));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3702 (.Y(net3701),
+    .A(net6447));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3703 (.Y(net3702),
-    .A(net6186));
+    .A(net6187));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3704 (.Y(net3703),
     .A(_03259_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3705 (.Y(net3704),
-    .A(net6359));
+    .A(net6360));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3706 (.Y(net3705),
     .A(_03531_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3707 (.Y(net3706),
@@ -101851,47 +101838,47 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3709 (.Y(net3708),
     .A(_00982_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3710 (.Y(net3709),
-    .A(net6456));
+    .A(net6457));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3711 (.Y(net3710),
     .A(_03499_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3712 (.Y(net3711),
-    .A(net6253));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3713 (.Y(net3712),
     .A(net6254));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3713 (.Y(net3712),
+    .A(net6255));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3714 (.Y(net3713),
-    .A(net6384));
+    .A(net6385));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3715 (.Y(net3714),
     .A(_03589_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3716 (.Y(net3715),
-    .A(net6201));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3717 (.Y(net3716),
     .A(net6202));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3717 (.Y(net3716),
+    .A(net6203));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3718 (.Y(net3717),
-    .A(net6382));
+    .A(net6383));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3719 (.Y(net3718),
     .A(_02910_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3720 (.Y(net3719),
-    .A(net6465));
+    .A(net6466));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3721 (.Y(net3720),
     .A(_03887_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3722 (.Y(net3721),
-    .A(net6417));
+    .A(net6418));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3723 (.Y(net3722),
     .A(_03732_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3724 (.Y(net3723),
-    .A(net6439));
+    .A(net6440));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3725 (.Y(net3724),
     .A(_03730_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3726 (.Y(net3725),
-    .A(net6291));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3727 (.Y(net3726),
     .A(net6292));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3727 (.Y(net3726),
+    .A(net6293));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3728 (.Y(net3727),
-    .A(net6365));
+    .A(net6366));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3729 (.Y(net3728),
     .A(_03592_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3730 (.Y(net3729),
-    .A(net6513));
+    .A(net6514));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3731 (.Y(net3730),
     .A(_03927_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3732 (.Y(net3731),
@@ -101901,63 +101888,63 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3734 (.Y(net3733),
     .A(_01738_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3735 (.Y(net3734),
-    .A(net6443));
+    .A(net6444));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3736 (.Y(net3735),
     .A(_03262_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3737 (.Y(net3736),
-    .A(net6398));
+    .A(net6399));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3738 (.Y(net3737),
     .A(_03494_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3739 (.Y(net3738),
-    .A(net6240));
+    .A(net6241));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3740 (.Y(net3739),
     .A(_03446_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3741 (.Y(net3740),
-    .A(net6458));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3742 (.Y(net3741),
     .A(net6459));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3742 (.Y(net3741),
+    .A(net6460));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3743 (.Y(net3742),
-    .A(net6418));
+    .A(net6419));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3744 (.Y(net3743),
     .A(_03330_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3745 (.Y(net3744),
-    .A(net6280));
+    .A(net6281));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3746 (.Y(net3745),
     .A(_03731_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3747 (.Y(net3746),
     .A(\i_chip_core.u_adc_wb.buffer[29][3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3748 (.Y(net3747),
-    .A(net6156));
+    .A(net6157));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3749 (.Y(net3748),
-    .A(net6364));
+    .A(net6365));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3750 (.Y(net3749),
     .A(_03168_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3751 (.Y(net3750),
-    .A(net6438));
+    .A(net6439));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3752 (.Y(net3751),
     .A(_02463_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3753 (.Y(net3752),
-    .A(net6404));
+    .A(net6405));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3754 (.Y(net3753),
     .A(_03481_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3755 (.Y(net3754),
-    .A(net6367));
+    .A(net6368));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3756 (.Y(net3755),
     .A(_03339_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3757 (.Y(net3756),
-    .A(net6123));
+    .A(net6124));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3758 (.Y(net3757),
     .A(_03296_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3759 (.Y(net3758),
-    .A(net6134));
+    .A(net6135));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3760 (.Y(net3759),
     .A(_03147_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3761 (.Y(net3760),
-    .A(net6475));
+    .A(net6476));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3762 (.Y(net3761),
     .A(_03229_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3763 (.Y(net3762),
-    .A(net6488));
+    .A(net6489));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3764 (.Y(net3763),
     .A(_03222_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3765 (.Y(net3764),
@@ -101967,19 +101954,19 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3767 (.Y(net3766),
     .A(_01167_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3768 (.Y(net3767),
-    .A(net6405));
+    .A(net6406));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3769 (.Y(net3768),
     .A(_03254_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3770 (.Y(net3769),
-    .A(net6406));
+    .A(net6407));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3771 (.Y(net3770),
     .A(_03395_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3772 (.Y(net3771),
-    .A(net6200));
+    .A(net6201));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3773 (.Y(net3772),
     .A(_03383_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3774 (.Y(net3773),
-    .A(net6403));
+    .A(net6404));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3775 (.Y(net3774),
     .A(_03131_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3776 (.Y(net3775),
@@ -101989,43 +101976,43 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3778 (.Y(net3777),
     .A(_01124_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3779 (.Y(net3778),
-    .A(net6444));
+    .A(net6445));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3780 (.Y(net3779),
     .A(_03231_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3781 (.Y(net3780),
-    .A(net6482));
+    .A(net6483));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3782 (.Y(net3781),
     .A(_03891_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3783 (.Y(net3782),
-    .A(net6185));
+    .A(net6186));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3784 (.Y(net3783),
     .A(_03344_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3785 (.Y(net3784),
-    .A(net6340));
+    .A(net6341));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3786 (.Y(net3785),
     .A(_03264_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3787 (.Y(net3786),
-    .A(net6220));
+    .A(net6221));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3788 (.Y(net3787),
     .A(_03134_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3789 (.Y(net3788),
-    .A(net6362));
+    .A(net6363));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3790 (.Y(net3789),
     .A(_03326_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3791 (.Y(net3790),
-    .A(net6437));
+    .A(net6438));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3792 (.Y(net3791),
     .A(_03335_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3793 (.Y(net3792),
-    .A(net6163));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3794 (.Y(net3793),
     .A(net6164));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3794 (.Y(net3793),
+    .A(net6165));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3795 (.Y(net3794),
-    .A(net6491));
+    .A(net6492));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3796 (.Y(net3795),
     .A(_03487_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3797 (.Y(net3796),
-    .A(net6266));
+    .A(net6267));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3798 (.Y(net3797),
     .A(_03309_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3799 (.Y(net3798),
@@ -102035,41 +102022,41 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3801 (.Y(net3800),
     .A(_01051_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3802 (.Y(net3801),
-    .A(net6360));
+    .A(net6361));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3803 (.Y(net3802),
     .A(_03347_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3804 (.Y(net3803),
-    .A(net6370));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3805 (.Y(net3804),
     .A(net6371));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3805 (.Y(net3804),
+    .A(net6372));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3806 (.Y(net3805),
-    .A(net5971));
+    .A(net5972));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3807 (.Y(net3806),
     .A(_03677_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3808 (.Y(net3807),
-    .A(net6394));
+    .A(net6395));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3809 (.Y(net3808),
     .A(_03166_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3810 (.Y(net3809),
-    .A(net6508));
+    .A(net6509));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3811 (.Y(net3810),
     .A(_03729_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3812 (.Y(net3811),
-    .A(net6333));
+    .A(net6334));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3813 (.Y(net3812),
     .A(_03199_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3814 (.Y(net3813),
-    .A(net6321));
+    .A(net6322));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3815 (.Y(net3814),
     .A(_03219_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3816 (.Y(net3815),
-    .A(net6411));
+    .A(net6412));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3817 (.Y(net3816),
     .A(_03107_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3818 (.Y(net3817),
     .A(\i_chip_core.u_adc_wb.buffer[0][1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3819 (.Y(net3818),
-    .A(net5693));
+    .A(net5694));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3820 (.Y(net3819),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[116] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3821 (.Y(net3820),
@@ -102077,15 +102064,15 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3822 (.Y(net3821),
     .A(_00976_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3823 (.Y(net3822),
-    .A(net6505));
+    .A(net6506));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3824 (.Y(net3823),
     .A(_03501_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3825 (.Y(net3824),
-    .A(net6507));
+    .A(net6508));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3826 (.Y(net3825),
     .A(_03243_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3827 (.Y(net3826),
-    .A(net6207));
+    .A(net6208));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3828 (.Y(net3827),
     .A(_03506_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3829 (.Y(net3828),
@@ -102093,7 +102080,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3830 (.Y(net3829),
     .A(_05877_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3831 (.Y(net3830),
-    .A(net6334));
+    .A(net6335));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3832 (.Y(net3831),
     .A(_03507_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3833 (.Y(net3832),
@@ -102107,11 +102094,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3837 (.Y(net3836),
     .A(_05927_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3838 (.Y(net3837),
-    .A(net6162));
+    .A(net6163));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3839 (.Y(net3838),
     .A(_00090_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3840 (.Y(net3839),
-    .A(net6435));
+    .A(net6436));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3841 (.Y(net3840),
     .A(_02775_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3842 (.Y(net3841),
@@ -102127,7 +102114,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3847 (.Y(net3846),
     .A(_01924_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3848 (.Y(net3847),
-    .A(net6524));
+    .A(net6525));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3849 (.Y(net3848),
     .A(_02754_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3850 (.Y(net3849),
@@ -102137,29 +102124,29 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3852 (.Y(net3851),
     .A(_00013_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3853 (.Y(net3852),
-    .A(net6503));
+    .A(net6504));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3854 (.Y(net3853),
     .A(_02766_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3855 (.Y(net3854),
     .A(net5305));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3856 (.Y(net3855),
-    .A(net6357));
+    .A(net6358));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3857 (.Y(net3856),
     .A(_00005_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3858 (.Y(net3857),
-    .A(net6516));
+    .A(net6517));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3859 (.Y(net3858),
     .A(_02706_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3860 (.Y(net3859),
-    .A(net6540));
+    .A(net6541));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3861 (.Y(net3860),
     .A(_03836_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3862 (.Y(net3861),
-    .A(net6461));
+    .A(net6462));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3863 (.Y(net3862),
     .A(_02760_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3864 (.Y(net3863),
-    .A(net6546));
+    .A(net6547));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3865 (.Y(net3864),
     .A(_03462_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3866 (.Y(net3865),
@@ -102167,7 +102154,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3867 (.Y(net3866),
     .A(_03778_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3868 (.Y(net3867),
-    .A(net6356));
+    .A(net6357));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3869 (.Y(net3868),
     .A(_02772_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3870 (.Y(net3869),
@@ -102175,19 +102162,19 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3871 (.Y(net3870),
     .A(_06153_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3872 (.Y(net3871),
-    .A(net6366));
+    .A(net6367));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3873 (.Y(net3872),
     .A(_03238_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3874 (.Y(net3873),
-    .A(net6441));
+    .A(net6442));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3875 (.Y(net3874),
     .A(_02326_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3876 (.Y(net3875),
-    .A(net6520));
+    .A(net6521));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3877 (.Y(net3876),
     .A(_03422_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3878 (.Y(net3877),
-    .A(net6535));
+    .A(net6536));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3879 (.Y(net3878),
     .A(_03427_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3880 (.Y(net3879),
@@ -102197,29 +102184,29 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3882 (.Y(net3881),
     .A(_01730_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3883 (.Y(net3882),
-    .A(net6498));
+    .A(net6499));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3884 (.Y(net3883),
     .A(_03279_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3885 (.Y(net3884),
-    .A(net6476));
+    .A(net6477));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3886 (.Y(net3885),
     .A(_03536_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3887 (.Y(net3886),
-    .A(net6581));
+    .A(net6582));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3888 (.Y(net3887),
     .A(_06204_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3889 (.Y(net3888),
     .A(_01925_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3890 (.Y(net3889),
-    .A(net6523));
+    .A(net6524));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3891 (.Y(net3890),
     .A(_03510_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3892 (.Y(net3891),
-    .A(net6572));
+    .A(net6573));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3893 (.Y(net3892),
     .A(_03208_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3894 (.Y(net3893),
-    .A(net6528));
+    .A(net6529));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3895 (.Y(net3894),
     .A(_03237_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3896 (.Y(net3895),
@@ -102229,11 +102216,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3898 (.Y(net3897),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.timeout_cntdown_d[1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3899 (.Y(net3898),
-    .A(net6495));
+    .A(net6496));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3900 (.Y(net3899),
     .A(_03276_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3901 (.Y(net3900),
-    .A(net6389));
+    .A(net6390));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3902 (.Y(net3901),
     .A(_03313_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3903 (.Y(net3902),
@@ -102241,19 +102228,19 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3904 (.Y(net3903),
     .A(_00080_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3905 (.Y(net3904),
-    .A(net6553));
+    .A(net6554));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3906 (.Y(net3905),
     .A(_03461_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3907 (.Y(net3906),
-    .A(net6532));
+    .A(net6533));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3908 (.Y(net3907),
     .A(_03421_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3909 (.Y(net3908),
-    .A(net6478));
+    .A(net6479));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3910 (.Y(net3909),
     .A(_03217_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3911 (.Y(net3910),
-    .A(net6527));
+    .A(net6528));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3912 (.Y(net3911),
     .A(_03278_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3913 (.Y(net3912),
@@ -102261,11 +102248,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3914 (.Y(net3913),
     .A(_03361_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3915 (.Y(net3914),
-    .A(net6514));
+    .A(net6515));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3916 (.Y(net3915),
     .A(_03171_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3917 (.Y(net3916),
-    .A(net6563));
+    .A(net6564));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3918 (.Y(net3917),
     .A(_03198_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3919 (.Y(net3918),
@@ -102275,127 +102262,127 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3921 (.Y(net3920),
     .A(_01166_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3922 (.Y(net3921),
-    .A(net6531));
+    .A(net6532));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3923 (.Y(net3922),
     .A(_03353_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3924 (.Y(net3923),
-    .A(net6552));
+    .A(net6553));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3925 (.Y(net3924),
     .A(_03538_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3926 (.Y(net3925),
-    .A(net6521));
+    .A(net6522));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3927 (.Y(net3926),
-    .A(net6544));
+    .A(net6545));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3928 (.Y(net3927),
     .A(_02787_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3929 (.Y(net3928),
-    .A(net6562));
+    .A(net6563));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3930 (.Y(net3929),
     .A(_03352_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3931 (.Y(net3930),
-    .A(net6529));
+    .A(net6530));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3932 (.Y(net3931),
     .A(_03321_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3933 (.Y(net3932),
-    .A(net6497));
+    .A(net6498));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3934 (.Y(net3933),
     .A(_03186_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3935 (.Y(net3934),
-    .A(net6466));
+    .A(net6467));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3936 (.Y(net3935),
-    .A(net6309));
+    .A(net6310));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3937 (.Y(net3936),
     .A(_03188_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3938 (.Y(net3937),
-    .A(net6490));
+    .A(net6491));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3939 (.Y(net3938),
     .A(_03197_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3940 (.Y(net3939),
     .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.fifo_wptr[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3941 (.Y(net3940),
-    .A(net6517));
+    .A(net6518));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3942 (.Y(net3941),
     .A(_03277_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3943 (.Y(net3942),
-    .A(net6543));
+    .A(net6544));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3944 (.Y(net3943),
     .A(_03425_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3945 (.Y(net3944),
-    .A(net6515));
+    .A(net6516));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3946 (.Y(net3945),
     .A(_02312_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3947 (.Y(net3946),
-    .A(net6415));
+    .A(net6416));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3948 (.Y(net3947),
     .A(_03865_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3949 (.Y(net3948),
-    .A(net6533));
+    .A(net6534));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3950 (.Y(net3949),
     .A(_03187_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3951 (.Y(net3950),
-    .A(net6504));
+    .A(net6505));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3952 (.Y(net3951),
     .A(_03895_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3953 (.Y(net3952),
-    .A(net6469));
+    .A(net6470));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3954 (.Y(net3953),
     .A(_03545_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3955 (.Y(net3954),
-    .A(net6526));
+    .A(net6527));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3956 (.Y(net3955),
     .A(_03511_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3957 (.Y(net3956),
-    .A(net6566));
+    .A(net6567));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3958 (.Y(net3957),
     .A(_03314_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3959 (.Y(net3958),
-    .A(net6573));
+    .A(net6574));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3960 (.Y(net3959),
     .A(_03490_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3961 (.Y(net3960),
-    .A(net6565));
+    .A(net6566));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3962 (.Y(net3961),
     .A(_03387_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3963 (.Y(net3962),
-    .A(net6545));
+    .A(net6546));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3964 (.Y(net3963),
     .A(_03426_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3965 (.Y(net3964),
-    .A(net6556));
+    .A(net6557));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3966 (.Y(net3965),
     .A(_03521_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3967 (.Y(net3966),
-    .A(net6534));
+    .A(net6535));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3968 (.Y(net3967),
     .A(_03509_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3969 (.Y(net3968),
-    .A(net5896));
+    .A(net5897));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3970 (.Y(net3969),
     .A(_04274_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3971 (.Y(net3970),
-    .A(net5811));
+    .A(net5812));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3972 (.Y(net3971),
-    .A(net6564));
+    .A(net6565));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3973 (.Y(net3972),
     .A(_03402_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3974 (.Y(net3973),
-    .A(net6530));
+    .A(net6531));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3975 (.Y(net3974),
     .A(_03196_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3976 (.Y(net3975),
-    .A(net6567));
+    .A(net6568));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3977 (.Y(net3976),
     .A(_03369_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3978 (.Y(net3977),
-    .A(net6539));
+    .A(net6540));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3979 (.Y(net3978),
     .A(_03386_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3980 (.Y(net3979),
-    .A(net6586));
+    .A(net6587));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3981 (.Y(net3980),
     .A(_03797_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3982 (.Y(net3981),
-    .A(net6558));
+    .A(net6559));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3983 (.Y(net3982),
     .A(_03403_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3984 (.Y(net3983),
@@ -102403,7 +102390,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3985 (.Y(net3984),
     .A(_05858_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3986 (.Y(net3985),
-    .A(net6577));
+    .A(net6578));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3987 (.Y(net3986),
     .A(_03889_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3988 (.Y(net3987),
@@ -102413,15 +102400,15 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3990 (.Y(net3989),
     .A(_00011_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3991 (.Y(net3990),
-    .A(net6582));
+    .A(net6583));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3992 (.Y(net3991),
     .A(_03380_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3993 (.Y(net3992),
-    .A(net6569));
+    .A(net6570));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3994 (.Y(net3993),
     .A(_03491_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3995 (.Y(net3994),
-    .A(net6057));
+    .A(net6058));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3996 (.Y(net3995),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.timeout_cntdown_d[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3997 (.Y(net3996),
@@ -102429,7 +102416,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3998 (.Y(net3997),
     .A(_04159_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold3999 (.Y(net3998),
-    .A(net5932));
+    .A(net5933));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4000 (.Y(net3999),
     .A(_04401_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4001 (.Y(net4000),
@@ -102449,7 +102436,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4008 (.Y(net4007),
     .A(_04286_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4009 (.Y(net4008),
-    .A(net6589));
+    .A(net6590));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4010 (.Y(net4009),
     .A(_00071_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4011 (.Y(net4010),
@@ -102457,7 +102444,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4012 (.Y(net4011),
     .A(_02157_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4013 (.Y(net4012),
-    .A(net5852));
+    .A(net5853));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4014 (.Y(net4013),
     .A(_05732_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4015 (.Y(net4014),
@@ -102467,7 +102454,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4017 (.Y(net4016),
     .A(_01903_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4018 (.Y(net4017),
-    .A(net6603));
+    .A(net6604));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4019 (.Y(net4018),
     .A(_04302_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4020 (.Y(net4019),
@@ -102485,9 +102472,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4026 (.Y(net4025),
     .A(_03780_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4027 (.Y(net4026),
-    .A(net5828));
+    .A(net5829));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4028 (.Y(net4027),
-    .A(net6601));
+    .A(net6602));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4029 (.Y(net4028),
     .A(_03378_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4030 (.Y(net4029),
@@ -102497,13 +102484,13 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4032 (.Y(net4031),
     .A(\i_chip_core.usb.u_usbdev.ns_cnt[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4033 (.Y(net4032),
-    .A(net5665));
+    .A(net5666));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4034 (.Y(net4033),
     .A(_04380_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4035 (.Y(net4034),
     .A(_04381_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4036 (.Y(net4035),
-    .A(net5664));
+    .A(net5665));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4037 (.Y(net4036),
     .A(_00092_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4038 (.Y(net4037),
@@ -102517,7 +102504,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4042 (.Y(net4041),
     .A(_00952_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4043 (.Y(net4042),
-    .A(net6042));
+    .A(net6043));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4044 (.Y(net4043),
     .A(_03587_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4045 (.Y(net4044),
@@ -102527,9 +102514,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4047 (.Y(net4046),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.se0_shift_reg_q[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4048 (.Y(net4047),
-    .A(net6078));
+    .A(net6079));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4049 (.Y(net4048),
-    .A(net6602));
+    .A(net6603));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4050 (.Y(net4049),
     .A(_04300_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4051 (.Y(net4050),
@@ -102621,7 +102608,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4094 (.Y(net4093),
     .A(net5531));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4095 (.Y(net4094),
-    .A(net6593));
+    .A(net6594));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4096 (.Y(net4095),
     .A(_00091_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4097 (.Y(net4096),
@@ -102671,17 +102658,17 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4119 (.Y(net4118),
     .A(_01859_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4120 (.Y(net4119),
-    .A(net5673));
+    .A(net5672));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4121 (.Y(net4120),
     .A(_06224_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4122 (.Y(net4121),
     .A(_01940_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4123 (.Y(net4122),
-    .A(net5950));
+    .A(net5951));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4124 (.Y(net4123),
     .A(_04496_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4125 (.Y(net4124),
-    .A(net5734));
+    .A(net5735));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4126 (.Y(net4125),
     .A(_02112_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4127 (.Y(net4126),
@@ -102707,7 +102694,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4137 (.Y(net4136),
     .A(_02967_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4138 (.Y(net4137),
-    .A(net5840));
+    .A(net5841));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4139 (.Y(net4138),
     .A(_03572_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4140 (.Y(net4139),
@@ -102719,7 +102706,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4143 (.Y(net4142),
     .A(_04426_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4144 (.Y(net4143),
-    .A(net5750));
+    .A(net5751));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4145 (.Y(net4144),
     .A(_03068_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4146 (.Y(net4145),
@@ -102849,13 +102836,13 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4208 (.Y(net4207),
     .A(_02812_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4209 (.Y(net4208),
-    .A(net5709));
+    .A(net5710));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4210 (.Y(net4209),
     .A(_04986_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4211 (.Y(net4210),
     .A(_01022_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4212 (.Y(net4211),
-    .A(net5907));
+    .A(net5908));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4213 (.Y(net4212),
     .A(_05536_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4214 (.Y(net4213),
@@ -102887,7 +102874,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4227 (.Y(net4226),
     .A(_05427_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4228 (.Y(net4227),
-    .A(net5764));
+    .A(net5765));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4229 (.Y(net4228),
     .A(_05227_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4230 (.Y(net4229),
@@ -102899,7 +102886,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4233 (.Y(net4232),
     .A(_02830_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4234 (.Y(net4233),
-    .A(net5671));
+    .A(net5673));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4235 (.Y(net4234),
     .A(_04960_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4236 (.Y(net4235),
@@ -103009,7 +102996,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4288 (.Y(net4287),
     .A(_00030_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4289 (.Y(net4288),
-    .A(net5988));
+    .A(net5989));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4290 (.Y(net4289),
     .A(_06078_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4291 (.Y(net4290),
@@ -103073,7 +103060,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4320 (.Y(net4319),
     .A(_03843_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4321 (.Y(net4320),
-    .A(net5974));
+    .A(net5975));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4322 (.Y(net4321),
     .A(_05501_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4323 (.Y(net4322),
@@ -103089,7 +103076,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4328 (.Y(net4327),
     .A(_03726_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4329 (.Y(net4328),
-    .A(net5845));
+    .A(net5846));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4330 (.Y(net4329),
     .A(_05222_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4331 (.Y(net4330),
@@ -103107,7 +103094,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4337 (.Y(net4336),
     .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[30] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4338 (.Y(net4337),
-    .A(net5721));
+    .A(net5722));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4339 (.Y(net4338),
     .A(_05506_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4340 (.Y(net4339),
@@ -103147,7 +103134,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4357 (.Y(net4356),
     .A(_02097_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4358 (.Y(net4357),
-    .A(net5923));
+    .A(net5924));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4359 (.Y(net4358),
     .A(_05155_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4360 (.Y(net4359),
@@ -103171,11 +103158,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4369 (.Y(net4368),
     .A(_05170_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4370 (.Y(net4369),
-    .A(net5935));
+    .A(net5936));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4371 (.Y(net4370),
     .A(_04328_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4372 (.Y(net4371),
-    .A(net6400));
+    .A(net6401));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4373 (.Y(net4372),
     .A(_05221_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4374 (.Y(net4373),
@@ -103215,7 +103202,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4391 (.Y(net4390),
     .A(_05599_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4392 (.Y(net4391),
-    .A(net6604));
+    .A(net6605));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4393 (.Y(net4392),
     .A(\i_chip_core.usb.sw_rdata_hold[25] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4394 (.Y(net4393),
@@ -103223,9 +103210,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4395 (.Y(net4394),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4396 (.Y(net4395),
-    .A(net5786));
+    .A(net5787));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4397 (.Y(net4396),
-    .A(net6079));
+    .A(net6080));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4398 (.Y(net4397),
     .A(_06024_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4399 (.Y(net4398),
@@ -103277,9 +103264,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4422 (.Y(net4421),
     .A(_03845_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4423 (.Y(net4422),
-    .A(net6590));
+    .A(net6591));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4424 (.Y(net4423),
-    .A(net6493));
+    .A(net6494));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4425 (.Y(net4424),
     .A(_05226_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4426 (.Y(net4425),
@@ -103329,9 +103316,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4448 (.Y(net4447),
     .A(_02084_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4449 (.Y(net4448),
-    .A(net5945));
+    .A(net5946));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4450 (.Y(net4449),
-    .A(net5723));
+    .A(net5724));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4451 (.Y(net4450),
     .A(_04959_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4452 (.Y(net4451),
@@ -103339,7 +103326,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4453 (.Y(net4452),
     .A(_05568_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4454 (.Y(net4453),
-    .A(net6276));
+    .A(net6277));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4455 (.Y(net4454),
     .A(\i_chip_core.u_ztimer.spi_device.s_core.data_latch[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4456 (.Y(net4455),
@@ -103399,11 +103386,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4483 (.Y(net4482),
     .A(\i_chip_core.usb.u_usbdev.intr_rx_full.g_intr_status.test_q ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4484 (.Y(net4483),
-    .A(net5970));
+    .A(net5971));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4485 (.Y(net4484),
     .A(_05102_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4486 (.Y(net4485),
-    .A(net6596));
+    .A(net6597));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4487 (.Y(net4486),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_state_q[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4488 (.Y(net4487),
@@ -103447,7 +103434,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4507 (.Y(net4506),
     .A(_04516_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4508 (.Y(net4507),
-    .A(net5802));
+    .A(net5803));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4509 (.Y(net4508),
     .A(_05087_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4510 (.Y(net4509),
@@ -103499,7 +103486,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4533 (.Y(net4532),
     .A(_05593_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4534 (.Y(net4533),
-    .A(net5949));
+    .A(net5950));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4535 (.Y(net4534),
     .A(_03574_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4536 (.Y(net4535),
@@ -103519,7 +103506,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4543 (.Y(net4542),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.addr_d[6] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4544 (.Y(net4543),
-    .A(net5741));
+    .A(net5742));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4545 (.Y(net4544),
     .A(\i_chip_core.usb.u_usbdev.in_buf[22] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4546 (.Y(net4545),
@@ -103555,7 +103542,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4561 (.Y(net4560),
     .A(_05503_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4562 (.Y(net4561),
-    .A(net5720));
+    .A(net5721));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4563 (.Y(net4562),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.u_usb_d_o_flop.d_i ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4564 (.Y(net4563),
@@ -103621,7 +103608,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4594 (.Y(net4593),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.u_oe_flop.d_i ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4595 (.Y(net4594),
-    .A(net5920));
+    .A(net5921));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4596 (.Y(net4595),
     .A(_04953_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4597 (.Y(net4596),
@@ -103661,7 +103648,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4614 (.Y(net4613),
     .A(_01011_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4615 (.Y(net4614),
-    .A(net5686));
+    .A(net5687));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4616 (.Y(net4615),
     .A(_05790_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4617 (.Y(net4616),
@@ -103725,13 +103712,13 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4646 (.Y(net4645),
     .A(_05820_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4647 (.Y(net4646),
-    .A(net5885));
+    .A(net5886));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4648 (.Y(net4647),
     .A(_04473_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4649 (.Y(net4648),
     .A(_04474_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4650 (.Y(net4649),
-    .A(net5695));
+    .A(net5696));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4651 (.Y(net4650),
     .A(_04983_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4652 (.Y(net4651),
@@ -103741,7 +103728,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4654 (.Y(net4653),
     .A(_01922_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4655 (.Y(net4654),
-    .A(net5916));
+    .A(net5917));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4656 (.Y(net4655),
     .A(_03577_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4657 (.Y(net4656),
@@ -103857,7 +103844,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4712 (.Y(net4711),
     .A(_05823_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4713 (.Y(net4712),
-    .A(net5815));
+    .A(net5816));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4714 (.Y(net4713),
     .A(_02113_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4715 (.Y(net4714),
@@ -103957,7 +103944,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4762 (.Y(net4761),
     .A(_05212_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4763 (.Y(net4762),
-    .A(net5787));
+    .A(net5788));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4764 (.Y(net4763),
     .A(_05240_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4765 (.Y(net4764),
@@ -103967,7 +103954,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4767 (.Y(net4766),
     .A(_05600_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4768 (.Y(net4767),
-    .A(net5942));
+    .A(net5943));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4769 (.Y(net4768),
     .A(_03573_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4770 (.Y(net4769),
@@ -103981,7 +103968,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4774 (.Y(net4773),
     .A(_06238_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4775 (.Y(net4774),
-    .A(net5837));
+    .A(net5838));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4776 (.Y(net4775),
     .A(_04701_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4777 (.Y(net4776),
@@ -104005,7 +103992,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4786 (.Y(net4785),
     .A(_06210_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4787 (.Y(net4786),
-    .A(net6480));
+    .A(net6481));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4788 (.Y(net4787),
     .A(_05576_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4789 (.Y(net4788),
@@ -104107,7 +104094,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4837 (.Y(net4836),
     .A(_06134_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4838 (.Y(net4837),
-    .A(net5718));
+    .A(net5719));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4839 (.Y(net4838),
     .A(_06234_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4840 (.Y(net4839),
@@ -104181,7 +104168,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4874 (.Y(net4873),
     .A(_05644_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4875 (.Y(net4874),
-    .A(net5878));
+    .A(net5879));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4876 (.Y(net4875),
     .A(_04963_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4877 (.Y(net4876),
@@ -104343,7 +104330,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4955 (.Y(net4954),
     .A(_05979_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4956 (.Y(net4955),
-    .A(net5909));
+    .A(net5910));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4957 (.Y(net4956),
     .A(_04327_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4958 (.Y(net4957),
@@ -104365,7 +104352,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4966 (.Y(net4965),
     .A(_04937_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4967 (.Y(net4966),
-    .A(net5876));
+    .A(net5877));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4968 (.Y(net4967),
     .A(_05571_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4969 (.Y(net4968),
@@ -104373,7 +104360,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4970 (.Y(net4969),
     .A(_06253_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4971 (.Y(net4970),
-    .A(net6107));
+    .A(net6108));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4972 (.Y(net4971),
     .A(_05147_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4973 (.Y(net4972),
@@ -104409,15 +104396,15 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4988 (.Y(net4987),
     .A(_05064_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4989 (.Y(net4988),
-    .A(net5676));
+    .A(net5677));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4990 (.Y(net4989),
-    .A(net5714));
+    .A(net5715));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4991 (.Y(net4990),
     .A(_05939_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4992 (.Y(net4991),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.addr_d[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4993 (.Y(net4992),
-    .A(net5685));
+    .A(net5686));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4994 (.Y(net4993),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.oe_shift_reg_q[4] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold4995 (.Y(net4994),
@@ -104459,7 +104446,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5013 (.Y(net5012),
     .A(_02159_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5014 (.Y(net5013),
-    .A(net5675));
+    .A(net5676));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5015 (.Y(net5014),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[41] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5016 (.Y(net5015),
@@ -104499,7 +104486,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5033 (.Y(net5032),
     .A(_05969_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5034 (.Y(net5033),
-    .A(net5667));
+    .A(net5668));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5035 (.Y(net5034),
     .A(net5055));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5036 (.Y(net5035),
@@ -104523,7 +104510,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5045 (.Y(net5044),
     .A(_06030_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5046 (.Y(net5045),
-    .A(net5668));
+    .A(net5669));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5047 (.Y(net5046),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[268] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5048 (.Y(net5047),
@@ -104533,7 +104520,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5050 (.Y(net5049),
     .A(_06057_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5051 (.Y(net5050),
-    .A(net5657));
+    .A(net5658));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5052 (.Y(net5051),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[257] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5053 (.Y(net5052),
@@ -104551,21 +104538,21 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5059 (.Y(net5058),
     .A(_05214_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5060 (.Y(net5059),
-    .A(net5659));
+    .A(net5660));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5061 (.Y(net5060),
-    .A(net5652));
+    .A(net5653));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5062 (.Y(net5061),
     .A(\i_chip_core.usb.sw_rdata_hold[4] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5063 (.Y(net5062),
     .A(_05042_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5064 (.Y(net5063),
-    .A(net5662));
+    .A(net5663));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5065 (.Y(net5064),
-    .A(net5796));
+    .A(net5797));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5066 (.Y(net5065),
-    .A(net5674));
+    .A(net5675));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5067 (.Y(net5066),
-    .A(net5682));
+    .A(net5683));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5068 (.Y(net5067),
     .A(\i_chip_core.usb.u_usbdev.u_reg.configin_2_sending_2_qs ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5069 (.Y(net5068),
@@ -104583,15 +104570,15 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5075 (.Y(net5074),
     .A(_06076_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5076 (.Y(net5075),
-    .A(net5658));
+    .A(net5659));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5077 (.Y(net5076),
-    .A(net5683));
+    .A(net5684));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5078 (.Y(net5077),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.rx_data_len_q[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5079 (.Y(net5078),
     .A(_06141_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5080 (.Y(net5079),
-    .A(net5735));
+    .A(net5736));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5081 (.Y(net5080),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[12] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5082 (.Y(net5081),
@@ -104601,11 +104588,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5084 (.Y(net5083),
     .A(_04908_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5085 (.Y(net5084),
-    .A(net5694));
+    .A(net5695));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5086 (.Y(net5085),
-    .A(net5710));
+    .A(net5711));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5087 (.Y(net5086),
-    .A(net5800));
+    .A(net5801));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5088 (.Y(net5087),
     .A(\i_chip_core.usb.sw_rdata_hold[13] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5089 (.Y(net5088),
@@ -104615,15 +104602,15 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5091 (.Y(net5090),
     .A(_04536_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5092 (.Y(net5091),
-    .A(net5712));
+    .A(net5713));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5093 (.Y(net5092),
     .A(_06101_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5094 (.Y(net5093),
-    .A(net5678));
+    .A(net5679));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5095 (.Y(net5094),
-    .A(net5703));
+    .A(net5704));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5096 (.Y(net5095),
-    .A(net5716));
+    .A(net5717));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5097 (.Y(net5096),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_get_addr[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5098 (.Y(net5097),
@@ -104635,13 +104622,13 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5101 (.Y(net5100),
     .A(_06182_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5102 (.Y(net5101),
-    .A(net5766));
+    .A(net5767));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5103 (.Y(net5102),
-    .A(net5745));
+    .A(net5746));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5104 (.Y(net5103),
     .A(\i_chip_core.u_ztimer.spi_device.s_core.state[1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5105 (.Y(net5104),
-    .A(net5688));
+    .A(net5689));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5106 (.Y(net5105),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[13] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5107 (.Y(net5106),
@@ -104655,31 +104642,31 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5111 (.Y(net5110),
     .A(_04065_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5112 (.Y(net5111),
-    .A(net5728));
+    .A(net5729));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5113 (.Y(net5112),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data_put ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5114 (.Y(net5113),
-    .A(net5733));
+    .A(net5734));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5115 (.Y(net5114),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[6] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5116 (.Y(net5115),
     .A(_06070_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5117 (.Y(net5116),
-    .A(net5748));
+    .A(net5749));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5118 (.Y(net5117),
-    .A(net5656));
+    .A(net5657));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5119 (.Y(net5118),
-    .A(net5774));
+    .A(net5775));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5120 (.Y(net5119),
-    .A(net5738));
+    .A(net5739));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5121 (.Y(net5120),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.dp_eop_q[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5122 (.Y(net5121),
     .A(_06036_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5123 (.Y(net5122),
-    .A(net5779));
+    .A(net5780));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5124 (.Y(net5123),
-    .A(net5823));
+    .A(net5824));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5125 (.Y(net5124),
     .A(_01704_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5126 (.Y(net5125),
@@ -104687,15 +104674,15 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5127 (.Y(net5126),
     .A(_02467_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5128 (.Y(net5127),
-    .A(net5730));
+    .A(net5731));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5129 (.Y(net5128),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[7] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5130 (.Y(net5129),
     .A(_06068_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5131 (.Y(net5130),
-    .A(net5680));
+    .A(net5681));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5132 (.Y(net5131),
-    .A(net5746));
+    .A(net5747));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5133 (.Y(net5132),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[29] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5134 (.Y(net5133),
@@ -104713,9 +104700,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5140 (.Y(net5139),
     .A(_04233_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5141 (.Y(net5140),
-    .A(net5832));
+    .A(net5833));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5142 (.Y(net5141),
-    .A(net6030));
+    .A(net6031));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5143 (.Y(net5142),
     .A(_06135_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5144 (.Y(net5143),
@@ -104727,23 +104714,23 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5147 (.Y(net5146),
     .A(_06167_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5148 (.Y(net5147),
-    .A(net5826));
+    .A(net5827));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5149 (.Y(net5148),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5150 (.Y(net5149),
     .A(_05194_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5151 (.Y(net5150),
-    .A(net5788));
+    .A(net5789));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5152 (.Y(net5151),
-    .A(net5898));
+    .A(net5899));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5153 (.Y(net5152),
-    .A(net5857));
+    .A(net5858));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5154 (.Y(net5153),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_state_q[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5155 (.Y(net5154),
     .A(_04318_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5156 (.Y(net5155),
-    .A(net5853));
+    .A(net5854));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5157 (.Y(net5156),
     .A(_02958_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5158 (.Y(net5157),
@@ -104769,11 +104756,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5168 (.Y(net5167),
     .A(_04269_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5169 (.Y(net5168),
-    .A(net5835));
+    .A(net5836));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5170 (.Y(net5169),
-    .A(net5848));
+    .A(net5849));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5171 (.Y(net5170),
-    .A(net5812));
+    .A(net5813));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5172 (.Y(net5171),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missed_sof_count[1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5173 (.Y(net5172),
@@ -104781,7 +104768,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5174 (.Y(net5173),
     .A(_05602_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5175 (.Y(net5174),
-    .A(net5865));
+    .A(net5866));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5176 (.Y(net5175),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_put_addr[5] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5177 (.Y(net5176),
@@ -104803,7 +104790,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5185 (.Y(net5184),
     .A(_04995_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5186 (.Y(net5185),
-    .A(net6045));
+    .A(net6046));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5187 (.Y(net5186),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc5_q[1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5188 (.Y(net5187),
@@ -104811,31 +104798,31 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5189 (.Y(net5188),
     .A(_04721_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5190 (.Y(net5189),
-    .A(net5854));
+    .A(net5855));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5191 (.Y(net5190),
-    .A(net5927));
+    .A(net5928));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5192 (.Y(net5191),
-    .A(net5817));
+    .A(net5818));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5193 (.Y(net5192),
-    .A(net5808));
+    .A(net5809));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5194 (.Y(net5193),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[15] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5195 (.Y(net5194),
     .A(_06052_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5196 (.Y(net5195),
-    .A(net6561));
+    .A(net6562));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5197 (.Y(net5196),
     .A(_04251_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5198 (.Y(net5197),
     .A(_04253_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5199 (.Y(net5198),
-    .A(net6066));
+    .A(net6067));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5200 (.Y(net5199),
     .A(_01775_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5201 (.Y(net5200),
-    .A(net6035));
+    .A(net6036));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5202 (.Y(net5201),
-    .A(net5851));
+    .A(net5852));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5203 (.Y(net5202),
     .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.fifo_rptr[1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5204 (.Y(net5203),
@@ -104851,21 +104838,21 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5209 (.Y(net5208),
     .A(\i_chip_core.usb.u_usbdev.frame[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5210 (.Y(net5209),
-    .A(net6033));
+    .A(net6034));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5211 (.Y(net5210),
     .A(_06104_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5212 (.Y(net5211),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.diff_state_q[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5213 (.Y(net5212),
-    .A(net6014));
+    .A(net6015));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5214 (.Y(net5213),
     .A(_06213_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5215 (.Y(net5214),
-    .A(net5933));
+    .A(net5934));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5216 (.Y(net5215),
-    .A(net5915));
+    .A(net5916));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5217 (.Y(net5216),
-    .A(net5850));
+    .A(net5851));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5218 (.Y(net5217),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5219 (.Y(net5218),
@@ -104875,13 +104862,13 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5221 (.Y(net5220),
     .A(_04467_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5222 (.Y(net5221),
-    .A(net5882));
+    .A(net5883));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5223 (.Y(net5222),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.se0_shift_reg_q[6] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5224 (.Y(net5223),
     .A(_04491_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5225 (.Y(net5224),
-    .A(net6002));
+    .A(net6003));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5226 (.Y(net5225),
     .A(_06039_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5227 (.Y(net5226),
@@ -104899,17 +104886,17 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5233 (.Y(net5232),
     .A(_04297_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5234 (.Y(net5233),
-    .A(net6008));
+    .A(net6009));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5235 (.Y(net5234),
     .A(_06091_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5236 (.Y(net5235),
-    .A(net5866));
+    .A(net5867));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5237 (.Y(net5236),
     .A(_04243_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5238 (.Y(net5237),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[15] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5239 (.Y(net5238),
-    .A(net5922));
+    .A(net5923));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5240 (.Y(net5239),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bitstuff_q4 ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5241 (.Y(net5240),
@@ -104917,7 +104904,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5242 (.Y(net5241),
     .A(_05960_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5243 (.Y(net5242),
-    .A(net6242));
+    .A(net6243));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5244 (.Y(net5243),
     .A(_04246_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5245 (.Y(net5244),
@@ -104929,13 +104916,13 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5248 (.Y(net5247),
     .A(_04188_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5249 (.Y(net5248),
-    .A(net5819));
+    .A(net5820));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5250 (.Y(net5249),
     .A(\i_chip_core.usb.u_usbdev.avsetup_rready ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5251 (.Y(net5250),
     .A(_05899_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5252 (.Y(net5251),
-    .A(net6001));
+    .A(net6002));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5253 (.Y(net5252),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.out_xact_state[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5254 (.Y(net5253),
@@ -104949,11 +104936,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5258 (.Y(net5257),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missed_sof_count[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5259 (.Y(net5258),
-    .A(net6031));
+    .A(net6032));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5260 (.Y(net5259),
-    .A(net5900));
+    .A(net5901));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5261 (.Y(net5260),
-    .A(net6036));
+    .A(net6037));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5262 (.Y(net5261),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[69] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5263 (.Y(net5262),
@@ -104963,17 +104950,17 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5265 (.Y(net5264),
     .A(_03877_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5266 (.Y(net5265),
-    .A(net5966));
+    .A(net5967));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5267 (.Y(net5266),
-    .A(net5849));
+    .A(net5850));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5268 (.Y(net5267),
     .A(\i_chip_core.usb.u_usbdev.frame[10] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5269 (.Y(net5268),
     .A(_03981_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5270 (.Y(net5269),
-    .A(net5944));
+    .A(net5945));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5271 (.Y(net5270),
-    .A(net6054));
+    .A(net6055));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5272 (.Y(net5271),
     .A(_05434_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5273 (.Y(net5272),
@@ -104989,7 +104976,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5278 (.Y(net5277),
     .A(_06243_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5279 (.Y(net5278),
-    .A(net6015));
+    .A(net6016));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5280 (.Y(net5279),
     .A(_05956_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5281 (.Y(net5280),
@@ -104997,7 +104984,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5282 (.Y(net5281),
     .A(_04270_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5283 (.Y(net5282),
-    .A(net6022));
+    .A(net6023));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5284 (.Y(net5283),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5285 (.Y(net5284),
@@ -105023,15 +105010,15 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5295 (.Y(net5294),
     .A(_03869_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5296 (.Y(net5295),
-    .A(net6021));
+    .A(net6022));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5297 (.Y(net5296),
-    .A(net5984));
+    .A(net5985));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5298 (.Y(net5297),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[213] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5299 (.Y(net5298),
     .A(_05807_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5300 (.Y(net5299),
-    .A(net6005));
+    .A(net6006));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5301 (.Y(net5300),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bit_phase_q[1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5302 (.Y(net5301),
@@ -105043,27 +105030,27 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5305 (.Y(net5304),
     .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.sck_sync[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5306 (.Y(net5305),
-    .A(net6607));
+    .A(net6608));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5307 (.Y(net5306),
-    .A(net6592));
+    .A(net6593));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5308 (.Y(net5307),
-    .A(net6051));
+    .A(net6052));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5309 (.Y(net5308),
     .A(_04214_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5310 (.Y(net5309),
-    .A(net6029));
+    .A(net6030));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5311 (.Y(net5310),
     .A(_06087_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5312 (.Y(net5311),
-    .A(net6052));
+    .A(net6053));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5313 (.Y(net5312),
-    .A(net6007));
+    .A(net6008));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5314 (.Y(net5313),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[5] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5315 (.Y(net5314),
-    .A(net5940));
+    .A(net5941));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5316 (.Y(net5315),
-    .A(net6061));
+    .A(net6062));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5317 (.Y(net5316),
     .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.u_fifo_cnt.wptr_wrap_msb ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5318 (.Y(net5317),
@@ -105071,7 +105058,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5319 (.Y(net5318),
     .A(_04175_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5320 (.Y(net5319),
-    .A(net6090));
+    .A(net6091));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5321 (.Y(net5320),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.has_data_q ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5322 (.Y(net5321),
@@ -105081,7 +105068,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5324 (.Y(net5323),
     .A(_04157_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5325 (.Y(net5324),
-    .A(net6019));
+    .A(net6020));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5326 (.Y(net5325),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_put_addr[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5327 (.Y(net5326),
@@ -105091,25 +105078,25 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5329 (.Y(net5328),
     .A(_02125_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5330 (.Y(net5329),
-    .A(net6046));
+    .A(net6047));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5331 (.Y(net5330),
-    .A(net6086));
+    .A(net6087));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5332 (.Y(net5331),
-    .A(net6055));
+    .A(net6056));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5333 (.Y(net5332),
-    .A(net5911));
+    .A(net5912));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5334 (.Y(net5333),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[217] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5335 (.Y(net5334),
-    .A(net6070));
+    .A(net6071));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5336 (.Y(net5335),
-    .A(net6084));
+    .A(net6085));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5337 (.Y(net5336),
     .A(_02652_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5338 (.Y(net5337),
     .A(_02653_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5339 (.Y(net5338),
-    .A(net6118));
+    .A(net6119));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5340 (.Y(net5339),
     .A(_02954_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5341 (.Y(net5340),
@@ -105119,17 +105106,17 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5343 (.Y(net5342),
     .A(_04058_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5344 (.Y(net5343),
-    .A(net6065));
+    .A(net6066));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5345 (.Y(net5344),
     .A(\i_chip_core.usb.u_usbdev.u_reg.configin_5_sending_5_qs ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5346 (.Y(net5345),
     .A(_04895_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5347 (.Y(net5346),
-    .A(net6218));
+    .A(net6219));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5348 (.Y(net5347),
-    .A(net6216));
+    .A(net6217));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5349 (.Y(net5348),
-    .A(net6013));
+    .A(net6014));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5350 (.Y(net5349),
     .A(_04083_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5351 (.Y(net5350),
@@ -105137,9 +105124,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5352 (.Y(net5351),
     .A(_05153_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5353 (.Y(net5352),
-    .A(net6122));
+    .A(net6123));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5354 (.Y(net5353),
-    .A(net6067));
+    .A(net6068));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5355 (.Y(net5354),
     .A(_05722_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5356 (.Y(net5355),
@@ -105149,7 +105136,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5358 (.Y(net5357),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[5] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5359 (.Y(net5358),
-    .A(net6171));
+    .A(net6172));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5360 (.Y(net5359),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[189] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5361 (.Y(net5360),
@@ -105171,9 +105158,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5369 (.Y(net5368),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[48] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5370 (.Y(net5369),
-    .A(net6083));
+    .A(net6084));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5371 (.Y(net5370),
-    .A(net6117));
+    .A(net6118));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5372 (.Y(net5371),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[46] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5373 (.Y(net5372),
@@ -105181,51 +105168,51 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5374 (.Y(net5373),
     .A(_05467_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5375 (.Y(net5374),
-    .A(net6169));
+    .A(net6170));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5376 (.Y(net5375),
-    .A(net5732));
+    .A(net5733));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5377 (.Y(net5376),
-    .A(net6124));
+    .A(net6125));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5378 (.Y(net5377),
-    .A(net6113));
+    .A(net6114));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5379 (.Y(net5378),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[4] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5380 (.Y(net5379),
     .A(_05181_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5381 (.Y(net5380),
-    .A(net5902));
+    .A(net5903));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5382 (.Y(net5381),
-    .A(net6115));
+    .A(net6116));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5383 (.Y(net5382),
-    .A(net6136));
+    .A(net6137));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5384 (.Y(net5383),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[5] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5385 (.Y(net5384),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.mem_waddr[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5386 (.Y(net5385),
-    .A(net6477));
+    .A(net6478));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5387 (.Y(net5386),
-    .A(net5646));
+    .A(net5647));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5388 (.Y(net5387),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[60] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5389 (.Y(net5388),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[76] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5390 (.Y(net5389),
-    .A(net5749));
+    .A(net5750));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5391 (.Y(net5390),
-    .A(net6222));
+    .A(net6223));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5392 (.Y(net5391),
-    .A(net6557));
+    .A(net6558));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5393 (.Y(net5392),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[216] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5394 (.Y(net5393),
     .A(\i_chip_core.u_adc_wb.ptr[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5395 (.Y(net5394),
-    .A(net6048));
+    .A(net6049));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5396 (.Y(net5395),
-    .A(net5650));
+    .A(net5651));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5397 (.Y(net5396),
-    .A(net5872));
+    .A(net5873));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5398 (.Y(net5397),
     .A(_04314_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5399 (.Y(net5398),
@@ -105235,11 +105222,11 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5401 (.Y(net5400),
     .A(_06131_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5402 (.Y(net5401),
-    .A(net5809));
+    .A(net5810));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5403 (.Y(net5402),
-    .A(net6071));
+    .A(net6072));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5404 (.Y(net5403),
-    .A(net6570));
+    .A(net6571));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5405 (.Y(net5404),
     .A(_02961_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5406 (.Y(net5405),
@@ -105253,7 +105240,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5410 (.Y(net5409),
     .A(_05798_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5411 (.Y(net5410),
-    .A(net5948));
+    .A(net5949));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5412 (.Y(net5411),
     .A(\i_chip_core.usb.u_usbdev.hw2reg[8] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5413 (.Y(net5412),
@@ -105275,9 +105262,9 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5421 (.Y(net5420),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[270] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5422 (.Y(net5421),
-    .A(net6560));
+    .A(net6561));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5423 (.Y(net5422),
-    .A(net6580));
+    .A(net6581));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5424 (.Y(net5423),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_pid[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5425 (.Y(net5424),
@@ -105295,7 +105282,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5431 (.Y(net5430),
     .A(_02085_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5432 (.Y(net5431),
-    .A(net5918));
+    .A(net5919));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5433 (.Y(net5432),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[173] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5434 (.Y(net5433),
@@ -105307,13 +105294,13 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5437 (.Y(net5436),
     .A(\i_chip_core.usb.u_usbdev.i_usbdev_iomux.i_mux_tx_oe.clk1_i ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5438 (.Y(net5437),
-    .A(net5941));
+    .A(net5942));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5439 (.Y(net5438),
     .A(\i_chip_core.usb.u_usbdev.i_usbdev_iomux.i_mux_tx_d.clk1_i ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5440 (.Y(net5439),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[193] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5441 (.Y(net5440),
-    .A(net6605));
+    .A(net6606));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5442 (.Y(net5441),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[9] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5443 (.Y(net5442),
@@ -105325,7 +105312,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5446 (.Y(net5445),
     .A(_04710_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5447 (.Y(net5446),
-    .A(net6609));
+    .A(net6610));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5448 (.Y(net5447),
     .A(\i_chip_core.usb.u_usbdev.reg2hw[273] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5449 (.Y(net5448),
@@ -105397,7 +105384,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5482 (.Y(net5481),
     .A(_02988_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5483 (.Y(net5482),
-    .A(net5994));
+    .A(net5995));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5484 (.Y(net5483),
     .A(_02931_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5485 (.Y(net5484),
@@ -105435,15 +105422,15 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5501 (.Y(net5500),
     .A(_03994_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5502 (.Y(net5501),
-    .A(net5655));
+    .A(net5656));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5503 (.Y(net5502),
-    .A(net5684));
+    .A(net5685));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5504 (.Y(net5503),
-    .A(net5702));
+    .A(net5703));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5505 (.Y(net5504),
-    .A(net5663));
+    .A(net5664));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5506 (.Y(net5505),
-    .A(net5729));
+    .A(net5730));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5507 (.Y(net5506),
     .A(_02964_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5508 (.Y(net5507),
@@ -105451,21 +105438,21 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5509 (.Y(net5508),
     .A(_02939_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5510 (.Y(net5509),
-    .A(net5752));
+    .A(net5753));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5511 (.Y(net5510),
-    .A(net5717));
+    .A(net5718));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5512 (.Y(net5511),
-    .A(net5737));
+    .A(net5738));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5513 (.Y(net5512),
     .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[28] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5514 (.Y(net5513),
-    .A(net5818));
+    .A(net5819));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5515 (.Y(net5514),
-    .A(net5793));
+    .A(net5794));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5516 (.Y(net5515),
-    .A(net5822));
+    .A(net5823));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5517 (.Y(net5516),
-    .A(net5814));
+    .A(net5815));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5518 (.Y(net5517),
     .A(_02983_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5519 (.Y(net5518),
@@ -105475,7 +105462,7 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5521 (.Y(net5520),
     .A(_02926_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5522 (.Y(net5521),
-    .A(net6509));
+    .A(net6510));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5523 (.Y(net5522),
     .A(_02933_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5524 (.Y(net5523),
@@ -105505,1946 +105492,1946 @@ module chip_top (clk_PAD,
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5536 (.Y(net5535),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_timer_q[5] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5537 (.Y(net5536),
-    .A(net6432));
+    .A(net6433));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5538 (.Y(net5537),
-    .A(net6302));
+    .A(net6303));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5539 (.Y(net5538),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5644 (.Y(net5643),
-    .A(_03975_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5645 (.Y(net5644),
-    .A(_03976_));
+    .A(_03975_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5646 (.Y(net5645),
-    .A(_02961_));
+    .A(_03976_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5647 (.Y(net5646),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[215] ));
+    .A(_02961_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5648 (.Y(net5647),
-    .A(_03069_));
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[215] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5649 (.Y(net5648),
-    .A(_03881_));
+    .A(_03069_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5650 (.Y(net5649),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[15] ));
+    .A(_03881_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5651 (.Y(net5650),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.rx_data_len_q[2] ));
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[15] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5652 (.Y(net5651),
-    .A(_05932_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.rx_data_len_q[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5653 (.Y(net5652),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[209] ));
+    .A(_05932_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5654 (.Y(net5653),
-    .A(\i_chip_core.usb.u_usbdev.intr_host_lost.reg2hw_intr_state_q_i ));
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[209] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5655 (.Y(net5654),
-    .A(_05848_));
+    .A(\i_chip_core.usb.u_usbdev.intr_host_lost.reg2hw_intr_state_q_i ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5656 (.Y(net5655),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_newpkt ));
+    .A(_05848_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5657 (.Y(net5656),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[54] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_newpkt ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5658 (.Y(net5657),
-    .A(\i_chip_core.usb.u_usbdev.in_buf[25] ));
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[54] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5659 (.Y(net5658),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[220] ));
+    .A(\i_chip_core.usb.u_usbdev.in_buf[25] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5660 (.Y(net5659),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[207] ));
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[220] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5661 (.Y(net5660),
-    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.bit_cnt[0] ));
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[207] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5662 (.Y(net5661),
-    .A(_02825_));
+    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.bit_cnt[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5663 (.Y(net5662),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[219] ));
+    .A(_02825_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5664 (.Y(net5663),
-    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.mosi_sync[1] ));
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[219] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5665 (.Y(net5664),
-    .A(\i_chip_core.usb.u_usbdev.ns_cnt[2] ));
+    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.mosi_sync[1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5666 (.Y(net5665),
-    .A(_00093_));
+    .A(\i_chip_core.usb.u_usbdev.ns_cnt[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5667 (.Y(net5666),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_timer_q[3] ));
+    .A(_00093_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5668 (.Y(net5667),
-    .A(\i_chip_core.usb.u_usbdev.in_buf[18] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_timer_q[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5669 (.Y(net5668),
-    .A(\i_chip_core.usb.u_usbdev.in_size[16] ));
+    .A(\i_chip_core.usb.u_usbdev.in_buf[18] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5670 (.Y(net5669),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.fifo_wptr[0] ));
+    .A(\i_chip_core.usb.u_usbdev.in_size[16] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5671 (.Y(net5670),
-    .A(_05678_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.fifo_wptr[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5672 (.Y(net5671),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data[2] ));
+    .A(_05678_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5673 (.Y(net5672),
-    .A(_05223_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5674 (.Y(net5673),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.addr_d[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5674 (.Y(net5673),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5675 (.Y(net5674),
-    .A(\i_chip_core.usb.u_usbdev.in_buf[16] ));
+    .A(_05223_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5676 (.Y(net5675),
-    .A(\i_chip_core.usb.u_usbdev.in_size[19] ));
+    .A(\i_chip_core.usb.u_usbdev.in_buf[16] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5677 (.Y(net5676),
-    .A(\i_chip_core.usb.u_usbdev.intr_hw_pkt_received.reg2hw_intr_enable_q_i ));
+    .A(\i_chip_core.usb.u_usbdev.in_size[19] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5678 (.Y(net5677),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[56] ));
+    .A(\i_chip_core.usb.u_usbdev.intr_hw_pkt_received.reg2hw_intr_enable_q_i ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5679 (.Y(net5678),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[43] ));
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[56] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5680 (.Y(net5679),
-    .A(_04777_));
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[43] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5681 (.Y(net5680),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_rst_timer_q[0] ));
+    .A(_04777_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5682 (.Y(net5681),
-    .A(_06139_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_rst_timer_q[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5683 (.Y(net5682),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[25] ));
+    .A(_06139_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5684 (.Y(net5683),
-    .A(\i_chip_core.usb.u_usbdev.in_buf[19] ));
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[25] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5685 (.Y(net5684),
-    .A(\i_chip_core.usb.u_usbdev.i_usbdev_iomux.cdc_io_to_usb.intq[2] ));
+    .A(\i_chip_core.usb.u_usbdev.in_buf[19] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5686 (.Y(net5685),
-    .A(\i_chip_core.usb.u_usbdev.intr_hw_pkt_sent.reg2hw_intr_enable_q_i ));
+    .A(\i_chip_core.usb.u_usbdev.i_usbdev_iomux.cdc_io_to_usb.intq[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5687 (.Y(net5686),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data[3] ));
+    .A(\i_chip_core.usb.u_usbdev.intr_hw_pkt_sent.reg2hw_intr_enable_q_i ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5688 (.Y(net5687),
-    .A(_05055_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5689 (.Y(net5688),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[37] ));
+    .A(_05055_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5690 (.Y(net5689),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.token_payload_done ));
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[37] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5691 (.Y(net5690),
-    .A(_04698_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.token_payload_done ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5692 (.Y(net5691),
-    .A(_06111_));
+    .A(_04698_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5693 (.Y(net5692),
-    .A(\i_chip_core.u_adc_wb.out_r[1] ));
+    .A(_06111_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5694 (.Y(net5693),
-    .A(_03756_));
+    .A(\i_chip_core.u_adc_wb.out_r[1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5695 (.Y(net5694),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[223] ));
+    .A(_03756_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5696 (.Y(net5695),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[10] ));
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[223] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5697 (.Y(net5696),
-    .A(\i_chip_core.usb.u_usbdev.intr_rx_pid_err.reg2hw_intr_state_q_i ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[10] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5698 (.Y(net5697),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_rst_state_q[2] ));
+    .A(\i_chip_core.usb.u_usbdev.intr_rx_pid_err.reg2hw_intr_state_q_i ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5699 (.Y(net5698),
-    .A(_05431_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_rst_state_q[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5700 (.Y(net5699),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[45] ));
+    .A(_05431_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5701 (.Y(net5700),
-    .A(_04749_));
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[45] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5702 (.Y(net5701),
-    .A(_04935_));
+    .A(_04749_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5703 (.Y(net5702),
-    .A(\i_chip_core.usb.u_usbdev.i_usbdev_iomux.cdc_io_to_usb.intq[3] ));
+    .A(_04935_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5704 (.Y(net5703),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[53] ));
+    .A(\i_chip_core.usb.u_usbdev.i_usbdev_iomux.cdc_io_to_usb.intq[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5705 (.Y(net5704),
-    .A(\i_chip_core.usb.u_usbdev.i_usbdev_iomux.i_mux_tx_d.sel_i ));
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[53] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5706 (.Y(net5705),
-    .A(_04061_));
+    .A(\i_chip_core.usb.u_usbdev.i_usbdev_iomux.i_mux_tx_d.sel_i ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5707 (.Y(net5706),
-    .A(_04321_));
+    .A(_04061_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5708 (.Y(net5707),
-    .A(_04323_));
+    .A(_04321_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5709 (.Y(net5708),
-    .A(_00072_));
+    .A(_04323_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5710 (.Y(net5709),
-    .A(\i_chip_core.usb.u_usbdev.event_ign_avsetup ));
+    .A(_00072_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5711 (.Y(net5710),
-    .A(\i_chip_core.usb.sw_rdata_hold[9] ));
+    .A(\i_chip_core.usb.u_usbdev.event_ign_avsetup ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5712 (.Y(net5711),
-    .A(_05182_));
+    .A(\i_chip_core.usb.sw_rdata_hold[9] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5713 (.Y(net5712),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data[1] ));
+    .A(_05182_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5714 (.Y(net5713),
-    .A(_06162_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data[1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5715 (.Y(net5714),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data[4] ));
+    .A(_06162_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5716 (.Y(net5715),
-    .A(_05730_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data[4] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5717 (.Y(net5716),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[221] ));
+    .A(_05730_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5718 (.Y(net5717),
-    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.sck_sync[0] ));
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[221] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5719 (.Y(net5718),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_d[5] ));
+    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.sck_sync[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5720 (.Y(net5719),
-    .A(_04675_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_d[5] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5721 (.Y(net5720),
-    .A(\i_chip_core.usb.u_usbdev.cfg_pinflip ));
+    .A(_04675_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5722 (.Y(net5721),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data[4] ));
+    .A(\i_chip_core.usb.u_usbdev.cfg_pinflip ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5723 (.Y(net5722),
-    .A(_04961_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data[4] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5724 (.Y(net5723),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data[3] ));
+    .A(_04961_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5725 (.Y(net5724),
-    .A(_05500_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5726 (.Y(net5725),
-    .A(\i_chip_core.usb.u_usbdev.u_ctr_errors.endpoints ));
+    .A(_05500_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5727 (.Y(net5726),
-    .A(_05185_));
+    .A(\i_chip_core.usb.u_usbdev.u_ctr_errors.endpoints ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5728 (.Y(net5727),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[7] ));
+    .A(_05185_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5729 (.Y(net5728),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[208] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[7] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5730 (.Y(net5729),
-    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.cs_sync[0] ));
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[208] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5731 (.Y(net5730),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data[6] ));
+    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.cs_sync[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5732 (.Y(net5731),
-    .A(_06161_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data[6] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5733 (.Y(net5732),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[28] ));
+    .A(_06161_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5734 (.Y(net5733),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[58] ));
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[28] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5735 (.Y(net5734),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data[5] ));
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[58] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5736 (.Y(net5735),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[0] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data[5] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5737 (.Y(net5736),
-    .A(_05964_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5738 (.Y(net5737),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.filter_se0.stored_vector_d[2] ));
+    .A(_05964_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5739 (.Y(net5738),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.state_q[1] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.filter_se0.stored_vector_d[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5740 (.Y(net5739),
-    .A(_04257_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.state_q[1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5741 (.Y(net5740),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[6] ));
+    .A(_04257_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5742 (.Y(net5741),
-    .A(_06223_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[6] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5743 (.Y(net5742),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[70] ));
+    .A(_06223_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5744 (.Y(net5743),
-    .A(_04670_));
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[70] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5745 (.Y(net5744),
-    .A(\i_chip_core.u_adc_wb.buffer[8][1] ));
+    .A(_04670_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5746 (.Y(net5745),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[264] ));
+    .A(\i_chip_core.u_adc_wb.buffer[8][1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5747 (.Y(net5746),
-    .A(\i_chip_core.usb.sw_rdata_hold[17] ));
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[264] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5748 (.Y(net5747),
-    .A(_05213_));
+    .A(\i_chip_core.usb.sw_rdata_hold[17] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5749 (.Y(net5748),
-    .A(\i_chip_core.usb.u_usbdev.in_size[33] ));
+    .A(_05213_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5750 (.Y(net5749),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[191] ));
+    .A(\i_chip_core.usb.u_usbdev.in_size[33] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5751 (.Y(net5750),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[0] ));
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[191] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5752 (.Y(net5751),
-    .A(_04913_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5753 (.Y(net5752),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.filter_pwr_sense.stored_vector_d[2] ));
+    .A(_04913_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5754 (.Y(net5753),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_put_addr[1] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.filter_pwr_sense.stored_vector_d[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5755 (.Y(net5754),
-    .A(_05219_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_put_addr[1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5756 (.Y(net5755),
-    .A(_05228_));
+    .A(_05219_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5757 (.Y(net5756),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[47] ));
+    .A(_05228_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5758 (.Y(net5757),
-    .A(_04766_));
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[47] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5759 (.Y(net5758),
-    .A(_05991_));
+    .A(_04766_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5760 (.Y(net5759),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[13] ));
+    .A(_05991_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5761 (.Y(net5760),
-    .A(_04992_));
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[13] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5762 (.Y(net5761),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[7] ));
+    .A(_04992_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5763 (.Y(net5762),
-    .A(_04382_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[7] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5764 (.Y(net5763),
-    .A(_04383_));
+    .A(_04382_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5765 (.Y(net5764),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data[6] ));
+    .A(_04383_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5766 (.Y(net5765),
-    .A(_05488_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data[6] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5767 (.Y(net5766),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[9] ));
+    .A(_05488_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5768 (.Y(net5767),
-    .A(_06063_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[9] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5769 (.Y(net5768),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[217] ));
+    .A(_06063_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5770 (.Y(net5769),
-    .A(_05650_));
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[217] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5771 (.Y(net5770),
-    .A(_05651_));
+    .A(_05650_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5772 (.Y(net5771),
-    .A(_05652_));
+    .A(_05651_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5773 (.Y(net5772),
-    .A(_05653_));
+    .A(_05652_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5774 (.Y(net5773),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.full_pid_q[0] ));
+    .A(_05653_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5775 (.Y(net5774),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[36] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.full_pid_q[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5776 (.Y(net5775),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_timer_q[7] ));
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[36] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5777 (.Y(net5776),
-    .A(_06229_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_timer_q[7] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5778 (.Y(net5777),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data_put ));
+    .A(_06229_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5779 (.Y(net5778),
-    .A(_05791_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data_put ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5780 (.Y(net5779),
-    .A(\i_chip_core.usb.sw_rdata_hold[6] ));
+    .A(_05791_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5781 (.Y(net5780),
-    .A(_05188_));
+    .A(\i_chip_core.usb.sw_rdata_hold[6] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5782 (.Y(net5781),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_put_addr[5] ));
+    .A(_05188_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5783 (.Y(net5782),
-    .A(_05150_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_put_addr[5] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5784 (.Y(net5783),
-    .A(\i_chip_core.usb.u_usbdev.ns_cnt[5] ));
+    .A(_05150_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5785 (.Y(net5784),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[1] ));
+    .A(\i_chip_core.usb.u_usbdev.ns_cnt[5] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5786 (.Y(net5785),
-    .A(_02539_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5787 (.Y(net5786),
-    .A(_02540_));
+    .A(_02539_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5788 (.Y(net5787),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[51] ));
+    .A(_02540_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5789 (.Y(net5788),
-    .A(\i_chip_core.usb.u_usbdev.i_usbdev_iomux.i_mux_tx_se0.clk1_i ));
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[51] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5790 (.Y(net5789),
-    .A(\i_chip_core.usb.u_usbdev.frame[2] ));
+    .A(\i_chip_core.usb.u_usbdev.i_usbdev_iomux.i_mux_tx_se0.clk1_i ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5791 (.Y(net5790),
-    .A(_03036_));
+    .A(\i_chip_core.usb.u_usbdev.frame[2] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5792 (.Y(net5791),
-    .A(_03040_));
+    .A(_03036_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5793 (.Y(net5792),
-    .A(_03045_));
+    .A(_03040_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5794 (.Y(net5793),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.filter_se0.stored_vector_d[4] ));
+    .A(_03045_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5795 (.Y(net5794),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[9] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.filter_se0.stored_vector_d[4] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5796 (.Y(net5795),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[7] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[9] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5797 (.Y(net5796),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_d[3] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[7] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5798 (.Y(net5797),
-    .A(_02964_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_d[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5799 (.Y(net5798),
-    .A(_06144_));
+    .A(_02964_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5800 (.Y(net5799),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_timer_q[8] ));
+    .A(_06144_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5801 (.Y(net5800),
-    .A(\i_chip_core.usb.sw_rdata_hold[7] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_timer_q[8] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5802 (.Y(net5801),
-    .A(_05201_));
+    .A(\i_chip_core.usb.sw_rdata_hold[7] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5803 (.Y(net5802),
-    .A(\i_chip_core.usb.u_usbdev.in_buf[11] ));
+    .A(_05201_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5804 (.Y(net5803),
-    .A(\i_chip_core.u_adc_wb.buffer[24][0] ));
+    .A(\i_chip_core.usb.u_usbdev.in_buf[11] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5805 (.Y(net5804),
-    .A(_02498_));
+    .A(\i_chip_core.u_adc_wb.buffer[24][0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5806 (.Y(net5805),
-    .A(_02502_));
+    .A(_02498_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5807 (.Y(net5806),
-    .A(_02503_));
+    .A(_02502_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5808 (.Y(net5807),
-    .A(_02513_));
+    .A(_02503_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5809 (.Y(net5808),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.filter_pwr_sense.stored_vector_d[5] ));
+    .A(_02513_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5810 (.Y(net5809),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[215] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.filter_pwr_sense.stored_vector_d[5] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5811 (.Y(net5810),
-    .A(_04276_));
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[215] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5812 (.Y(net5811),
-    .A(_00012_));
+    .A(_04276_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5813 (.Y(net5812),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.se0_shift_reg_q[4] ));
+    .A(_00012_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5814 (.Y(net5813),
-    .A(_04485_));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.se0_shift_reg_q[4] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5815 (.Y(net5814),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.filter_se0.stored_vector_d[3] ));
+    .A(_04485_));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5816 (.Y(net5815),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data[0] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.filter_se0.stored_vector_d[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5817 (.Y(net5816),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[0] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5818 (.Y(net5817),
-    .A(\i_chip_core.usb.u_usbdev.in_buf[17] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5819 (.Y(net5818),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.filter_pwr_sense.stored_vector_d[3] ));
+    .A(\i_chip_core.usb.u_usbdev.in_buf[17] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5820 (.Y(net5819),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[1] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.filter_pwr_sense.stored_vector_d[3] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5821 (.Y(net5820),
-    .A(\i_chip_core.u_ztimer.spi_device.s_core.byte_cnt[1] ));
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[1] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5822 (.Y(net5821),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[8] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5823 (.Y(net5822),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.filter_se0.stored_vector_d[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5824 (.Y(net5823),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.in_xact_state[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5825 (.Y(net5824),
-    .A(_02020_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5826 (.Y(net5825),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[7] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5827 (.Y(net5826),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[260] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5828 (.Y(net5827),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_get_addr[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5829 (.Y(net5828),
-    .A(\i_chip_core.usb.u_usbdev.host_lost ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5830 (.Y(net5829),
-    .A(_04822_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5831 (.Y(net5830),
-    .A(_04823_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5832 (.Y(net5831),
-    .A(_04824_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5833 (.Y(net5832),
-    .A(\i_chip_core.usb.u_usbdev.in_buf[20] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5834 (.Y(net5833),
-    .A(\i_chip_core.usb.u_usbdev.frame[6] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5835 (.Y(net5834),
-    .A(_03101_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5836 (.Y(net5835),
-    .A(\i_chip_core.usb.u_usbdev.in_buf[13] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5837 (.Y(net5836),
-    .A(_05978_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5838 (.Y(net5837),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5839 (.Y(net5838),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.fifo_rptr[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5840 (.Y(net5839),
-    .A(_05683_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5841 (.Y(net5840),
-    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.tx_data[7] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5842 (.Y(net5841),
-    .A(_03755_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5843 (.Y(net5842),
-    .A(\i_chip_core.usb.u_usbdev.connect_en ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5844 (.Y(net5843),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[14] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5845 (.Y(net5844),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_get_addr[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5846 (.Y(net5845),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5847 (.Y(net5846),
-    .A(_05973_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5848 (.Y(net5847),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5849 (.Y(net5848),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[211] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5850 (.Y(net5849),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.u_fifo_cnt.rptr_wrap_msb ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5851 (.Y(net5850),
-    .A(\i_chip_core.usb.u_usbdev.in_buf[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5852 (.Y(net5851),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[261] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5853 (.Y(net5852),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.out_xact_state[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5854 (.Y(net5853),
-    .A(\i_chip_core.usb.u_usbdev.in_buf[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5855 (.Y(net5854),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[262] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5856 (.Y(net5855),
-    .A(_02190_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5857 (.Y(net5856),
-    .A(_02957_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5858 (.Y(net5857),
-    .A(\i_chip_core.usb.sw_rdata_hold[12] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5859 (.Y(net5858),
-    .A(_05199_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5860 (.Y(net5859),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5861 (.Y(net5860),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.mem_waddr[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5862 (.Y(net5861),
-    .A(_05888_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5863 (.Y(net5862),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[75] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5864 (.Y(net5863),
-    .A(\i_chip_core.usb.u_usbdev.gen_event.q_sync_q[3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5865 (.Y(net5864),
-    .A(_05830_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5866 (.Y(net5865),
-    .A(\i_chip_core.usb.u_usbdev.intr_link_reset.reg2hw_intr_enable_q_i ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5867 (.Y(net5866),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.out_state_q[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5868 (.Y(net5867),
-    .A(_04247_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5869 (.Y(net5868),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.oe_shift_reg_q[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5870 (.Y(net5869),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5871 (.Y(net5870),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.oe_shift_reg_q[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5872 (.Y(net5871),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[11] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5873 (.Y(net5872),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.packet_valid_q ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5874 (.Y(net5873),
-    .A(_04821_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5875 (.Y(net5874),
-    .A(_05989_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5876 (.Y(net5875),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc5_q[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5877 (.Y(net5876),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5878 (.Y(net5877),
-    .A(_05954_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5879 (.Y(net5878),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.diff_state_q[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5880 (.Y(net5879),
-    .A(_04709_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5881 (.Y(net5880),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[76] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5882 (.Y(net5881),
-    .A(_04290_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5883 (.Y(net5882),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[34] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5884 (.Y(net5883),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5885 (.Y(net5884),
-    .A(_05697_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5886 (.Y(net5885),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_count_q[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5887 (.Y(net5886),
-    .A(_05436_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5888 (.Y(net5887),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_timer_q[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5889 (.Y(net5888),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[11] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5890 (.Y(net5889),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[12] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5891 (.Y(net5890),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_pid[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5892 (.Y(net5891),
-    .A(_03940_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5893 (.Y(net5892),
-    .A(_03941_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5894 (.Y(net5893),
-    .A(_03942_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5895 (.Y(net5894),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_put_addr[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5896 (.Y(net5895),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5897 (.Y(net5896),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_state_q[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5898 (.Y(net5897),
-    .A(_06194_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5899 (.Y(net5898),
-    .A(\i_chip_core.usb.sw_rdata_hold[15] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5900 (.Y(net5899),
-    .A(_05211_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5901 (.Y(net5900),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc5_q[4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5902 (.Y(net5901),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[6] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5903 (.Y(net5902),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.rx_data_len_q[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5904 (.Y(net5903),
-    .A(_02603_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5905 (.Y(net5904),
-    .A(_02604_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5906 (.Y(net5905),
-    .A(_04097_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5907 (.Y(net5906),
-    .A(_04147_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5908 (.Y(net5907),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5909 (.Y(net5908),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[20] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5910 (.Y(net5909),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_state_q[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5911 (.Y(net5910),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5912 (.Y(net5911),
-    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.sck_sync[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5913 (.Y(net5912),
-    .A(_03871_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5914 (.Y(net5913),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_timer_q[9] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5915 (.Y(net5914),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[14] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5916 (.Y(net5915),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[265] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5917 (.Y(net5916),
-    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.shift_reg_in[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5918 (.Y(net5917),
-    .A(_03642_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5919 (.Y(net5918),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[187] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5920 (.Y(net5919),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.timeout_cntdown_q[4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5921 (.Y(net5920),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc5_q[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5922 (.Y(net5921),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[13] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5923 (.Y(net5922),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.rx_data_len_q[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5924 (.Y(net5923),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data[7] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5925 (.Y(net5924),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5926 (.Y(net5925),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_max_used_q[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5927 (.Y(net5926),
-    .A(_03417_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5928 (.Y(net5927),
-    .A(\i_chip_core.usb.sw_rdata_hold[11] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5929 (.Y(net5928),
-    .A(_05197_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5930 (.Y(net5929),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[12] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5931 (.Y(net5930),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.timeout_cntdown_q[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5932 (.Y(net5931),
-    .A(_04158_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5933 (.Y(net5932),
-    .A(_04160_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5934 (.Y(net5933),
-    .A(\i_chip_core.usb.sw_rdata_hold[8] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5935 (.Y(net5934),
-    .A(_05200_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5936 (.Y(net5935),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_state_q[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5937 (.Y(net5936),
-    .A(_06100_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5938 (.Y(net5937),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[27] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5939 (.Y(net5938),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[22] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5940 (.Y(net5939),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5941 (.Y(net5940),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_d[8] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5942 (.Y(net5941),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[145] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5943 (.Y(net5942),
-    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.mosi_sync[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5944 (.Y(net5943),
-    .A(_03635_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5945 (.Y(net5944),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.u_fifo_cnt.rptr_wrap_msb ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5946 (.Y(net5945),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[9] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5947 (.Y(net5946),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[16] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5948 (.Y(net5947),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[216] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5949 (.Y(net5948),
-    .A(\i_chip_core.usb.u_usbdev.connect_en ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5950 (.Y(net5949),
-    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.shift_reg_in[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5951 (.Y(net5950),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.se0_shift_reg_q[7] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5952 (.Y(net5951),
-    .A(_04494_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5953 (.Y(net5952),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_current[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5954 (.Y(net5953),
-    .A(_05020_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5955 (.Y(net5954),
-    .A(_02099_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5956 (.Y(net5955),
-    .A(_02105_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5957 (.Y(net5956),
-    .A(_02106_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5958 (.Y(net5957),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[107] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5959 (.Y(net5958),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[73] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5960 (.Y(net5959),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.fifo_wptr[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5961 (.Y(net5960),
-    .A(_02912_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5962 (.Y(net5961),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_get_addr[4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5963 (.Y(net5962),
-    .A(_04033_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5964 (.Y(net5963),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[124] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5965 (.Y(net5964),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.in_tx_pkt_start ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5966 (.Y(net5965),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5967 (.Y(net5966),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[259] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5968 (.Y(net5967),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_current[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5969 (.Y(net5968),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.mem_waddr[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5970 (.Y(net5969),
-    .A(_05543_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5971 (.Y(net5970),
-    .A(\i_chip_core.usb.u_usbdev.intr_hw_pkt_received.g_intr_status.test_q ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5972 (.Y(net5971),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[39] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5973 (.Y(net5972),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5974 (.Y(net5973),
-    .A(_06136_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5975 (.Y(net5974),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[22] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5976 (.Y(net5975),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_current[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5977 (.Y(net5976),
-    .A(_02146_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5978 (.Y(net5977),
-    .A(\i_chip_core.u_adc_wb.buffer[21][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5979 (.Y(net5978),
-    .A(_03711_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5980 (.Y(net5979),
-    .A(_03714_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5981 (.Y(net5980),
-    .A(_03720_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5982 (.Y(net5981),
-    .A(_03721_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5983 (.Y(net5982),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[56] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5984 (.Y(net5983),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.out_nrzi_en ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5985 (.Y(net5984),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.u_fifo_cnt.rptr_wrap_msb ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5986 (.Y(net5985),
-    .A(_02138_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5987 (.Y(net5986),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.rx_idle_det ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5988 (.Y(net5987),
-    .A(_04887_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5989 (.Y(net5988),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5990 (.Y(net5989),
-    .A(_06081_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5991 (.Y(net5990),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5992 (.Y(net5991),
-    .A(_05961_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5993 (.Y(net5992),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[8] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5994 (.Y(net5993),
-    .A(_04375_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5995 (.Y(net5994),
-    .A(_02948_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5996 (.Y(net5995),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5997 (.Y(net5996),
-    .A(_05959_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5998 (.Y(net5997),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.in_packet_q ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5999 (.Y(net5998),
-    .A(_04091_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6000 (.Y(net5999),
-    .A(_04235_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6001 (.Y(net6000),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[90] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6002 (.Y(net6001),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[51] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6003 (.Y(net6002),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.dp_eop_q[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6004 (.Y(net6003),
-    .A(_06041_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6005 (.Y(net6004),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[14] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6006 (.Y(net6005),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_count_q[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6007 (.Y(net6006),
-    .A(_04595_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6008 (.Y(net6007),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.timeout_cntdown_q[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6009 (.Y(net6008),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6010 (.Y(net6009),
-    .A(_06089_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6011 (.Y(net6010),
-    .A(\i_chip_core.usb.u_usbdev.usb_rcvr_ok_counter_q[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6012 (.Y(net6011),
-    .A(_03020_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6013 (.Y(net6012),
-    .A(_04183_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6014 (.Y(net6013),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.in_xact_state[4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6015 (.Y(net6014),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_d[10] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6016 (.Y(net6015),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[6] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6017 (.Y(net6016),
-    .A(_05706_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6018 (.Y(net6017),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.fifo_wptr[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6019 (.Y(net6018),
-    .A(_02135_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6020 (.Y(net6019),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.timeout_cntdown_q[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6021 (.Y(net6020),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6022 (.Y(net6021),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6023 (.Y(net6022),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.se0_shift_reg_q[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6024 (.Y(net6023),
-    .A(_04488_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6025 (.Y(net6024),
-    .A(\i_chip_core.usb.u_usbdev.intr_av_overflow.reg2hw_intr_state_q_i ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6026 (.Y(net6025),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.se0_shift_reg_q[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6027 (.Y(net6026),
-    .A(\i_chip_core.usb.u_usbdev.intr_link_suspend.reg2hw_intr_state_q_i ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6028 (.Y(net6027),
-    .A(_06151_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6029 (.Y(net6028),
-    .A(\i_chip_core.usb.u_usbdev.intr_rx_bitstuff_err.reg2hw_intr_state_q_i ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6030 (.Y(net6029),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6031 (.Y(net6030),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6032 (.Y(net6031),
-    .A(\i_chip_core.usb.sw_rdata_hold[10] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6033 (.Y(net6032),
-    .A(_05198_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6034 (.Y(net6033),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_d[6] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6035 (.Y(net6034),
-    .A(_05056_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6036 (.Y(net6035),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[190] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6037 (.Y(net6036),
-    .A(\i_chip_core.u_adc_wb.ptr[3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6038 (.Y(net6037),
-    .A(_03674_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6039 (.Y(net6038),
-    .A(_03675_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6040 (.Y(net6039),
-    .A(\i_chip_core.usb.u_usbdev.in_size[20] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6041 (.Y(net6040),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_q[10] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6042 (.Y(net6041),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[31] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6043 (.Y(net6042),
-    .A(\i_chip_core.u_ztimer.spi_device.s_core.state[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6044 (.Y(net6043),
-    .A(_03898_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6045 (.Y(net6044),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[21] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6046 (.Y(net6045),
-    .A(\i_chip_core.usb.u_usbdev.in_size[12] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6047 (.Y(net6046),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.u_fifo_cnt.wptr_wrap_msb ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6048 (.Y(net6047),
-    .A(\i_chip_core.usb.u_usbdev.link_reset ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6049 (.Y(net6048),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[192] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6050 (.Y(net6049),
-    .A(\i_chip_core.u_ztimer.cnt_idx[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6051 (.Y(net6050),
-    .A(_03864_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6052 (.Y(net6051),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.out_xact_state[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6053 (.Y(net6052),
-    .A(\i_chip_core.usb.u_usbdev.i_usbdev_iomux.i_mux_tx_dn.clk1_i ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6054 (.Y(net6053),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[214] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6055 (.Y(net6054),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_count_q[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6056 (.Y(net6055),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[196] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6057 (.Y(net6056),
-    .A(_05917_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6058 (.Y(net6057),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.timeout_cntdown_q[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6059 (.Y(net6058),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.fifo_rptr[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6060 (.Y(net6059),
-    .A(_05905_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6061 (.Y(net6060),
-    .A(_05906_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6062 (.Y(net6061),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[35] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6063 (.Y(net6062),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_get_addr[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6064 (.Y(net6063),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_state_q[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6065 (.Y(net6064),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.fifo_wptr[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6066 (.Y(net6065),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[195] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6067 (.Y(net6066),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data[7] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6068 (.Y(net6067),
-    .A(\i_chip_core.usb.u_usbdev.intr_link_reset.reg2hw_intr_state_q_i ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6069 (.Y(net6068),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[29] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6070 (.Y(net6069),
-    .A(_05027_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6071 (.Y(net6070),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.u_fifo_cnt.wptr_wrap_msb ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6072 (.Y(net6071),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[198] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6073 (.Y(net6072),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[10] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6074 (.Y(net6073),
-    .A(_02595_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6075 (.Y(net6074),
-    .A(_03019_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6076 (.Y(net6075),
-    .A(_03024_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6077 (.Y(net6076),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.se0_shift_reg_q[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6078 (.Y(net6077),
-    .A(_04482_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6079 (.Y(net6078),
-    .A(_04483_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6080 (.Y(net6079),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.state_q[6] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6081 (.Y(net6080),
-    .A(_04272_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6082 (.Y(net6081),
-    .A(\i_chip_core.usb.u_usbdev.intr_disconnected.reg2hw_intr_state_q_i ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6083 (.Y(net6082),
-    .A(_05925_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6084 (.Y(net6083),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[197] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6085 (.Y(net6084),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.state_q[3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6086 (.Y(net6085),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.state_q[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6087 (.Y(net6086),
-    .A(\i_chip_core.usb.u_usbdev.intr_host_lost.reg2hw_intr_enable_q_i ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6088 (.Y(net6087),
-    .A(_02252_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6089 (.Y(net6088),
-    .A(_01648_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6090 (.Y(net6089),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.oe_shift_reg_q[6] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6091 (.Y(net6090),
-    .A(\i_chip_core.usb.u_usbdev.i_usbdev_iomux.i_mux_tx_dp.clk1_i ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6092 (.Y(net6091),
-    .A(\i_chip_core.usb.u_usbdev.intr_powered.reg2hw_intr_state_q_i ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6093 (.Y(net6092),
-    .A(_05658_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6094 (.Y(net6093),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[94] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6095 (.Y(net6094),
-    .A(_04387_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6096 (.Y(net6095),
-    .A(\i_chip_core.usb.u_usbdev.in_size[17] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6097 (.Y(net6096),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[72] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6098 (.Y(net6097),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[9] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6099 (.Y(net6098),
-    .A(_03033_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6100 (.Y(net6099),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6101 (.Y(net6100),
-    .A(_05605_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6102 (.Y(net6101),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_d[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6103 (.Y(net6102),
-    .A(_02614_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6104 (.Y(net6103),
-    .A(_04315_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6105 (.Y(net6104),
-    .A(\i_chip_core.u_adc_wb.eoc_r ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6106 (.Y(net6105),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_pid[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6107 (.Y(net6106),
-    .A(_04338_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6108 (.Y(net6107),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_pid[3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6109 (.Y(net6108),
-    .A(_02599_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6110 (.Y(net6109),
-    .A(_02607_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6111 (.Y(net6110),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.has_data_q ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6112 (.Y(net6111),
-    .A(\i_chip_core.u_adc_wb.out_r[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6113 (.Y(net6112),
-    .A(_03287_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6114 (.Y(net6113),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[194] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6115 (.Y(net6114),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.state_q[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6116 (.Y(net6115),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[11] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6117 (.Y(net6116),
-    .A(\i_chip_core.u_adc_wb.buffer[20][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6118 (.Y(net6117),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[61] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6119 (.Y(net6118),
-    .A(\i_chip_core.usb.u_usbdev.in_size[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6120 (.Y(net6119),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.mem_waddr[3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6121 (.Y(net6120),
-    .A(_04036_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6122 (.Y(net6121),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.oe_shift_reg_q[4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6123 (.Y(net6122),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[10] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6124 (.Y(net6123),
-    .A(\i_chip_core.u_adc_wb.buffer[7][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6125 (.Y(net6124),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[44] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6126 (.Y(net6125),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.timeout_cntdown_q[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6127 (.Y(net6126),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_q[11] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6128 (.Y(net6127),
-    .A(\i_chip_core.u_adc_wb.buffer[30][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6129 (.Y(net6128),
-    .A(\i_chip_core.u_adc_wb.buffer[31][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6130 (.Y(net6129),
-    .A(\i_chip_core.u_adc_wb.buffer[6][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6131 (.Y(net6130),
-    .A(_02218_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6132 (.Y(net6131),
-    .A(\i_chip_core.u_adc_wb.buffer[28][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6133 (.Y(net6132),
-    .A(\i_chip_core.u_adc_wb.buffer[29][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6134 (.Y(net6133),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[188] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6135 (.Y(net6134),
-    .A(\i_chip_core.u_adc_wb.buffer[22][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6136 (.Y(net6135),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_current[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6137 (.Y(net6136),
-    .A(\i_chip_core.u_adc_wb.ptr[4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6138 (.Y(net6137),
-    .A(_02685_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6139 (.Y(net6138),
-    .A(_02686_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6140 (.Y(net6139),
-    .A(\i_chip_core.u_adc_wb.buffer[29][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6141 (.Y(net6140),
-    .A(_03200_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6142 (.Y(net6141),
-    .A(\i_chip_core.u_adc_wb.buffer[19][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6143 (.Y(net6142),
-    .A(_03434_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6144 (.Y(net6143),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[38] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6145 (.Y(net6144),
-    .A(\i_chip_core.u_adc_wb.buffer[31][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6146 (.Y(net6145),
-    .A(_03599_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6147 (.Y(net6146),
-    .A(\i_chip_core.u_adc_wb.out_r[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6148 (.Y(net6147),
-    .A(_03466_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6149 (.Y(net6148),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6150 (.Y(net6149),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[65] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6151 (.Y(net6150),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.mem_waddr[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6152 (.Y(net6151),
-    .A(\i_chip_core.u_adc_wb.buffer[4][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6153 (.Y(net6152),
-    .A(\i_chip_core.u_adc_wb.buffer[12][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6154 (.Y(net6153),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[20] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6155 (.Y(net6154),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[98] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6156 (.Y(net6155),
-    .A(\i_chip_core.u_adc_wb.out_r[3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6157 (.Y(net6156),
-    .A(_03202_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6158 (.Y(net6157),
-    .A(\i_chip_core.u_adc_wb.buffer[11][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6159 (.Y(net6158),
-    .A(\i_chip_core.u_adc_wb.buffer[1][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6160 (.Y(net6159),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[114] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6161 (.Y(net6160),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[57] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6162 (.Y(net6161),
-    .A(_02919_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6163 (.Y(net6162),
-    .A(\i_chip_core.usb.u_usbdev.ns_cnt[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6164 (.Y(net6163),
-    .A(\i_chip_core.u_adc_wb.buffer[26][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6165 (.Y(net6164),
-    .A(_03384_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6166 (.Y(net6165),
-    .A(\i_chip_core.u_adc_wb.buffer[28][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6167 (.Y(net6166),
-    .A(_03211_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6168 (.Y(net6167),
-    .A(\i_chip_core.u_adc_wb.buffer[9][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6169 (.Y(net6168),
-    .A(\i_chip_core.u_adc_wb.buffer[13][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6170 (.Y(net6169),
-    .A(\i_chip_core.usb.u_usbdev.in_buf[15] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6171 (.Y(net6170),
-    .A(\i_chip_core.u_adc_wb.buffer[22][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6172 (.Y(net6171),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[59] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6173 (.Y(net6172),
-    .A(\i_chip_core.u_adc_wb.buffer[6][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6174 (.Y(net6173),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6175 (.Y(net6174),
-    .A(\i_chip_core.u_adc_wb.buffer[7][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6176 (.Y(net6175),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[36] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6177 (.Y(net6176),
-    .A(\i_chip_core.u_adc_wb.buffer[0][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6178 (.Y(net6177),
-    .A(\i_chip_core.u_adc_wb.buffer[26][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6179 (.Y(net6178),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[51] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6180 (.Y(net6179),
-    .A(\i_chip_core.u_adc_wb.buffer[31][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6181 (.Y(net6180),
-    .A(_03249_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6182 (.Y(net6181),
-    .A(\i_chip_core.u_adc_wb.buffer[13][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6183 (.Y(net6182),
-    .A(\i_chip_core.u_adc_wb.buffer[18][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6184 (.Y(net6183),
-    .A(\i_chip_core.u_adc_wb.buffer[18][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6185 (.Y(net6184),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[31] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6186 (.Y(net6185),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[34] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6187 (.Y(net6186),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[45] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6188 (.Y(net6187),
-    .A(\i_chip_core.u_adc_wb.buffer[12][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6189 (.Y(net6188),
-    .A(\i_chip_core.u_adc_wb.buffer[2][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6190 (.Y(net6189),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[110] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6191 (.Y(net6190),
-    .A(\i_chip_core.u_adc_wb.buffer[27][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6192 (.Y(net6191),
-    .A(_03365_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6193 (.Y(net6192),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[113] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6194 (.Y(net6193),
-    .A(\i_chip_core.u_adc_wb.buffer[5][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6195 (.Y(net6194),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[72] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6196 (.Y(net6195),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[95] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6197 (.Y(net6196),
-    .A(\i_chip_core.u_adc_wb.buffer[13][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6198 (.Y(net6197),
-    .A(\i_chip_core.u_adc_wb.buffer[2][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6199 (.Y(net6198),
-    .A(_03414_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6200 (.Y(net6199),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[100] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6201 (.Y(net6200),
-    .A(\i_chip_core.u_adc_wb.buffer[26][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6202 (.Y(net6201),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[41] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6203 (.Y(net6202),
-    .A(_03263_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6204 (.Y(net6203),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_max_used_q[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6205 (.Y(net6204),
-    .A(_03861_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6206 (.Y(net6205),
-    .A(\i_chip_core.u_adc_wb.buffer[2][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6207 (.Y(net6206),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[130] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6208 (.Y(net6207),
-    .A(\i_chip_core.u_adc_wb.buffer[14][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6209 (.Y(net6208),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[14] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6210 (.Y(net6209),
-    .A(\i_chip_core.u_adc_wb.buffer[18][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6211 (.Y(net6210),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[47] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6212 (.Y(net6211),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[59] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6213 (.Y(net6212),
-    .A(\i_chip_core.u_adc_wb.buffer[10][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6214 (.Y(net6213),
-    .A(\i_chip_core.u_adc_wb.buffer[10][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6215 (.Y(net6214),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[54] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6216 (.Y(net6215),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[133] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6217 (.Y(net6216),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[72] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6218 (.Y(net6217),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[131] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6219 (.Y(net6218),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[212] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6220 (.Y(net6219),
-    .A(_05752_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6221 (.Y(net6220),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[15] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6222 (.Y(net6221),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[55] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6223 (.Y(net6222),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[199] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6224 (.Y(net6223),
-    .A(\i_chip_core.u_adc_wb.buffer[30][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6225 (.Y(net6224),
-    .A(\i_chip_core.u_adc_wb.buffer[22][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6226 (.Y(net6225),
-    .A(_03149_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6227 (.Y(net6226),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[120] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6228 (.Y(net6227),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[9] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6229 (.Y(net6228),
-    .A(\i_chip_core.u_adc_wb.buffer[19][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6230 (.Y(net6229),
-    .A(\i_chip_core.u_adc_wb.buffer[27][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6231 (.Y(net6230),
-    .A(\i_chip_core.u_adc_wb.buffer[17][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6232 (.Y(net6231),
-    .A(\i_chip_core.u_adc_wb.buffer[31][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6233 (.Y(net6232),
-    .A(_03250_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6234 (.Y(net6233),
-    .A(\i_chip_core.u_adc_wb.buffer[21][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6235 (.Y(net6234),
-    .A(_03288_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6236 (.Y(net6235),
-    .A(\i_chip_core.u_adc_wb.buffer[29][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6237 (.Y(net6236),
-    .A(_03193_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6238 (.Y(net6237),
-    .A(\i_chip_core.u_adc_wb.buffer[10][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6239 (.Y(net6238),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[11] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6240 (.Y(net6239),
-    .A(\i_chip_core.u_adc_wb.buffer[19][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6241 (.Y(net6240),
-    .A(\i_chip_core.u_adc_wb.buffer[10][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6242 (.Y(net6241),
-    .A(\i_chip_core.u_adc_wb.buffer[30][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6243 (.Y(net6242),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.state_q[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6244 (.Y(net6243),
-    .A(_04265_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6245 (.Y(net6244),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6246 (.Y(net6245),
-    .A(\i_chip_core.u_adc_wb.buffer[12][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6247 (.Y(net6246),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6248 (.Y(net6247),
-    .A(\i_chip_core.u_adc_wb.buffer[8][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6249 (.Y(net6248),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[8] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6250 (.Y(net6249),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[129] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6251 (.Y(net6250),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[108] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6252 (.Y(net6251),
-    .A(_03679_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6253 (.Y(net6252),
-    .A(\i_chip_core.u_adc_wb.buffer[26][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6254 (.Y(net6253),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[23] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6255 (.Y(net6254),
-    .A(_03418_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6256 (.Y(net6255),
-    .A(\i_chip_core.u_adc_wb.buffer[1][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6257 (.Y(net6256),
-    .A(\i_chip_core.u_adc_wb.buffer[25][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6258 (.Y(net6257),
-    .A(\i_chip_core.u_adc_wb.buffer[6][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6259 (.Y(net6258),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[86] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6260 (.Y(net6259),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[76] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6261 (.Y(net6260),
-    .A(\i_chip_core.u_adc_wb.buffer[21][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6262 (.Y(net6261),
-    .A(\i_chip_core.usb.u_usbdev.intr_rx_crc_err.reg2hw_intr_state_q_i ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6263 (.Y(net6262),
-    .A(\i_chip_core.u_adc_wb.buffer[18][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6264 (.Y(net6263),
-    .A(\i_chip_core.u_adc_wb.buffer[25][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6265 (.Y(net6264),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[80] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6266 (.Y(net6265),
-    .A(\i_chip_core.u_adc_wb.buffer[28][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6267 (.Y(net6266),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6268 (.Y(net6267),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[12] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6269 (.Y(net6268),
-    .A(\i_chip_core.u_adc_wb.buffer[25][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6270 (.Y(net6269),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[70] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6271 (.Y(net6270),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[25] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6272 (.Y(net6271),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[93] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6273 (.Y(net6272),
-    .A(\i_chip_core.u_adc_wb.buffer[10][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6274 (.Y(net6273),
-    .A(_03447_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6275 (.Y(net6274),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[85] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6276 (.Y(net6275),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[18] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6277 (.Y(net6276),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[13] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6278 (.Y(net6277),
-    .A(\i_chip_core.u_adc_wb.buffer[24][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6279 (.Y(net6278),
-    .A(\i_chip_core.u_adc_wb.buffer[17][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6280 (.Y(net6279),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[78] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6281 (.Y(net6280),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[122] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6282 (.Y(net6281),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[131] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6283 (.Y(net6282),
-    .A(\i_chip_core.u_adc_wb.buffer[29][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6284 (.Y(net6283),
-    .A(_03201_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6285 (.Y(net6284),
-    .A(\i_chip_core.u_adc_wb.buffer[19][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6286 (.Y(net6285),
-    .A(_03433_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6287 (.Y(net6286),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.fifo_rptr[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6288 (.Y(net6287),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[18] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6289 (.Y(net6288),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[6] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6290 (.Y(net6289),
-    .A(_03246_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6291 (.Y(net6290),
-    .A(\i_chip_core.u_adc_wb.buffer[22][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6292 (.Y(net6291),
-    .A(\i_chip_core.u_adc_wb.buffer[25][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6293 (.Y(net6292),
-    .A(_03406_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6294 (.Y(net6293),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[43] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6295 (.Y(net6294),
-    .A(\i_chip_core.u_adc_wb.buffer[11][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6296 (.Y(net6295),
-    .A(\i_chip_core.u_adc_wb.buffer[24][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6297 (.Y(net6296),
-    .A(\i_chip_core.adc_wb_ack ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6298 (.Y(net6297),
-    .A(_03626_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6299 (.Y(net6298),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[24] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6300 (.Y(net6299),
-    .A(\i_chip_core.u_adc_wb.buffer[30][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6301 (.Y(net6300),
-    .A(_03181_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6302 (.Y(net6301),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[96] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6303 (.Y(net6302),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[11] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6304 (.Y(net6303),
-    .A(\i_chip_core.u_adc_wb.buffer[25][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6305 (.Y(net6304),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[187] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6306 (.Y(net6305),
-    .A(\i_chip_core.u_adc_wb.buffer[13][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6307 (.Y(net6306),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[126] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6308 (.Y(net6307),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6309 (.Y(net6308),
-    .A(\i_chip_core.u_adc_wb.buffer[3][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6310 (.Y(net6309),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[17] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6311 (.Y(net6310),
-    .A(_02749_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6312 (.Y(net6311),
-    .A(\i_chip_core.u_adc_wb.buffer[6][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6313 (.Y(net6312),
-    .A(_03292_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6314 (.Y(net6313),
-    .A(\i_chip_core.u_adc_wb.buffer[9][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6315 (.Y(net6314),
-    .A(\i_chip_core.u_adc_wb.buffer[0][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6316 (.Y(net6315),
-    .A(\i_chip_core.u_adc_wb.buffer[7][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6317 (.Y(net6316),
-    .A(_03297_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6318 (.Y(net6317),
-    .A(\i_chip_core.u_adc_wb.buffer[23][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6319 (.Y(net6318),
-    .A(\i_chip_core.u_adc_wb.buffer[20][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6320 (.Y(net6319),
-    .A(\i_chip_core.u_adc_wb.buffer[17][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6321 (.Y(net6320),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[92] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6322 (.Y(net6321),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[68] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6323 (.Y(net6322),
-    .A(\i_chip_core.u_adc_wb.buffer[23][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6324 (.Y(net6323),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[119] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6325 (.Y(net6324),
-    .A(\i_chip_core.u_adc_wb.buffer[31][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6326 (.Y(net6325),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[75] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6327 (.Y(net6326),
-    .A(\i_chip_core.u_adc_wb.buffer[4][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6328 (.Y(net6327),
-    .A(\i_chip_core.u_adc_wb.buffer[8][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6329 (.Y(net6328),
-    .A(\i_chip_core.u_adc_wb.buffer[26][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6330 (.Y(net6329),
-    .A(\i_chip_core.u_adc_wb.buffer[24][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6331 (.Y(net6330),
-    .A(\i_chip_core.u_adc_wb.buffer[18][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6332 (.Y(net6331),
-    .A(\i_chip_core.u_adc_wb.buffer[25][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6333 (.Y(net6332),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[26] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6334 (.Y(net6333),
-    .A(\i_chip_core.u_adc_wb.buffer[29][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6335 (.Y(net6334),
-    .A(\i_chip_core.u_adc_wb.buffer[14][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6336 (.Y(net6335),
-    .A(\i_chip_core.u_adc_wb.buffer[1][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6337 (.Y(net6336),
-    .A(\i_chip_core.u_adc_wb.buffer[13][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6338 (.Y(net6337),
-    .A(\i_chip_core.u_adc_wb.buffer[27][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6339 (.Y(net6338),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[23] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6340 (.Y(net6339),
-    .A(_02049_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6341 (.Y(net6340),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[42] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6342 (.Y(net6341),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6343 (.Y(net6342),
-    .A(_02696_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6344 (.Y(net6343),
-    .A(\i_chip_core.u_adc_wb.buffer[2][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6345 (.Y(net6344),
-    .A(\i_chip_core.u_adc_wb.buffer[7][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6346 (.Y(net6345),
-    .A(_03303_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6347 (.Y(net6346),
-    .A(\i_chip_core.u_adc_wb.buffer[2][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6348 (.Y(net6347),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[7] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6349 (.Y(net6348),
-    .A(\i_chip_core.u_adc_wb.buffer[13][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6350 (.Y(net6349),
-    .A(\i_chip_core.u_adc_wb.buffer[14][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6351 (.Y(net6350),
-    .A(\i_chip_core.u_adc_wb.buffer[6][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6352 (.Y(net6351),
-    .A(_03291_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6353 (.Y(net6352),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[117] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6354 (.Y(net6353),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[74] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6355 (.Y(net6354),
-    .A(_03165_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6356 (.Y(net6355),
-    .A(\i_chip_core.u_adc_wb.buffer[7][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6357 (.Y(net6356),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[105] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6358 (.Y(net6357),
-    .A(\i_chip_core.u_ztimer.spi_device.rx_data[7] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6359 (.Y(net6358),
-    .A(\i_chip_core.u_adc_wb.buffer[19][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6360 (.Y(net6359),
-    .A(\i_chip_core.u_adc_wb.buffer[4][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6361 (.Y(net6360),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[29] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6362 (.Y(net6361),
-    .A(\i_chip_core.u_adc_wb.buffer[20][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6363 (.Y(net6362),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[17] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6364 (.Y(net6363),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[32] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6365 (.Y(net6364),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[69] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6366 (.Y(net6365),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[97] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6367 (.Y(net6366),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[117] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6368 (.Y(net6367),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[128] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6369 (.Y(net6368),
-    .A(\i_chip_core.u_adc_wb.buffer[15][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6370 (.Y(net6369),
-    .A(_02320_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6371 (.Y(net6370),
-    .A(\i_chip_core.u_adc_wb.buffer[20][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6372 (.Y(net6371),
-    .A(_03429_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6373 (.Y(net6372),
-    .A(\i_chip_core.u_adc_wb.buffer[11][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6374 (.Y(net6373),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[132] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6375 (.Y(net6374),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[46] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6376 (.Y(net6375),
-    .A(\i_chip_core.u_adc_wb.buffer[1][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6377 (.Y(net6376),
-    .A(_03391_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6378 (.Y(net6377),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[111] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6379 (.Y(net6378),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[15] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6380 (.Y(net6379),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[66] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6381 (.Y(net6380),
-    .A(\i_chip_core.u_adc_wb.buffer[7][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6382 (.Y(net6381),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[30] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6383 (.Y(net6382),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[87] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6384 (.Y(net6383),
-    .A(\i_chip_core.u_adc_wb.buffer[23][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6385 (.Y(net6384),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[49] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6386 (.Y(net6385),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[48] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6387 (.Y(net6386),
-    .A(\i_chip_core.u_adc_wb.buffer[10][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6388 (.Y(net6387),
-    .A(\i_chip_core.u_adc_wb.buffer[23][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6389 (.Y(net6388),
-    .A(\i_chip_core.u_adc_wb.buffer[0][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6390 (.Y(net6389),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[8] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6391 (.Y(net6390),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[83] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6392 (.Y(net6391),
-    .A(\i_chip_core.u_adc_wb.buffer[24][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6393 (.Y(net6392),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[19] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6394 (.Y(net6393),
-    .A(\i_chip_core.u_adc_wb.buffer[9][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6395 (.Y(net6394),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[71] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6396 (.Y(net6395),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[115] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6397 (.Y(net6396),
-    .A(\i_chip_core.u_adc_wb.buffer[21][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6398 (.Y(net6397),
-    .A(_03284_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6399 (.Y(net6398),
-    .A(\i_chip_core.u_adc_wb.buffer[17][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6400 (.Y(net6399),
-    .A(\i_chip_core.u_adc_wb.buffer[30][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6401 (.Y(net6400),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6402 (.Y(net6401),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[81] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6403 (.Y(net6402),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[27] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6404 (.Y(net6403),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[17] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6405 (.Y(net6404),
-    .A(\i_chip_core.u_adc_wb.buffer[12][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6406 (.Y(net6405),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[134] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6407 (.Y(net6406),
-    .A(\i_chip_core.u_adc_wb.buffer[0][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6408 (.Y(net6407),
-    .A(\i_chip_core.u_adc_wb.buffer[14][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6409 (.Y(net6408),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[91] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6410 (.Y(net6409),
-    .A(_03984_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6411 (.Y(net6410),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[82] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6412 (.Y(net6411),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[52] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6413 (.Y(net6412),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6414 (.Y(net6413),
-    .A(\i_chip_core.u_adc_wb.buffer[18][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6415 (.Y(net6414),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[37] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6416 (.Y(net6415),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[6] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6417 (.Y(net6416),
-    .A(\i_chip_core.u_adc_wb.buffer[27][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6418 (.Y(net6417),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[123] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6419 (.Y(net6418),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[127] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6420 (.Y(net6419),
-    .A(\i_chip_core.u_adc_wb.buffer[20][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6421 (.Y(net6420),
-    .A(\i_chip_core.u_adc_wb.buffer[15][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6422 (.Y(net6421),
-    .A(_03802_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6423 (.Y(net6422),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.mem_waddr[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6424 (.Y(net6423),
-    .A(_02122_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6425 (.Y(net6424),
-    .A(\i_chip_core.u_adc_wb.buffer[1][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6426 (.Y(net6425),
-    .A(\i_chip_core.u_adc_wb.buffer[3][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6427 (.Y(net6426),
-    .A(\i_chip_core.u_adc_wb.buffer[6][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6428 (.Y(net6427),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[10] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6429 (.Y(net6428),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[9] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6430 (.Y(net6429),
-    .A(\i_chip_core.u_adc_wb.buffer[22][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6431 (.Y(net6430),
-    .A(\i_chip_core.u_adc_wb.buffer[27][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6432 (.Y(net6431),
-    .A(\i_chip_core.u_adc_wb.buffer[11][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6433 (.Y(net6432),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[6] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6434 (.Y(net6433),
-    .A(\i_chip_core.u_adc_wb.buffer[26][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6435 (.Y(net6434),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.data_shift_reg_q[4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6436 (.Y(net6435),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[109] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6437 (.Y(net6436),
-    .A(\i_chip_core.u_adc_wb.buffer[2][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6438 (.Y(net6437),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[13] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6439 (.Y(net6438),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[77] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6440 (.Y(net6439),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[21] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6441 (.Y(net6440),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6442 (.Y(net6441),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[14] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6443 (.Y(net6442),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[62] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6444 (.Y(net6443),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[44] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6445 (.Y(net6444),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[61] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6446 (.Y(net6445),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[40] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6447 (.Y(net6446),
-    .A(_03266_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6448 (.Y(net6447),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[8] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6449 (.Y(net6448),
-    .A(\i_chip_core.u_adc_wb.buffer[11][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6450 (.Y(net6449),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[173] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6451 (.Y(net6450),
-    .A(\i_chip_core.u_adc_wb.buffer[30][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6452 (.Y(net6451),
-    .A(_03184_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6453 (.Y(net6452),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.fifo_rptr[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6454 (.Y(net6453),
-    .A(_05800_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6455 (.Y(net6454),
-    .A(\i_chip_core.u_adc_wb.buffer[21][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6456 (.Y(net6455),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.out_xact_state[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6457 (.Y(net6456),
-    .A(\i_chip_core.u_adc_wb.buffer[17][3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6458 (.Y(net6457),
-    .A(\i_chip_core.u_adc_wb.buffer[9][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6459 (.Y(net6458),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[125] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6460 (.Y(net6459),
-    .A(_03332_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6461 (.Y(net6460),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[94] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6462 (.Y(net6461),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[103] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6463 (.Y(net6462),
-    .A(\i_chip_core.usb.rvalid_q ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6464 (.Y(net6463),
-    .A(\i_chip_core.u_adc_wb.buffer[22][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6465 (.Y(net6464),
-    .A(_03280_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6466 (.Y(net6465),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[121] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6467 (.Y(net6466),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6468 (.Y(net6467),
-    .A(_02755_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6469 (.Y(net6468),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[99] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6470 (.Y(net6469),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[21] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6471 (.Y(net6470),
-    .A(\i_chip_core.u_adc_wb.buffer[17][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6472 (.Y(net6471),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[9] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6473 (.Y(net6472),
-    .A(\i_chip_core.u_adc_wb.buffer[28][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6474 (.Y(net6473),
-    .A(\i_chip_core.u_adc_wb.buffer[14][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6475 (.Y(net6474),
-    .A(\i_chip_core.u_adc_wb.buffer[12][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6476 (.Y(net6475),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[63] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6477 (.Y(net6476),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[22] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6478 (.Y(net6477),
-    .A(\i_chip_core.usb.u_usbdev.in_buf[10] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6479 (.Y(net6478),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6480 (.Y(net6479),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[64] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6481 (.Y(net6480),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[52] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6482 (.Y(net6481),
-    .A(_05901_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6483 (.Y(net6482),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[60] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6484 (.Y(net6483),
-    .A(\i_chip_core.u_adc_wb.buffer[15][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6485 (.Y(net6484),
-    .A(_03803_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6486 (.Y(net6485),
-    .A(\i_chip_core.u_adc_wb.buffer[9][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6487 (.Y(net6486),
-    .A(_03444_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6488 (.Y(net6487),
-    .A(\i_chip_core.u_adc_wb.buffer[1][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6489 (.Y(net6488),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[79] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6490 (.Y(net6489),
-    .A(\i_chip_core.u_adc_wb.buffer[8][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6491 (.Y(net6490),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[12] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6492 (.Y(net6491),
-    .A(\i_chip_core.u_adc_wb.buffer[12][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6493 (.Y(net6492),
-    .A(\i_chip_core.u_adc_wb.buffer[4][5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6494 (.Y(net6493),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6495 (.Y(net6494),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[35] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6496 (.Y(net6495),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[13] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6497 (.Y(net6496),
-    .A(\i_chip_core.u_adc_wb.buffer[3][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6498 (.Y(net6497),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[15] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6499 (.Y(net6498),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[12] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6500 (.Y(net6499),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6501 (.Y(net6500),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[159] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6502 (.Y(net6501),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[89] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6503 (.Y(net6502),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[10] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6504 (.Y(net6503),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[106] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6505 (.Y(net6504),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[31] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6506 (.Y(net6505),
-    .A(\i_chip_core.u_adc_wb.buffer[14][4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6507 (.Y(net6506),
-    .A(\i_chip_core.u_adc_wb.buffer[3][0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6508 (.Y(net6507),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[28] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6509 (.Y(net6508),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[53] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6510 (.Y(net6509),
-    .A(\i_chip_core.u_ztimer.spi_device.cio_csb_syned ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6511 (.Y(net6510),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[16] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6512 (.Y(net6511),
-    .A(\i_chip_core.u_adc_wb.buffer[3][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6513 (.Y(net6512),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[19] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6514 (.Y(net6513),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[88] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6515 (.Y(net6514),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[18] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6516 (.Y(net6515),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[19] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6517 (.Y(net6516),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[102] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6518 (.Y(net6517),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[10] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6519 (.Y(net6518),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.data_shift_reg_q[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6520 (.Y(net6519),
-    .A(\i_chip_core.u_adc_wb.buffer[23][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6521 (.Y(net6520),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6522 (.Y(net6521),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.fifo_wptr[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6523 (.Y(net6522),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_put_addr[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6524 (.Y(net6523),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[23] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6525 (.Y(net6524),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[104] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6526 (.Y(net6525),
-    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.miso_reg ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6527 (.Y(net6526),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[25] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6528 (.Y(net6527),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[11] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6529 (.Y(net6528),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[116] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6530 (.Y(net6529),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[38] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6531 (.Y(net6530),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[11] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6532 (.Y(net6531),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6533 (.Y(net6532),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[14] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6534 (.Y(net6533),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[16] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6535 (.Y(net6534),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[27] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6536 (.Y(net6535),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6537 (.Y(net6536),
-    .A(\i_chip_core.usb.u_usbdev.intr_rx_crc_err.reg2hw_intr_enable_q_i ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6538 (.Y(net6537),
-    .A(_05720_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6539 (.Y(net6538),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[7] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6540 (.Y(net6539),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[35] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6541 (.Y(net6540),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[4] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6542 (.Y(net6541),
-    .A(\i_chip_core.u_adc_wb.buffer[28][1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6543 (.Y(net6542),
-    .A(_03214_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6544 (.Y(net6543),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6545 (.Y(net6544),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[112] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6546 (.Y(net6545),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6547 (.Y(net6546),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6548 (.Y(net6547),
-    .A(\i_chip_core.u_ztimer.cnt_rst_en ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6549 (.Y(net6548),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[78] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6550 (.Y(net6549),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[41] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6551 (.Y(net6550),
-    .A(_05497_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6552 (.Y(net6551),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[9] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6553 (.Y(net6552),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[20] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6554 (.Y(net6553),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[24] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6555 (.Y(net6554),
-    .A(\i_chip_core.u_adc_wb.buffer[11][2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6556 (.Y(net6555),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[8] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6557 (.Y(net6556),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[26] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6558 (.Y(net6557),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[57] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6559 (.Y(net6558),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[30] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6560 (.Y(net6559),
-    .A(\i_chip_core.usb.u_usbdev.intr_rx_pid_err.reg2hw_intr_enable_q_i ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6561 (.Y(net6560),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_pid[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6562 (.Y(net6561),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[66] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6563 (.Y(net6562),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6564 (.Y(net6563),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[13] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6565 (.Y(net6564),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[28] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6566 (.Y(net6565),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[36] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6567 (.Y(net6566),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[7] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6568 (.Y(net6567),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[37] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6569 (.Y(net6568),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.data_shift_reg_q[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6570 (.Y(net6569),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[34] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6571 (.Y(net6570),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[63] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6572 (.Y(net6571),
-    .A(\i_chip_core.usb.u_usbdev.in_buf_q[3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6573 (.Y(net6572),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[10] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6574 (.Y(net6573),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[29] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6575 (.Y(net6574),
-    .A(\i_chip_core.usb.u_usbdev.in_size[27] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6576 (.Y(net6575),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[42] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6577 (.Y(net6576),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[79] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6578 (.Y(net6577),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[6] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6579 (.Y(net6578),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[15] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6580 (.Y(net6579),
-    .A(\i_chip_core.usb.u_usbdev.mem_rsteering ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6581 (.Y(net6580),
-    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.bit_cnt[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6582 (.Y(net6581),
-    .A(\i_chip_core.usb.u_usbdev.reg2hw[202] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6583 (.Y(net6582),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[33] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6584 (.Y(net6583),
-    .A(\i_chip_core.usb.u_usbdev.in_size[14] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6585 (.Y(net6584),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[32] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6586 (.Y(net6585),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[83] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6587 (.Y(net6586),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[39] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6588 (.Y(net6587),
-    .A(_02172_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6589 (.Y(net6588),
-    .A(_02510_));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6590 (.Y(net6589),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bit_phase_q[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6591 (.Y(net6590),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[2] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6592 (.Y(net6591),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.out_xact_state[3] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6593 (.Y(net6592),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[55] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6594 (.Y(net6593),
-    .A(\i_chip_core.usb.u_usbdev.ns_cnt[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6595 (.Y(net6594),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[82] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6596 (.Y(net6595),
-    .A(\i_chip_core.usb.u_usbdev.in_size[18] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6597 (.Y(net6596),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[12] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6598 (.Y(net6597),
-    .A(\i_chip_core.usb.u_usbdev.frame[5] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6599 (.Y(net6598),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.data_shift_reg_q[6] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6600 (.Y(net6599),
-    .A(\i_chip_core.u_ztimer.spi_device.cnt_rd_en ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6601 (.Y(net6600),
-    .A(\i_chip_core.usb.u_usbdev.hw2reg[80] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6602 (.Y(net6601),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[32] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6603 (.Y(net6602),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bitstuff_q3 ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6604 (.Y(net6603),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bitstuff_q ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6605 (.Y(net6604),
-    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[7] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6606 (.Y(net6605),
-    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_put_addr[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6607 (.Y(net6606),
     .A(\i_chip_core.u_ztimer.spi_device.s_core.byte_cnt[1] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6608 (.Y(net6607),
-    .A(\i_chip_core.usb.u_usbdev.link_reset ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6609 (.Y(net6608),
-    .A(\i_chip_core.u_adc_wb.out_r[0] ));
- gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6610 (.Y(net6609),
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5823 (.Y(net5822),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[8] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5824 (.Y(net5823),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.filter_se0.stored_vector_d[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5825 (.Y(net5824),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.in_xact_state[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5826 (.Y(net5825),
+    .A(_02020_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5827 (.Y(net5826),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[7] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5828 (.Y(net5827),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[260] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5829 (.Y(net5828),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_get_addr[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5830 (.Y(net5829),
+    .A(\i_chip_core.usb.u_usbdev.host_lost ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5831 (.Y(net5830),
+    .A(_04822_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5832 (.Y(net5831),
+    .A(_04823_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5833 (.Y(net5832),
+    .A(_04824_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5834 (.Y(net5833),
+    .A(\i_chip_core.usb.u_usbdev.in_buf[20] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5835 (.Y(net5834),
+    .A(\i_chip_core.usb.u_usbdev.frame[6] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5836 (.Y(net5835),
+    .A(_03101_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5837 (.Y(net5836),
+    .A(\i_chip_core.usb.u_usbdev.in_buf[13] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5838 (.Y(net5837),
+    .A(_05978_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5839 (.Y(net5838),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5840 (.Y(net5839),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.fifo_rptr[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5841 (.Y(net5840),
+    .A(_05683_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5842 (.Y(net5841),
+    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.tx_data[7] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5843 (.Y(net5842),
+    .A(_03755_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5844 (.Y(net5843),
+    .A(\i_chip_core.usb.u_usbdev.connect_en ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5845 (.Y(net5844),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[14] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5846 (.Y(net5845),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_get_addr[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5847 (.Y(net5846),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5848 (.Y(net5847),
+    .A(_05973_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5849 (.Y(net5848),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5850 (.Y(net5849),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[211] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5851 (.Y(net5850),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.u_fifo_cnt.rptr_wrap_msb ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5852 (.Y(net5851),
+    .A(\i_chip_core.usb.u_usbdev.in_buf[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5853 (.Y(net5852),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[261] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5854 (.Y(net5853),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.out_xact_state[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5855 (.Y(net5854),
+    .A(\i_chip_core.usb.u_usbdev.in_buf[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5856 (.Y(net5855),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[262] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5857 (.Y(net5856),
+    .A(_02190_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5858 (.Y(net5857),
+    .A(_02957_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5859 (.Y(net5858),
+    .A(\i_chip_core.usb.sw_rdata_hold[12] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5860 (.Y(net5859),
+    .A(_05199_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5861 (.Y(net5860),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5862 (.Y(net5861),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.mem_waddr[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5863 (.Y(net5862),
+    .A(_05888_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5864 (.Y(net5863),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[75] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5865 (.Y(net5864),
+    .A(\i_chip_core.usb.u_usbdev.gen_event.q_sync_q[3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5866 (.Y(net5865),
+    .A(_05830_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5867 (.Y(net5866),
+    .A(\i_chip_core.usb.u_usbdev.intr_link_reset.reg2hw_intr_enable_q_i ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5868 (.Y(net5867),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.out_state_q[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5869 (.Y(net5868),
+    .A(_04247_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5870 (.Y(net5869),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.oe_shift_reg_q[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5871 (.Y(net5870),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5872 (.Y(net5871),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.oe_shift_reg_q[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5873 (.Y(net5872),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[11] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5874 (.Y(net5873),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.packet_valid_q ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5875 (.Y(net5874),
+    .A(_04821_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5876 (.Y(net5875),
+    .A(_05989_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5877 (.Y(net5876),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc5_q[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5878 (.Y(net5877),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5879 (.Y(net5878),
+    .A(_05954_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5880 (.Y(net5879),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.diff_state_q[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5881 (.Y(net5880),
+    .A(_04709_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5882 (.Y(net5881),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[76] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5883 (.Y(net5882),
+    .A(_04290_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5884 (.Y(net5883),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[34] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5885 (.Y(net5884),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5886 (.Y(net5885),
+    .A(_05697_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5887 (.Y(net5886),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_count_q[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5888 (.Y(net5887),
+    .A(_05436_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5889 (.Y(net5888),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_timer_q[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5890 (.Y(net5889),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[11] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5891 (.Y(net5890),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[12] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5892 (.Y(net5891),
     .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_pid[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5893 (.Y(net5892),
+    .A(_03940_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5894 (.Y(net5893),
+    .A(_03941_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5895 (.Y(net5894),
+    .A(_03942_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5896 (.Y(net5895),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_put_addr[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5897 (.Y(net5896),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5898 (.Y(net5897),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_state_q[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5899 (.Y(net5898),
+    .A(_06194_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5900 (.Y(net5899),
+    .A(\i_chip_core.usb.sw_rdata_hold[15] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5901 (.Y(net5900),
+    .A(_05211_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5902 (.Y(net5901),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc5_q[4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5903 (.Y(net5902),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[6] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5904 (.Y(net5903),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.rx_data_len_q[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5905 (.Y(net5904),
+    .A(_02603_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5906 (.Y(net5905),
+    .A(_02604_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5907 (.Y(net5906),
+    .A(_04097_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5908 (.Y(net5907),
+    .A(_04147_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5909 (.Y(net5908),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5910 (.Y(net5909),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[20] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5911 (.Y(net5910),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_state_q[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5912 (.Y(net5911),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5913 (.Y(net5912),
+    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.sck_sync[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5914 (.Y(net5913),
+    .A(_03871_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5915 (.Y(net5914),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_timer_q[9] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5916 (.Y(net5915),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[14] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5917 (.Y(net5916),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[265] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5918 (.Y(net5917),
+    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.shift_reg_in[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5919 (.Y(net5918),
+    .A(_03642_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5920 (.Y(net5919),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[187] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5921 (.Y(net5920),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.timeout_cntdown_q[4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5922 (.Y(net5921),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc5_q[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5923 (.Y(net5922),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[13] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5924 (.Y(net5923),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.rx_data_len_q[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5925 (.Y(net5924),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_data[7] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5926 (.Y(net5925),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5927 (.Y(net5926),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_max_used_q[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5928 (.Y(net5927),
+    .A(_03417_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5929 (.Y(net5928),
+    .A(\i_chip_core.usb.sw_rdata_hold[11] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5930 (.Y(net5929),
+    .A(_05197_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5931 (.Y(net5930),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[12] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5932 (.Y(net5931),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.timeout_cntdown_q[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5933 (.Y(net5932),
+    .A(_04158_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5934 (.Y(net5933),
+    .A(_04160_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5935 (.Y(net5934),
+    .A(\i_chip_core.usb.sw_rdata_hold[8] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5936 (.Y(net5935),
+    .A(_05200_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5937 (.Y(net5936),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_state_q[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5938 (.Y(net5937),
+    .A(_06100_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5939 (.Y(net5938),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[27] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5940 (.Y(net5939),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[22] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5941 (.Y(net5940),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5942 (.Y(net5941),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_d[8] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5943 (.Y(net5942),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[145] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5944 (.Y(net5943),
+    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.mosi_sync[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5945 (.Y(net5944),
+    .A(_03635_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5946 (.Y(net5945),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.u_fifo_cnt.rptr_wrap_msb ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5947 (.Y(net5946),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[9] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5948 (.Y(net5947),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[16] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5949 (.Y(net5948),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[216] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5950 (.Y(net5949),
+    .A(\i_chip_core.usb.u_usbdev.connect_en ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5951 (.Y(net5950),
+    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.shift_reg_in[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5952 (.Y(net5951),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.se0_shift_reg_q[7] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5953 (.Y(net5952),
+    .A(_04494_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5954 (.Y(net5953),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_current[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5955 (.Y(net5954),
+    .A(_05020_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5956 (.Y(net5955),
+    .A(_02099_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5957 (.Y(net5956),
+    .A(_02105_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5958 (.Y(net5957),
+    .A(_02106_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5959 (.Y(net5958),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[107] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5960 (.Y(net5959),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[73] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5961 (.Y(net5960),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.fifo_wptr[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5962 (.Y(net5961),
+    .A(_02912_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5963 (.Y(net5962),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_get_addr[4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5964 (.Y(net5963),
+    .A(_04033_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5965 (.Y(net5964),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[124] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5966 (.Y(net5965),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.in_tx_pkt_start ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5967 (.Y(net5966),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5968 (.Y(net5967),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[259] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5969 (.Y(net5968),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_current[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5970 (.Y(net5969),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.mem_waddr[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5971 (.Y(net5970),
+    .A(_05543_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5972 (.Y(net5971),
+    .A(\i_chip_core.usb.u_usbdev.intr_hw_pkt_received.g_intr_status.test_q ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5973 (.Y(net5972),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[39] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5974 (.Y(net5973),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5975 (.Y(net5974),
+    .A(_06136_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5976 (.Y(net5975),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[22] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5977 (.Y(net5976),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_current[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5978 (.Y(net5977),
+    .A(_02146_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5979 (.Y(net5978),
+    .A(\i_chip_core.u_adc_wb.buffer[21][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5980 (.Y(net5979),
+    .A(_03711_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5981 (.Y(net5980),
+    .A(_03714_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5982 (.Y(net5981),
+    .A(_03720_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5983 (.Y(net5982),
+    .A(_03721_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5984 (.Y(net5983),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[56] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5985 (.Y(net5984),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.out_nrzi_en ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5986 (.Y(net5985),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.u_fifo_cnt.rptr_wrap_msb ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5987 (.Y(net5986),
+    .A(_02138_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5988 (.Y(net5987),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.rx_idle_det ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5989 (.Y(net5988),
+    .A(_04887_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5990 (.Y(net5989),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5991 (.Y(net5990),
+    .A(_06081_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5992 (.Y(net5991),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5993 (.Y(net5992),
+    .A(_05961_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5994 (.Y(net5993),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[8] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5995 (.Y(net5994),
+    .A(_04375_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5996 (.Y(net5995),
+    .A(_02948_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5997 (.Y(net5996),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5998 (.Y(net5997),
+    .A(_05959_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold5999 (.Y(net5998),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.in_packet_q ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6000 (.Y(net5999),
+    .A(_04091_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6001 (.Y(net6000),
+    .A(_04235_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6002 (.Y(net6001),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[90] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6003 (.Y(net6002),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[51] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6004 (.Y(net6003),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.dp_eop_q[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6005 (.Y(net6004),
+    .A(_06041_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6006 (.Y(net6005),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.crc16_q[14] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6007 (.Y(net6006),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_count_q[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6008 (.Y(net6007),
+    .A(_04595_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6009 (.Y(net6008),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.timeout_cntdown_q[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6010 (.Y(net6009),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6011 (.Y(net6010),
+    .A(_06089_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6012 (.Y(net6011),
+    .A(\i_chip_core.usb.u_usbdev.usb_rcvr_ok_counter_q[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6013 (.Y(net6012),
+    .A(_03020_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6014 (.Y(net6013),
+    .A(_04183_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6015 (.Y(net6014),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.in_xact_state[4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6016 (.Y(net6015),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_d[10] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6017 (.Y(net6016),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[6] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6018 (.Y(net6017),
+    .A(_05706_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6019 (.Y(net6018),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.fifo_wptr[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6020 (.Y(net6019),
+    .A(_02135_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6021 (.Y(net6020),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.timeout_cntdown_q[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6022 (.Y(net6021),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6023 (.Y(net6022),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6024 (.Y(net6023),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.se0_shift_reg_q[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6025 (.Y(net6024),
+    .A(_04488_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6026 (.Y(net6025),
+    .A(\i_chip_core.usb.u_usbdev.intr_av_overflow.reg2hw_intr_state_q_i ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6027 (.Y(net6026),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.se0_shift_reg_q[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6028 (.Y(net6027),
+    .A(\i_chip_core.usb.u_usbdev.intr_link_suspend.reg2hw_intr_state_q_i ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6029 (.Y(net6028),
+    .A(_06151_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6030 (.Y(net6029),
+    .A(\i_chip_core.usb.u_usbdev.intr_rx_bitstuff_err.reg2hw_intr_state_q_i ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6031 (.Y(net6030),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6032 (.Y(net6031),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bitstuff_history_q[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6033 (.Y(net6032),
+    .A(\i_chip_core.usb.sw_rdata_hold[10] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6034 (.Y(net6033),
+    .A(_05198_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6035 (.Y(net6034),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_d[6] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6036 (.Y(net6035),
+    .A(_05056_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6037 (.Y(net6036),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[190] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6038 (.Y(net6037),
+    .A(\i_chip_core.u_adc_wb.ptr[3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6039 (.Y(net6038),
+    .A(_03674_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6040 (.Y(net6039),
+    .A(_03675_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6041 (.Y(net6040),
+    .A(\i_chip_core.usb.u_usbdev.in_size[20] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6042 (.Y(net6041),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_q[10] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6043 (.Y(net6042),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[31] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6044 (.Y(net6043),
+    .A(\i_chip_core.u_ztimer.spi_device.s_core.state[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6045 (.Y(net6044),
+    .A(_03898_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6046 (.Y(net6045),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[21] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6047 (.Y(net6046),
+    .A(\i_chip_core.usb.u_usbdev.in_size[12] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6048 (.Y(net6047),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.u_fifo_cnt.wptr_wrap_msb ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6049 (.Y(net6048),
+    .A(\i_chip_core.usb.u_usbdev.link_reset ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6050 (.Y(net6049),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[192] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6051 (.Y(net6050),
+    .A(\i_chip_core.u_ztimer.cnt_idx[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6052 (.Y(net6051),
+    .A(_03864_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6053 (.Y(net6052),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.out_xact_state[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6054 (.Y(net6053),
+    .A(\i_chip_core.usb.u_usbdev.i_usbdev_iomux.i_mux_tx_dn.clk1_i ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6055 (.Y(net6054),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[214] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6056 (.Y(net6055),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_count_q[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6057 (.Y(net6056),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[196] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6058 (.Y(net6057),
+    .A(_05917_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6059 (.Y(net6058),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.timeout_cntdown_q[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6060 (.Y(net6059),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.fifo_rptr[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6061 (.Y(net6060),
+    .A(_05905_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6062 (.Y(net6061),
+    .A(_05906_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6063 (.Y(net6062),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[35] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6064 (.Y(net6063),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_get_addr[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6065 (.Y(net6064),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.link_inac_state_q[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6066 (.Y(net6065),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.fifo_wptr[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6067 (.Y(net6066),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[195] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6068 (.Y(net6067),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_data[7] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6069 (.Y(net6068),
+    .A(\i_chip_core.usb.u_usbdev.intr_link_reset.reg2hw_intr_state_q_i ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6070 (.Y(net6069),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[29] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6071 (.Y(net6070),
+    .A(_05027_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6072 (.Y(net6071),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.u_fifo_cnt.wptr_wrap_msb ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6073 (.Y(net6072),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[198] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6074 (.Y(net6073),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.crc16_q[10] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6075 (.Y(net6074),
+    .A(_02595_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6076 (.Y(net6075),
+    .A(_03019_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6077 (.Y(net6076),
+    .A(_03024_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6078 (.Y(net6077),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.se0_shift_reg_q[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6079 (.Y(net6078),
+    .A(_04482_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6080 (.Y(net6079),
+    .A(_04483_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6081 (.Y(net6080),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.state_q[6] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6082 (.Y(net6081),
+    .A(_04272_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6083 (.Y(net6082),
+    .A(\i_chip_core.usb.u_usbdev.intr_disconnected.reg2hw_intr_state_q_i ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6084 (.Y(net6083),
+    .A(_05925_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6085 (.Y(net6084),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[197] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6086 (.Y(net6085),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.state_q[3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6087 (.Y(net6086),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.state_q[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6088 (.Y(net6087),
+    .A(\i_chip_core.usb.u_usbdev.intr_host_lost.reg2hw_intr_enable_q_i ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6089 (.Y(net6088),
+    .A(_02252_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6090 (.Y(net6089),
+    .A(_01648_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6091 (.Y(net6090),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.oe_shift_reg_q[6] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6092 (.Y(net6091),
+    .A(\i_chip_core.usb.u_usbdev.i_usbdev_iomux.i_mux_tx_dp.clk1_i ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6093 (.Y(net6092),
+    .A(\i_chip_core.usb.u_usbdev.intr_powered.reg2hw_intr_state_q_i ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6094 (.Y(net6093),
+    .A(_05658_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6095 (.Y(net6094),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[94] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6096 (.Y(net6095),
+    .A(_04387_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6097 (.Y(net6096),
+    .A(\i_chip_core.usb.u_usbdev.in_size[17] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6098 (.Y(net6097),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[72] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6099 (.Y(net6098),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[9] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6100 (.Y(net6099),
+    .A(_03033_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6101 (.Y(net6100),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usbdev_linkstate.missing_sof_timer[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6102 (.Y(net6101),
+    .A(_05605_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6103 (.Y(net6102),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_d[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6104 (.Y(net6103),
+    .A(_02614_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6105 (.Y(net6104),
+    .A(_04315_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6106 (.Y(net6105),
+    .A(\i_chip_core.u_adc_wb.eoc_r ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6107 (.Y(net6106),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_pid[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6108 (.Y(net6107),
+    .A(_04338_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6109 (.Y(net6108),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_pid[3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6110 (.Y(net6109),
+    .A(_02599_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6111 (.Y(net6110),
+    .A(_02607_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6112 (.Y(net6111),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_in_pe.has_data_q ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6113 (.Y(net6112),
+    .A(\i_chip_core.u_adc_wb.out_r[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6114 (.Y(net6113),
+    .A(_03287_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6115 (.Y(net6114),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[194] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6116 (.Y(net6115),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.state_q[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6117 (.Y(net6116),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[11] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6118 (.Y(net6117),
+    .A(\i_chip_core.u_adc_wb.buffer[20][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6119 (.Y(net6118),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[61] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6120 (.Y(net6119),
+    .A(\i_chip_core.usb.u_usbdev.in_size[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6121 (.Y(net6120),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.mem_waddr[3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6122 (.Y(net6121),
+    .A(_04036_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6123 (.Y(net6122),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.oe_shift_reg_q[4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6124 (.Y(net6123),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[10] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6125 (.Y(net6124),
+    .A(\i_chip_core.u_adc_wb.buffer[7][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6126 (.Y(net6125),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[44] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6127 (.Y(net6126),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.timeout_cntdown_q[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6128 (.Y(net6127),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.line_history_q[11] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6129 (.Y(net6128),
+    .A(\i_chip_core.u_adc_wb.buffer[30][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6130 (.Y(net6129),
+    .A(\i_chip_core.u_adc_wb.buffer[31][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6131 (.Y(net6130),
+    .A(\i_chip_core.u_adc_wb.buffer[6][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6132 (.Y(net6131),
+    .A(_02218_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6133 (.Y(net6132),
+    .A(\i_chip_core.u_adc_wb.buffer[28][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6134 (.Y(net6133),
+    .A(\i_chip_core.u_adc_wb.buffer[29][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6135 (.Y(net6134),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[188] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6136 (.Y(net6135),
+    .A(\i_chip_core.u_adc_wb.buffer[22][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6137 (.Y(net6136),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.in_ep_current[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6138 (.Y(net6137),
+    .A(\i_chip_core.u_adc_wb.ptr[4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6139 (.Y(net6138),
+    .A(_02685_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6140 (.Y(net6139),
+    .A(_02686_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6141 (.Y(net6140),
+    .A(\i_chip_core.u_adc_wb.buffer[29][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6142 (.Y(net6141),
+    .A(_03200_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6143 (.Y(net6142),
+    .A(\i_chip_core.u_adc_wb.buffer[19][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6144 (.Y(net6143),
+    .A(_03434_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6145 (.Y(net6144),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[38] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6146 (.Y(net6145),
+    .A(\i_chip_core.u_adc_wb.buffer[31][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6147 (.Y(net6146),
+    .A(_03599_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6148 (.Y(net6147),
+    .A(\i_chip_core.u_adc_wb.out_r[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6149 (.Y(net6148),
+    .A(_03466_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6150 (.Y(net6149),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6151 (.Y(net6150),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[65] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6152 (.Y(net6151),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.mem_waddr[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6153 (.Y(net6152),
+    .A(\i_chip_core.u_adc_wb.buffer[4][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6154 (.Y(net6153),
+    .A(\i_chip_core.u_adc_wb.buffer[12][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6155 (.Y(net6154),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[20] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6156 (.Y(net6155),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[98] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6157 (.Y(net6156),
+    .A(\i_chip_core.u_adc_wb.out_r[3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6158 (.Y(net6157),
+    .A(_03202_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6159 (.Y(net6158),
+    .A(\i_chip_core.u_adc_wb.buffer[11][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6160 (.Y(net6159),
+    .A(\i_chip_core.u_adc_wb.buffer[1][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6161 (.Y(net6160),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[114] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6162 (.Y(net6161),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[57] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6163 (.Y(net6162),
+    .A(_02919_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6164 (.Y(net6163),
+    .A(\i_chip_core.usb.u_usbdev.ns_cnt[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6165 (.Y(net6164),
+    .A(\i_chip_core.u_adc_wb.buffer[26][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6166 (.Y(net6165),
+    .A(_03384_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6167 (.Y(net6166),
+    .A(\i_chip_core.u_adc_wb.buffer[28][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6168 (.Y(net6167),
+    .A(_03211_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6169 (.Y(net6168),
+    .A(\i_chip_core.u_adc_wb.buffer[9][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6170 (.Y(net6169),
+    .A(\i_chip_core.u_adc_wb.buffer[13][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6171 (.Y(net6170),
+    .A(\i_chip_core.usb.u_usbdev.in_buf[15] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6172 (.Y(net6171),
+    .A(\i_chip_core.u_adc_wb.buffer[22][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6173 (.Y(net6172),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[59] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6174 (.Y(net6173),
+    .A(\i_chip_core.u_adc_wb.buffer[6][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6175 (.Y(net6174),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bit_history[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6176 (.Y(net6175),
+    .A(\i_chip_core.u_adc_wb.buffer[7][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6177 (.Y(net6176),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[36] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6178 (.Y(net6177),
+    .A(\i_chip_core.u_adc_wb.buffer[0][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6179 (.Y(net6178),
+    .A(\i_chip_core.u_adc_wb.buffer[26][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6180 (.Y(net6179),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[51] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6181 (.Y(net6180),
+    .A(\i_chip_core.u_adc_wb.buffer[31][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6182 (.Y(net6181),
+    .A(_03249_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6183 (.Y(net6182),
+    .A(\i_chip_core.u_adc_wb.buffer[13][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6184 (.Y(net6183),
+    .A(\i_chip_core.u_adc_wb.buffer[18][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6185 (.Y(net6184),
+    .A(\i_chip_core.u_adc_wb.buffer[18][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6186 (.Y(net6185),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[31] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6187 (.Y(net6186),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[34] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6188 (.Y(net6187),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[45] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6189 (.Y(net6188),
+    .A(\i_chip_core.u_adc_wb.buffer[12][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6190 (.Y(net6189),
+    .A(\i_chip_core.u_adc_wb.buffer[2][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6191 (.Y(net6190),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[110] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6192 (.Y(net6191),
+    .A(\i_chip_core.u_adc_wb.buffer[27][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6193 (.Y(net6192),
+    .A(_03365_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6194 (.Y(net6193),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[113] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6195 (.Y(net6194),
+    .A(\i_chip_core.u_adc_wb.buffer[5][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6196 (.Y(net6195),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[72] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6197 (.Y(net6196),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[95] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6198 (.Y(net6197),
+    .A(\i_chip_core.u_adc_wb.buffer[13][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6199 (.Y(net6198),
+    .A(\i_chip_core.u_adc_wb.buffer[2][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6200 (.Y(net6199),
+    .A(_03414_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6201 (.Y(net6200),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[100] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6202 (.Y(net6201),
+    .A(\i_chip_core.u_adc_wb.buffer[26][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6203 (.Y(net6202),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[41] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6204 (.Y(net6203),
+    .A(_03263_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6205 (.Y(net6204),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_max_used_q[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6206 (.Y(net6205),
+    .A(_03861_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6207 (.Y(net6206),
+    .A(\i_chip_core.u_adc_wb.buffer[2][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6208 (.Y(net6207),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[130] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6209 (.Y(net6208),
+    .A(\i_chip_core.u_adc_wb.buffer[14][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6210 (.Y(net6209),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[14] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6211 (.Y(net6210),
+    .A(\i_chip_core.u_adc_wb.buffer[18][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6212 (.Y(net6211),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[47] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6213 (.Y(net6212),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[59] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6214 (.Y(net6213),
+    .A(\i_chip_core.u_adc_wb.buffer[10][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6215 (.Y(net6214),
+    .A(\i_chip_core.u_adc_wb.buffer[10][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6216 (.Y(net6215),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[54] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6217 (.Y(net6216),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[133] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6218 (.Y(net6217),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[72] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6219 (.Y(net6218),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[131] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6220 (.Y(net6219),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[212] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6221 (.Y(net6220),
+    .A(_05752_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6222 (.Y(net6221),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[15] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6223 (.Y(net6222),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[55] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6224 (.Y(net6223),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[199] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6225 (.Y(net6224),
+    .A(\i_chip_core.u_adc_wb.buffer[30][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6226 (.Y(net6225),
+    .A(\i_chip_core.u_adc_wb.buffer[22][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6227 (.Y(net6226),
+    .A(_03149_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6228 (.Y(net6227),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[120] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6229 (.Y(net6228),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[9] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6230 (.Y(net6229),
+    .A(\i_chip_core.u_adc_wb.buffer[19][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6231 (.Y(net6230),
+    .A(\i_chip_core.u_adc_wb.buffer[27][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6232 (.Y(net6231),
+    .A(\i_chip_core.u_adc_wb.buffer[17][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6233 (.Y(net6232),
+    .A(\i_chip_core.u_adc_wb.buffer[31][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6234 (.Y(net6233),
+    .A(_03250_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6235 (.Y(net6234),
+    .A(\i_chip_core.u_adc_wb.buffer[21][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6236 (.Y(net6235),
+    .A(_03288_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6237 (.Y(net6236),
+    .A(\i_chip_core.u_adc_wb.buffer[29][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6238 (.Y(net6237),
+    .A(_03193_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6239 (.Y(net6238),
+    .A(\i_chip_core.u_adc_wb.buffer[10][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6240 (.Y(net6239),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[11] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6241 (.Y(net6240),
+    .A(\i_chip_core.u_adc_wb.buffer[19][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6242 (.Y(net6241),
+    .A(\i_chip_core.u_adc_wb.buffer[10][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6243 (.Y(net6242),
+    .A(\i_chip_core.u_adc_wb.buffer[30][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6244 (.Y(net6243),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.state_q[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6245 (.Y(net6244),
+    .A(_04265_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6246 (.Y(net6245),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6247 (.Y(net6246),
+    .A(\i_chip_core.u_adc_wb.buffer[12][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6248 (.Y(net6247),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6249 (.Y(net6248),
+    .A(\i_chip_core.u_adc_wb.buffer[8][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6250 (.Y(net6249),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[8] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6251 (.Y(net6250),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[129] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6252 (.Y(net6251),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[108] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6253 (.Y(net6252),
+    .A(_03679_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6254 (.Y(net6253),
+    .A(\i_chip_core.u_adc_wb.buffer[26][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6255 (.Y(net6254),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[23] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6256 (.Y(net6255),
+    .A(_03418_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6257 (.Y(net6256),
+    .A(\i_chip_core.u_adc_wb.buffer[1][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6258 (.Y(net6257),
+    .A(\i_chip_core.u_adc_wb.buffer[25][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6259 (.Y(net6258),
+    .A(\i_chip_core.u_adc_wb.buffer[6][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6260 (.Y(net6259),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[86] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6261 (.Y(net6260),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[76] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6262 (.Y(net6261),
+    .A(\i_chip_core.u_adc_wb.buffer[21][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6263 (.Y(net6262),
+    .A(\i_chip_core.usb.u_usbdev.intr_rx_crc_err.reg2hw_intr_state_q_i ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6264 (.Y(net6263),
+    .A(\i_chip_core.u_adc_wb.buffer[18][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6265 (.Y(net6264),
+    .A(\i_chip_core.u_adc_wb.buffer[25][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6266 (.Y(net6265),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[80] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6267 (.Y(net6266),
+    .A(\i_chip_core.u_adc_wb.buffer[28][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6268 (.Y(net6267),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6269 (.Y(net6268),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[12] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6270 (.Y(net6269),
+    .A(\i_chip_core.u_adc_wb.buffer[25][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6271 (.Y(net6270),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[70] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6272 (.Y(net6271),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[25] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6273 (.Y(net6272),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[93] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6274 (.Y(net6273),
+    .A(\i_chip_core.u_adc_wb.buffer[10][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6275 (.Y(net6274),
+    .A(_03447_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6276 (.Y(net6275),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[85] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6277 (.Y(net6276),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[18] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6278 (.Y(net6277),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[13] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6279 (.Y(net6278),
+    .A(\i_chip_core.u_adc_wb.buffer[24][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6280 (.Y(net6279),
+    .A(\i_chip_core.u_adc_wb.buffer[17][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6281 (.Y(net6280),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[78] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6282 (.Y(net6281),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[122] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6283 (.Y(net6282),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[131] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6284 (.Y(net6283),
+    .A(\i_chip_core.u_adc_wb.buffer[29][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6285 (.Y(net6284),
+    .A(_03201_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6286 (.Y(net6285),
+    .A(\i_chip_core.u_adc_wb.buffer[19][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6287 (.Y(net6286),
+    .A(_03433_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6288 (.Y(net6287),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.fifo_rptr[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6289 (.Y(net6288),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[18] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6290 (.Y(net6289),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[6] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6291 (.Y(net6290),
+    .A(_03246_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6292 (.Y(net6291),
+    .A(\i_chip_core.u_adc_wb.buffer[22][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6293 (.Y(net6292),
+    .A(\i_chip_core.u_adc_wb.buffer[25][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6294 (.Y(net6293),
+    .A(_03406_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6295 (.Y(net6294),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[43] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6296 (.Y(net6295),
+    .A(\i_chip_core.u_adc_wb.buffer[11][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6297 (.Y(net6296),
+    .A(\i_chip_core.u_adc_wb.buffer[24][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6298 (.Y(net6297),
+    .A(\i_chip_core.adc_wb_ack ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6299 (.Y(net6298),
+    .A(_03626_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6300 (.Y(net6299),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[24] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6301 (.Y(net6300),
+    .A(\i_chip_core.u_adc_wb.buffer[30][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6302 (.Y(net6301),
+    .A(_03181_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6303 (.Y(net6302),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[96] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6304 (.Y(net6303),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[11] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6305 (.Y(net6304),
+    .A(\i_chip_core.u_adc_wb.buffer[25][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6306 (.Y(net6305),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[187] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6307 (.Y(net6306),
+    .A(\i_chip_core.u_adc_wb.buffer[13][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6308 (.Y(net6307),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[126] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6309 (.Y(net6308),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6310 (.Y(net6309),
+    .A(\i_chip_core.u_adc_wb.buffer[3][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6311 (.Y(net6310),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[17] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6312 (.Y(net6311),
+    .A(_02749_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6313 (.Y(net6312),
+    .A(\i_chip_core.u_adc_wb.buffer[6][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6314 (.Y(net6313),
+    .A(_03292_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6315 (.Y(net6314),
+    .A(\i_chip_core.u_adc_wb.buffer[9][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6316 (.Y(net6315),
+    .A(\i_chip_core.u_adc_wb.buffer[0][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6317 (.Y(net6316),
+    .A(\i_chip_core.u_adc_wb.buffer[7][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6318 (.Y(net6317),
+    .A(_03297_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6319 (.Y(net6318),
+    .A(\i_chip_core.u_adc_wb.buffer[23][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6320 (.Y(net6319),
+    .A(\i_chip_core.u_adc_wb.buffer[20][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6321 (.Y(net6320),
+    .A(\i_chip_core.u_adc_wb.buffer[17][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6322 (.Y(net6321),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[92] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6323 (.Y(net6322),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[68] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6324 (.Y(net6323),
+    .A(\i_chip_core.u_adc_wb.buffer[23][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6325 (.Y(net6324),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[119] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6326 (.Y(net6325),
+    .A(\i_chip_core.u_adc_wb.buffer[31][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6327 (.Y(net6326),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[75] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6328 (.Y(net6327),
+    .A(\i_chip_core.u_adc_wb.buffer[4][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6329 (.Y(net6328),
+    .A(\i_chip_core.u_adc_wb.buffer[8][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6330 (.Y(net6329),
+    .A(\i_chip_core.u_adc_wb.buffer[26][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6331 (.Y(net6330),
+    .A(\i_chip_core.u_adc_wb.buffer[24][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6332 (.Y(net6331),
+    .A(\i_chip_core.u_adc_wb.buffer[18][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6333 (.Y(net6332),
+    .A(\i_chip_core.u_adc_wb.buffer[25][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6334 (.Y(net6333),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[26] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6335 (.Y(net6334),
+    .A(\i_chip_core.u_adc_wb.buffer[29][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6336 (.Y(net6335),
+    .A(\i_chip_core.u_adc_wb.buffer[14][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6337 (.Y(net6336),
+    .A(\i_chip_core.u_adc_wb.buffer[1][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6338 (.Y(net6337),
+    .A(\i_chip_core.u_adc_wb.buffer[13][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6339 (.Y(net6338),
+    .A(\i_chip_core.u_adc_wb.buffer[27][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6340 (.Y(net6339),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[23] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6341 (.Y(net6340),
+    .A(_02049_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6342 (.Y(net6341),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[42] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6343 (.Y(net6342),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6344 (.Y(net6343),
+    .A(_02696_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6345 (.Y(net6344),
+    .A(\i_chip_core.u_adc_wb.buffer[2][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6346 (.Y(net6345),
+    .A(\i_chip_core.u_adc_wb.buffer[7][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6347 (.Y(net6346),
+    .A(_03303_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6348 (.Y(net6347),
+    .A(\i_chip_core.u_adc_wb.buffer[2][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6349 (.Y(net6348),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[7] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6350 (.Y(net6349),
+    .A(\i_chip_core.u_adc_wb.buffer[13][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6351 (.Y(net6350),
+    .A(\i_chip_core.u_adc_wb.buffer[14][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6352 (.Y(net6351),
+    .A(\i_chip_core.u_adc_wb.buffer[6][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6353 (.Y(net6352),
+    .A(_03291_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6354 (.Y(net6353),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[117] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6355 (.Y(net6354),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[74] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6356 (.Y(net6355),
+    .A(_03165_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6357 (.Y(net6356),
+    .A(\i_chip_core.u_adc_wb.buffer[7][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6358 (.Y(net6357),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[105] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6359 (.Y(net6358),
+    .A(\i_chip_core.u_ztimer.spi_device.rx_data[7] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6360 (.Y(net6359),
+    .A(\i_chip_core.u_adc_wb.buffer[19][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6361 (.Y(net6360),
+    .A(\i_chip_core.u_adc_wb.buffer[4][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6362 (.Y(net6361),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[29] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6363 (.Y(net6362),
+    .A(\i_chip_core.u_adc_wb.buffer[20][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6364 (.Y(net6363),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[17] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6365 (.Y(net6364),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[32] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6366 (.Y(net6365),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[69] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6367 (.Y(net6366),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[97] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6368 (.Y(net6367),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[117] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6369 (.Y(net6368),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[128] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6370 (.Y(net6369),
+    .A(\i_chip_core.u_adc_wb.buffer[15][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6371 (.Y(net6370),
+    .A(_02320_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6372 (.Y(net6371),
+    .A(\i_chip_core.u_adc_wb.buffer[20][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6373 (.Y(net6372),
+    .A(_03429_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6374 (.Y(net6373),
+    .A(\i_chip_core.u_adc_wb.buffer[11][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6375 (.Y(net6374),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[132] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6376 (.Y(net6375),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[46] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6377 (.Y(net6376),
+    .A(\i_chip_core.u_adc_wb.buffer[1][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6378 (.Y(net6377),
+    .A(_03391_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6379 (.Y(net6378),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[111] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6380 (.Y(net6379),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[15] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6381 (.Y(net6380),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[66] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6382 (.Y(net6381),
+    .A(\i_chip_core.u_adc_wb.buffer[7][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6383 (.Y(net6382),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[30] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6384 (.Y(net6383),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[87] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6385 (.Y(net6384),
+    .A(\i_chip_core.u_adc_wb.buffer[23][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6386 (.Y(net6385),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[49] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6387 (.Y(net6386),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[48] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6388 (.Y(net6387),
+    .A(\i_chip_core.u_adc_wb.buffer[10][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6389 (.Y(net6388),
+    .A(\i_chip_core.u_adc_wb.buffer[23][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6390 (.Y(net6389),
+    .A(\i_chip_core.u_adc_wb.buffer[0][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6391 (.Y(net6390),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[8] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6392 (.Y(net6391),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[83] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6393 (.Y(net6392),
+    .A(\i_chip_core.u_adc_wb.buffer[24][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6394 (.Y(net6393),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[19] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6395 (.Y(net6394),
+    .A(\i_chip_core.u_adc_wb.buffer[9][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6396 (.Y(net6395),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[71] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6397 (.Y(net6396),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[115] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6398 (.Y(net6397),
+    .A(\i_chip_core.u_adc_wb.buffer[21][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6399 (.Y(net6398),
+    .A(_03284_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6400 (.Y(net6399),
+    .A(\i_chip_core.u_adc_wb.buffer[17][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6401 (.Y(net6400),
+    .A(\i_chip_core.u_adc_wb.buffer[30][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6402 (.Y(net6401),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6403 (.Y(net6402),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[81] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6404 (.Y(net6403),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[27] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6405 (.Y(net6404),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[17] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6406 (.Y(net6405),
+    .A(\i_chip_core.u_adc_wb.buffer[12][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6407 (.Y(net6406),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[134] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6408 (.Y(net6407),
+    .A(\i_chip_core.u_adc_wb.buffer[0][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6409 (.Y(net6408),
+    .A(\i_chip_core.u_adc_wb.buffer[14][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6410 (.Y(net6409),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[91] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6411 (.Y(net6410),
+    .A(_03984_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6412 (.Y(net6411),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[82] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6413 (.Y(net6412),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[52] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6414 (.Y(net6413),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6415 (.Y(net6414),
+    .A(\i_chip_core.u_adc_wb.buffer[18][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6416 (.Y(net6415),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[37] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6417 (.Y(net6416),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[6] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6418 (.Y(net6417),
+    .A(\i_chip_core.u_adc_wb.buffer[27][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6419 (.Y(net6418),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[123] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6420 (.Y(net6419),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[127] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6421 (.Y(net6420),
+    .A(\i_chip_core.u_adc_wb.buffer[20][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6422 (.Y(net6421),
+    .A(\i_chip_core.u_adc_wb.buffer[15][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6423 (.Y(net6422),
+    .A(_03802_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6424 (.Y(net6423),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.mem_waddr[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6425 (.Y(net6424),
+    .A(_02122_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6426 (.Y(net6425),
+    .A(\i_chip_core.u_adc_wb.buffer[1][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6427 (.Y(net6426),
+    .A(\i_chip_core.u_adc_wb.buffer[3][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6428 (.Y(net6427),
+    .A(\i_chip_core.u_adc_wb.buffer[6][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6429 (.Y(net6428),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[10] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6430 (.Y(net6429),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[9] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6431 (.Y(net6430),
+    .A(\i_chip_core.u_adc_wb.buffer[22][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6432 (.Y(net6431),
+    .A(\i_chip_core.u_adc_wb.buffer[27][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6433 (.Y(net6432),
+    .A(\i_chip_core.u_adc_wb.buffer[11][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6434 (.Y(net6433),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[6] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6435 (.Y(net6434),
+    .A(\i_chip_core.u_adc_wb.buffer[26][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6436 (.Y(net6435),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.data_shift_reg_q[4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6437 (.Y(net6436),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[109] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6438 (.Y(net6437),
+    .A(\i_chip_core.u_adc_wb.buffer[2][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6439 (.Y(net6438),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[13] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6440 (.Y(net6439),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[77] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6441 (.Y(net6440),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[21] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6442 (.Y(net6441),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6443 (.Y(net6442),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[14] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6444 (.Y(net6443),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[62] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6445 (.Y(net6444),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[44] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6446 (.Y(net6445),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[61] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6447 (.Y(net6446),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[40] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6448 (.Y(net6447),
+    .A(_03266_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6449 (.Y(net6448),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[8] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6450 (.Y(net6449),
+    .A(\i_chip_core.u_adc_wb.buffer[11][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6451 (.Y(net6450),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[173] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6452 (.Y(net6451),
+    .A(\i_chip_core.u_adc_wb.buffer[30][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6453 (.Y(net6452),
+    .A(_03184_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6454 (.Y(net6453),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.fifo_rptr[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6455 (.Y(net6454),
+    .A(_05800_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6456 (.Y(net6455),
+    .A(\i_chip_core.u_adc_wb.buffer[21][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6457 (.Y(net6456),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.out_xact_state[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6458 (.Y(net6457),
+    .A(\i_chip_core.u_adc_wb.buffer[17][3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6459 (.Y(net6458),
+    .A(\i_chip_core.u_adc_wb.buffer[9][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6460 (.Y(net6459),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[125] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6461 (.Y(net6460),
+    .A(_03332_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6462 (.Y(net6461),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[94] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6463 (.Y(net6462),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[103] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6464 (.Y(net6463),
+    .A(\i_chip_core.usb.rvalid_q ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6465 (.Y(net6464),
+    .A(\i_chip_core.u_adc_wb.buffer[22][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6466 (.Y(net6465),
+    .A(_03280_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6467 (.Y(net6466),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[121] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6468 (.Y(net6467),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6469 (.Y(net6468),
+    .A(_02755_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6470 (.Y(net6469),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[99] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6471 (.Y(net6470),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[21] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6472 (.Y(net6471),
+    .A(\i_chip_core.u_adc_wb.buffer[17][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6473 (.Y(net6472),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.frame_index_raw[9] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6474 (.Y(net6473),
+    .A(\i_chip_core.u_adc_wb.buffer[28][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6475 (.Y(net6474),
+    .A(\i_chip_core.u_adc_wb.buffer[14][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6476 (.Y(net6475),
+    .A(\i_chip_core.u_adc_wb.buffer[12][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6477 (.Y(net6476),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[63] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6478 (.Y(net6477),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[22] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6479 (.Y(net6478),
+    .A(\i_chip_core.usb.u_usbdev.in_buf[10] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6480 (.Y(net6479),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6481 (.Y(net6480),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[64] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6482 (.Y(net6481),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[52] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6483 (.Y(net6482),
+    .A(_05901_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6484 (.Y(net6483),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[60] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6485 (.Y(net6484),
+    .A(\i_chip_core.u_adc_wb.buffer[15][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6486 (.Y(net6485),
+    .A(_03803_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6487 (.Y(net6486),
+    .A(\i_chip_core.u_adc_wb.buffer[9][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6488 (.Y(net6487),
+    .A(_03444_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6489 (.Y(net6488),
+    .A(\i_chip_core.u_adc_wb.buffer[1][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6490 (.Y(net6489),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[79] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6491 (.Y(net6490),
+    .A(\i_chip_core.u_adc_wb.buffer[8][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6492 (.Y(net6491),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[12] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6493 (.Y(net6492),
+    .A(\i_chip_core.u_adc_wb.buffer[12][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6494 (.Y(net6493),
+    .A(\i_chip_core.u_adc_wb.buffer[4][5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6495 (.Y(net6494),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6496 (.Y(net6495),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[35] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6497 (.Y(net6496),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[13] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6498 (.Y(net6497),
+    .A(\i_chip_core.u_adc_wb.buffer[3][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6499 (.Y(net6498),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[15] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6500 (.Y(net6499),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[12] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6501 (.Y(net6500),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6502 (.Y(net6501),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[159] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6503 (.Y(net6502),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[89] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6504 (.Y(net6503),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[10] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6505 (.Y(net6504),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[106] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6506 (.Y(net6505),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[31] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6507 (.Y(net6506),
+    .A(\i_chip_core.u_adc_wb.buffer[14][4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6508 (.Y(net6507),
+    .A(\i_chip_core.u_adc_wb.buffer[3][0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6509 (.Y(net6508),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[28] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6510 (.Y(net6509),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[53] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6511 (.Y(net6510),
+    .A(\i_chip_core.u_ztimer.spi_device.cio_csb_syned ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6512 (.Y(net6511),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[16] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6513 (.Y(net6512),
+    .A(\i_chip_core.u_adc_wb.buffer[3][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6514 (.Y(net6513),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[19] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6515 (.Y(net6514),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[88] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6516 (.Y(net6515),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[18] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6517 (.Y(net6516),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[19] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6518 (.Y(net6517),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[102] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6519 (.Y(net6518),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[10] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6520 (.Y(net6519),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.data_shift_reg_q[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6521 (.Y(net6520),
+    .A(\i_chip_core.u_adc_wb.buffer[23][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6522 (.Y(net6521),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6523 (.Y(net6522),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.fifo_wptr[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6524 (.Y(net6523),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_put_addr[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6525 (.Y(net6524),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[23] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6526 (.Y(net6525),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[104] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6527 (.Y(net6526),
+    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.miso_reg ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6528 (.Y(net6527),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[25] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6529 (.Y(net6528),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[11] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6530 (.Y(net6529),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[116] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6531 (.Y(net6530),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[38] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6532 (.Y(net6531),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[11] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6533 (.Y(net6532),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6534 (.Y(net6533),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[14] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6535 (.Y(net6534),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[16] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6536 (.Y(net6535),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[27] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6537 (.Y(net6536),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6538 (.Y(net6537),
+    .A(\i_chip_core.usb.u_usbdev.intr_rx_crc_err.reg2hw_intr_enable_q_i ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6539 (.Y(net6538),
+    .A(_05720_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6540 (.Y(net6539),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[7] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6541 (.Y(net6540),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[35] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6542 (.Y(net6541),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[4] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6543 (.Y(net6542),
+    .A(\i_chip_core.u_adc_wb.buffer[28][1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6544 (.Y(net6543),
+    .A(_03214_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6545 (.Y(net6544),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6546 (.Y(net6545),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_rxfifo.gen_normal_fifo.storage[112] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6547 (.Y(net6546),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6548 (.Y(net6547),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6549 (.Y(net6548),
+    .A(\i_chip_core.u_ztimer.cnt_rst_en ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6550 (.Y(net6549),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[78] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6551 (.Y(net6550),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[41] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6552 (.Y(net6551),
+    .A(_05497_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6553 (.Y(net6552),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[9] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6554 (.Y(net6553),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[20] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6555 (.Y(net6554),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[24] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6556 (.Y(net6555),
+    .A(\i_chip_core.u_adc_wb.buffer[11][2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6557 (.Y(net6556),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[8] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6558 (.Y(net6557),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[26] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6559 (.Y(net6558),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[57] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6560 (.Y(net6559),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[30] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6561 (.Y(net6560),
+    .A(\i_chip_core.usb.u_usbdev.intr_rx_pid_err.reg2hw_intr_enable_q_i ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6562 (.Y(net6561),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_pid[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6563 (.Y(net6562),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[66] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6564 (.Y(net6563),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6565 (.Y(net6564),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[13] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6566 (.Y(net6565),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[28] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6567 (.Y(net6566),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[36] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6568 (.Y(net6567),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[7] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6569 (.Y(net6568),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[37] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6570 (.Y(net6569),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.data_shift_reg_q[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6571 (.Y(net6570),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[34] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6572 (.Y(net6571),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[63] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6573 (.Y(net6572),
+    .A(\i_chip_core.usb.u_usbdev.in_buf_q[3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6574 (.Y(net6573),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[10] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6575 (.Y(net6574),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[29] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6576 (.Y(net6575),
+    .A(\i_chip_core.usb.u_usbdev.in_size[27] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6577 (.Y(net6576),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[42] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6578 (.Y(net6577),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[79] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6579 (.Y(net6578),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avsetupfifo.gen_normal_fifo.storage[6] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6580 (.Y(net6579),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[15] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6581 (.Y(net6580),
+    .A(\i_chip_core.usb.u_usbdev.mem_rsteering ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6582 (.Y(net6581),
+    .A(\i_chip_core.u_ztimer.spi_device.s_bit_banging.bit_cnt[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6583 (.Y(net6582),
+    .A(\i_chip_core.usb.u_usbdev.reg2hw[202] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6584 (.Y(net6583),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[33] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6585 (.Y(net6584),
+    .A(\i_chip_core.usb.u_usbdev.in_size[14] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6586 (.Y(net6585),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[32] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6587 (.Y(net6586),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[83] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6588 (.Y(net6587),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[39] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6589 (.Y(net6588),
+    .A(_02172_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6590 (.Y(net6589),
+    .A(_02510_));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6591 (.Y(net6590),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_rx.bit_phase_q[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6592 (.Y(net6591),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[2] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6593 (.Y(net6592),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_nb_out_pe.out_xact_state[3] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6594 (.Y(net6593),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[55] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6595 (.Y(net6594),
+    .A(\i_chip_core.usb.u_usbdev.ns_cnt[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6596 (.Y(net6595),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[82] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6597 (.Y(net6596),
+    .A(\i_chip_core.usb.u_usbdev.in_size[18] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6598 (.Y(net6597),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[12] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6599 (.Y(net6598),
+    .A(\i_chip_core.usb.u_usbdev.frame[5] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6600 (.Y(net6599),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.data_shift_reg_q[6] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6601 (.Y(net6600),
+    .A(\i_chip_core.u_ztimer.spi_device.cnt_rd_en ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6602 (.Y(net6601),
+    .A(\i_chip_core.usb.u_usbdev.hw2reg[80] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6603 (.Y(net6602),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_avoutfifo.gen_normal_fifo.storage[32] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6604 (.Y(net6603),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bitstuff_q3 ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6605 (.Y(net6604),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.u_usb_fs_tx.bitstuff_q ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6606 (.Y(net6605),
+    .A(\i_chip_core.usb.u_usbdev.usb_mem_b_wdata[7] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6607 (.Y(net6606),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.out_ep_put_addr[0] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6608 (.Y(net6607),
+    .A(\i_chip_core.u_ztimer.spi_device.s_core.byte_cnt[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6609 (.Y(net6608),
+    .A(\i_chip_core.usb.u_usbdev.link_reset ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6610 (.Y(net6609),
+    .A(\i_chip_core.u_adc_wb.out_r[0] ));
  gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6611 (.Y(net6610),
+    .A(\i_chip_core.usb.u_usbdev.usbdev_impl.u_usb_fs_nb_pe.rx_pid[1] ));
+ gf180mcu_as_sc_mcu7t3v3__dlybuff_2 hold6612 (.Y(net6611),
     .A(\i_chip_core.u_adc_wb.out_r[0] ));
  apad_helper \i_chip_core.apad_helper_adc10_vin  (.PAD(analog_PAD[6]),
     .SIG(\i_chip_core.adc10_vin ));
@@ -108407,7 +108394,7 @@ module chip_top (clk_PAD,
     .Y(net2840));
  gf180mcu_as_sc_mcu7t3v3__buff_2 rebuffer2842 (.A(_02178_),
     .Y(net2841));
- gf180mcu_as_sc_mcu7t3v3__buff_2 rebuffer2843 (.A(net5565),
+ gf180mcu_as_sc_mcu7t3v3__buff_2 rebuffer2843 (.A(net5571),
     .Y(net2842));
  gf180mcu_as_sc_mcu7t3v3__buff_8 rebuffer2864 (.A(net110),
     .Y(net2863));
@@ -108421,8 +108408,8 @@ module chip_top (clk_PAD,
     .Y(net2878));
  gf180mcu_as_sc_mcu7t3v3__buff_2 rebuffer2960 (.A(net2839),
     .Y(net2959));
- gf180mcu_as_sc_mcu7t3v3__buff_2 rebuffer5566 (.A(_02181_),
-    .Y(net5565));
+ gf180mcu_as_sc_mcu7t3v3__buff_2 rebuffer5572 (.A(_02181_),
+    .Y(net5571));
  gf180mcu_fd_io__in_c rst_n_pad (.PAD(rst_n_PAD),
     .PD(net1870),
     .PU(net1871),
@@ -108785,4 +108772,5 @@ module chip_top (clk_PAD,
     .Y(net96));
  gf180mcu_as_sc_mcu7t3v3__clkbuff_8 wire97 (.A(_05299_),
     .Y(net97));
+ LOGO zedulo_tillitis_logo ();
 endmodule
