@@ -129,7 +129,8 @@ module uart_tb;
 
     spiflash #(
         .FILENAME({`HEX_PREFIX, "uart.hex"})
-    ) spiflash (
+    ) 
+    spiflash (
         .csb(flash_csb),
         .clk(flash_clk),
         .io0(flash_io0),

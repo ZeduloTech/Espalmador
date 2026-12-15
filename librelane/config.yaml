@@ -167,6 +167,25 @@ GRT_ANTENNA_MARGIN: 20
 GRT_ANTENNA_ITERS: 10
 DRT_ANTENNA_REPAIR_ITERS: 10
 
+# Routing rules for analog nets
+RSZ_DONT_TOUCH_RX: "^analog_"
+
+#NON_DEFAULT_RULES:
+  ## 4 times the width and 2 times spacing
+  #NDR_analog:
+    #width: ["*4"]
+    #spacing: ["*3"]
+    #via: ["Via1_2CUT_H", "Via2_2CUT_H", "Via3_2CUT_H", "Via4_2CUT_H"]
+
+#DRT_ASSIGN_NDR:
+  ## Match just by "analog"
+  #"^analog_": NDR_analog
+
+##CTS_APPLY_NDR: none 
+
+#DRT_DISABLE_AUTO_TAPER:
+#- "^analog_"
+
 # Do not error on magic DRC violations
 # Note: Passing magic DRC is not required for the submission.
 # However, it is recommended to fix or carefully review all violations.

@@ -108,7 +108,7 @@ async def jtag_test(dut):
     await Timer(20, "us")
 
     bus = JTAGBus(dut, prefix="jtag")
-    jtag = JTAGDriver(bus)
+    jtag = JTAGDriver(bus, period=100)
     dev = VexDevice()
     dev.idle_delay = 16     # CDC toggle needs core-clock cycles to land
     jtag.add_device(dev)
@@ -225,8 +225,8 @@ def test_chip_top_runner(test : str):
         "SIM_FAST" : 1, 
         "BIT_ADC" : 6,  # 6bit adc 
         "SLOT_" + slot : "", 
-        "HEX_PREFIX" : hex_prefix,
-        "FINAL_PREFIX" : str(proj_path / "../final") + "/",
+        "HEX_PREFIX" : rf'''"{hex_prefix}"''',
+        "FINAL_PREFIX" : rf'''"{str(proj_path / "../final") + "/"}"''',
         "CARAVEL_FINAL_PREFIX" : str(proj_path / "../caravel/final") + "/",
         "OSC_FINAL_PREFIX" : str(proj_path / "../caravel/ring_osc2x13/final") + "/"
     })

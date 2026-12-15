@@ -64,12 +64,12 @@ module chip_core #(
 
     // ADC
     wire [31:0] adc_wb_dat_rd;
-    wire	adc_wb_ack;
-    wire 	adc_xrst;
+    wire    adc_wb_ack;
+    wire     adc_xrst;
     wire [5:0]  adc_out;
-    wire	adc_eoc;
-    wire	adc6_vin;
-    wire	adc10_vin;
+    wire    adc_eoc;
+    (* dont_touch *) wire analog_adc6_vin;
+    (* dont_touch *) wire analog_adc10_vin;
     
     // Additional Caravel signals
     wire npor;
@@ -82,12 +82,12 @@ module chip_core #(
     wire [2:0] usb_irq;
     
     // Ztimer
-    wire ztimer_extpulse;
-    wire ztimer_start;
-    wire ztimer_stop;
+    (* dont_touch *) wire analog_ztimer_extpulse;
+    (* dont_touch *) wire analog_ztimer_start;
+    (* dont_touch *) wire analog_ztimer_stop;
     
     // Xtal
-    wire xtal_osc1, xtal_osc2;
+    (* dont_touch *) wire analog_xtal_osc1, analog_xtal_osc2;
 
     // #####################################################################
     // ############################# IO CONFIG #############################
@@ -163,8 +163,8 @@ module chip_core #(
 
     // XTAL driver IP
     (* keep, dont_touch *) XTAL xtal_driver (
-        .OSC1(xtal_osc1),
-        .OSC2(xtal_osc2),
+        .OSC1(analog_xtal_osc1),
+        .OSC2(analog_xtal_osc2),
         .VCLOCK(xtal_clk)
     );
     assign bidir_out[`PAD_SYS_CLK_FB] = xtal_clk;
@@ -245,8 +245,8 @@ module chip_core #(
         .jtag_tdi(bidir_in[`PAD_JTAG_TDI]),
         .jtag_tdo(bidir_out[`PAD_JTAG_TDO]),
 
-	//BOD
-	.bod_enable(bod_enable)
+        //BOD
+        .bod_enable(bod_enable)
 
     );
     assign caravel_start_mode = 1'b0;
@@ -257,10 +257,10 @@ module chip_core #(
 
 
    (* keep, dont_touch *) ztimer  u_ztimer (
-	`ifdef USE_POWER_PINS
-	.VDD(VDD),
-	.VSS(VSS),
-	`endif
+        `ifdef USE_POWER_PINS
+        .VDD(VDD),
+        .VSS(VSS),
+        `endif
 
         .clk_i         (core_clk),   // post-mux chip clock
         .rst_ni        (rst_n),
@@ -272,9 +272,9 @@ module chip_core #(
         .cio_sd_o      (bidir_out[`PAD_ZTIMER_SDO]),
 
         // controls
-        .extpulse      (ztimer_extpulse), 
-        .start_i       (ztimer_start),
-        .stop_i        (ztimer_stop)
+        .extpulse      (analog_ztimer_extpulse), 
+        .start_i       (analog_ztimer_start),
+        .stop_i        (analog_ztimer_stop)
     );
 
     //
@@ -298,7 +298,7 @@ module chip_core #(
 
         .usb_dp_oe_o      (usb_dp_oe),
         .usb_dn_oe_o      (usb_dn_oe),
-	.usb_interrupts   (usb_irq),
+    .usb_interrupts   (usb_irq),
         .usb_dp_pullup_o  (bidir_pu [`PAD_USB_DP]),
         .usb_dn_pullup_o  (bidir_pu [`PAD_USB_DN]),
         .usb_diff_rx_en_o (usb_rx_en),
@@ -353,72 +353,72 @@ module chip_core #(
 
     //  ADC Digital interface + Macro
     adc_wb #(
-	.BASE (32'h3000_2100),
-	.DEPTH (32)
+        .BASE (32'h3000_2100),
+        .DEPTH (32)
     ) u_adc_wb (
-	.wb_clk_i (user_wb_clk),
-	.wb_rst_i (user_wb_rst),
-	.wbs_stb_i (user_wb_stb),
-	.wbs_cyc_i (user_wb_cyc),
-	.wbs_we_i (user_wb_we),
-	.wbs_sel_i (user_wb_sel),
-	.wbs_adr_i (user_wb_adr),
-	.wbs_dat_i (user_wb_dat_wr),
-	.wbs_ack_o (adc_wb_ack),
-	.wbs_dat_o (adc_wb_dat_rd),
+        .wb_clk_i (user_wb_clk),
+        .wb_rst_i (user_wb_rst),
+        .wbs_stb_i (user_wb_stb),
+        .wbs_cyc_i (user_wb_cyc),
+        .wbs_we_i (user_wb_we),
+        .wbs_sel_i (user_wb_sel),
+        .wbs_adr_i (user_wb_adr),
+        .wbs_dat_i (user_wb_dat_wr),
+        .wbs_ack_o (adc_wb_ack),
+        .wbs_dat_o (adc_wb_dat_rd),
 
-	.adc_xrst (adc_xrst),
-	.adc_out  (adc_out),
-	.adc_eoc  (adc_eoc) 
+        .adc_xrst (adc_xrst),
+        .adc_out  (adc_out),
+        .adc_eoc  (adc_eoc) 
     );
 
     (* keep, dont_touch *)
     SAR_ADC u_adc (
-	`ifdef USE_POWEPINS
-	.VDD(VDD),
-	.VSS(VSS),
-	`endif
-	.VIN  (adc6_vin),
-	.CLK  (user_wb_clk),
-	.XRST (adc_xrst),
-	.OUT  (adc_out),
-	.EOC  (adc_eoc)
+        `ifdef USE_POWEPINS
+        .VDD(VDD),
+        .VSS(VSS),
+        `endif
+        .VIN  (analog_adc6_vin),
+        .CLK  (user_wb_clk),
+        .XRST (adc_xrst),
+        .OUT  (adc_out),
+        .EOC  (adc_eoc)
     );
 
     // Analog pad helpers, necessary for analog signals to be routed by OpenROAD
-    apad_helper apad_helper_adc6_vin (
+    (* keep, dont_touch *) apad_helper apad_helper_adc6_vin (
         .PAD(analog[`PADA_ADC6_VIN]),
-        .SIG(adc6_vin)
+        .SIG(analog_adc6_vin)
     );
 
-    apad_helper apad_helper_adc10_vin (
+    (* keep, dont_touch *) apad_helper apad_helper_adc10_vin (
         .PAD(analog[`PADA_ADC10_VIN]),
-        .SIG(adc10_vin)
+        .SIG(analog_adc10_vin)
     );
 
-    apad_helper apad_helper_extpulse (
+    (* keep, dont_touch *) apad_helper apad_helper_extpulse (
         .PAD(analog[`PADA_ZTIMER_EXTPULSE]),
-        .SIG(ztimer_extpulse)
+        .SIG(analog_ztimer_extpulse)
     );
     
-    apad_helper apad_helper_start (
+    (* keep, dont_touch *) apad_helper apad_helper_start (
         .PAD(analog[`PADA_ZTIMER_START]),
-        .SIG(ztimer_start)
+        .SIG(analog_ztimer_start)
     );
     
-    apad_helper apad_helper_stop (
+    (* keep, dont_touch *) apad_helper apad_helper_stop (
         .PAD(analog[`PADA_ZTIMER_STOP]),
-        .SIG(ztimer_stop)
+        .SIG(analog_ztimer_stop)
     );
     
-    apad_helper apad_helper_osc1 (
+    (* keep, dont_touch *) apad_helper apad_helper_osc1 (
         .PAD(analog[`PADA_XTAL_OSC1]),
-        .SIG(xtal_osc1)
+        .SIG(analog_xtal_osc1)
     );
     
-    apad_helper apad_helper_osc2 (
+    (* keep, dont_touch *) apad_helper apad_helper_osc2 (
         .PAD(analog[`PADA_XTAL_OSC2]),
-        .SIG(xtal_osc2)
+        .SIG(analog_xtal_osc2)
     );
 
 endmodule
