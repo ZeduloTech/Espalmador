@@ -39,6 +39,7 @@ module chip_core #(
 
     // Clocks
     wire xtal_clk;
+    wire core_clk_prebuf;
     wire core_clk;
 
     // Wishbone from Caravel
@@ -88,6 +89,7 @@ module chip_core #(
     
     // Xtal
     (* dont_touch *) wire analog_xtal_osc1, analog_xtal_osc2;
+    wire clk_sel;
 
     // #####################################################################
     // ############################# IO CONFIG #############################
@@ -170,17 +172,27 @@ module chip_core #(
     assign bidir_out[`PAD_SYS_CLK_FB] = xtal_clk;
 
     // Clock input selector, 0 - CMOS, 1 - XTAL
-    (* keep, dont_touch *) gf180mcu_as_sc_mcu7t3v3__mux2_4 clk_mux (
+    (* keep, dont_touch *) gf180mcu_as_sc_mcu7t3v3__mux2_2 clk_mux (
         .A(clk),
         .B(xtal_clk),
-        .S(input_in[`PADI_SYS_CLKSEL]),
-        .Y(core_clk)
+        .S(clk_sel),
+        .Y(core_clk_prebuf)
     );
-
-    // Buffer wb clock
+    
+    (* keep, dont_touch *) gf180mcu_as_sc_mcu7t3v3__buff_4 clk_sel_buf (
+        .A(input_in[`PADI_SYS_CLKSEL]),
+        .Y(clk_sel)
+    );
+    
     (* keep, dont_touch *) gf180mcu_as_sc_mcu7t3v3__clkbuff_8 wb_clk_buf (
         .A(user_wb_clk_prebuf),
         .Y(user_wb_clk)
+    );
+
+    // Buffer wb clock
+    (* keep, dont_touch *) gf180mcu_as_sc_mcu7t3v3__clkbuff_8 sys_clk_buf (
+        .A(core_clk_prebuf),
+        .Y(core_clk)
     );
 
     caravel_core caravel (

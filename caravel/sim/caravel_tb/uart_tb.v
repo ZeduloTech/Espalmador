@@ -51,7 +51,8 @@ module uart_tb;
     assign uart_tx = mprj_io[6];
     assign mprj_io[5] = uart_rx;
 
-    always #10.42 clock <= (clock === 1'b0);    // 48 MHz
+    //always #10.42 clock <= (clock === 1'b0);    // 48 MHz
+    assign uut.in_pads[`PADI_SYS_CLKSEL] = 1'b1;    // use xtal
 
     initial begin
         clock = 0;

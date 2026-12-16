@@ -62,7 +62,7 @@ if {$hierarchical_sta} {
     set wb_inputs [get_pins [list $cvl/user_wb_*_i* ]]
     
     # Set Caravel WB delays
-    set delta 1.5
+    set delta 1.8
     set_input_delay_from_macro $wb_outputs $wb_clock_name $clk_source \
         [expr $caravel_out_min_delay - $delta] [expr $caravel_period - $caravel_out_max_delay + $delta]
     set_output_delay_to_macro $wb_inputs $wb_clock_name $clk_source \
