@@ -75,6 +75,15 @@ create_clock [get_pin i_chip_core.u_ztimer.clk_buf/Y] -name ztimer_clk -period 2
  
 ###################### GENERAL CONSTRAINTS ############################# 
 
+create_clock [get_pin {bidir[18].pad/Y}] -name jtag_clk -period 10
+
+set_clock_groups \
+   -name clock_group_async \
+   -asynchronous \
+   -group [get_clocks $wb_clock_name] \
+   -group [get_clocks ztimer_clk] \
+   -group [get_clocks jtag_clk] 
+
 set_false_path -through [get_pins $cvl/user_wb_rst_o]
 #set_case_analysis 0 [get_pins $cvl/user_wb_rst_o]
 

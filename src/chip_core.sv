@@ -38,7 +38,8 @@ module chip_core #(
     // #####################################################################
 
     // Clocks
-    wire xtal_clk;
+    (* dont_touch *) wire xtal_clk_prebuf;
+    (* dont_touch *) wire xtal_clk;
     wire core_clk_prebuf;
     wire core_clk;
 
@@ -167,7 +168,12 @@ module chip_core #(
     (* keep, dont_touch *) XTAL xtal_driver (
         .OSC1(analog_xtal_osc1),
         .OSC2(analog_xtal_osc2),
-        .VCLOCK(xtal_clk)
+        .VCLOCK(xtal_clk_prebuf)
+    );
+    
+    (* keep, dont_touch *) gf180mcu_as_sc_mcu7t3v3__clkbuff_12 xtal_clk_buf (
+        .A(xtal_clk_prebuf),
+        .Y(xtal_clk)
     );
     assign bidir_out[`PAD_SYS_CLK_FB] = xtal_clk;
 
