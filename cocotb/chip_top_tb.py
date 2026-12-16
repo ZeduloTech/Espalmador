@@ -10,6 +10,7 @@ from pathlib import Path
 import shutil
 
 import cocotb
+cocotb.__version__ = "2.1.0"    # !!! ugly hack to workaround nix-eda bug !!!
 from cocotb.clock import Clock
 from cocotb.triggers import Timer, RisingEdge
 from cocotbext.uart import UartSink

@@ -267,5 +267,5 @@ add_pdn_connect \
     #}
 #} else {
     ## Config for 5V SRAM
-    source [file join [file dirname [info script]] "pdn_3v3_sram.tcl"]
+    #source [file join [file dirname [info script]] "pdn_3v3_sram.tcl"]
 #}

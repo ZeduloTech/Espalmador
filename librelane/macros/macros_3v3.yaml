@@ -91,32 +91,29 @@ MACROS:
         orientation: N
 
   # 3.3V SRAM
-  gf180mcu_ocd_ip_sram__sram512x8m8wm1:
+  gf180_ram_1024x8_wrapper:
     gds:
-      - pdk_dir::libs.ref/gf180mcu_ocd_ip_sram/gds/gf180mcu_ocd_ip_sram__sram512x8m8wm1.gds
+      - dir::../ip/sram/gf180_ram_1024x8_wrapper.gds.gz
     lef:
-      - pdk_dir::libs.ref/gf180mcu_ocd_ip_sram/lef/gf180mcu_ocd_ip_sram__sram512x8m8wm1.lef
+      - dir::../ip/sram/gf180_ram_1024x8_wrapper.lef
     vh:
-      - pdk_dir::libs.ref/gf180mcu_ocd_ip_sram/verilog/gf180mcu_ocd_ip_sram__sram512x8m8wm1__blackbox_pp.v
+      - dir::../ip/sram/gf180_ram_1024x8_wrapper.vh
     lib:
-      "*_tt_025C_3v30":
-        - pdk_dir::libs.ref/gf180mcu_ocd_ip_sram/lib/gf180mcu_ocd_ip_sram__sram512x8m8wm1__tt_025C_3v30.lib
-      "*_ff_n40C_3v60":
-        - pdk_dir::libs.ref/gf180mcu_ocd_ip_sram/lib/gf180mcu_ocd_ip_sram__sram512x8m8wm1__ff_n40C_3v60.lib
-      "*_ss_125C_3v00":
-        - pdk_dir::libs.ref/gf180mcu_ocd_ip_sram/lib/gf180mcu_ocd_ip_sram__sram512x8m8wm1__ss_125C_3v00.lib
+      "*tt*" : [ dir::../ip/sram/gf180_ram_1024x8_wrapper__tt_025C_3v30.lib ]
+      "*ss*" : [ dir::../ip/sram/gf180_ram_1024x8_wrapper__ss_125C_3v00.lib ]
+      "*ff*" : [ dir::../ip/sram/gf180_ram_1024x8_wrapper__ff_n40C_3v60.lib ]
     instances:      ## Make sure to specify the SRAMs in pdn_cfg.tcl
       i_chip_core.usb.sram_0:
-        location: [2064, 1700] #tight 2210 
+        location: [2064, 1565] #tight 2210 
         orientation: N
       i_chip_core.usb.sram_1:
-        location: [2404, 1700] #2520
+        location: [2404, 1565] #2520
         orientation: N
       i_chip_core.usb.sram_2:
-        location: [2744, 1700] #2830
+        location: [2744, 1565] #2830
         orientation: N
       i_chip_core.usb.sram_3:
-        location: [3084, 1700] #3140
+        location: [3084, 1565] #3140
         orientation: N
         
   caravel_core:
@@ -193,7 +190,7 @@ MACROS:
       - dir::../pstdc/final/vh/pstdc_bb.v
     instances:
       i_chip_core.u_ztimer.sc_start.c_tdc:
-        location: [500, 1515]
+        location: [500, 1615]
         orientation: N
 
   uncompensated_psTDC:
@@ -205,7 +202,7 @@ MACROS:
       - dir::../pstdc/final/vh/pstdc_bb.v
     instances:
       i_chip_core.u_ztimer.sc_direct.u_tdc:
-        location: [500, 1600]
+        location: [500, 1700]
         orientation: N
 
   shrinking_tdc:
@@ -217,7 +214,7 @@ MACROS:
       - dir::../pstdc/final/vh/pstdc_bb.v
     instances:
       i_chip_core.u_ztimer.sc_stop.pstdc:
-        location: [500, 1690]
+        location: [500, 1790]
         orientation: N
 
   SAR_ADC:
