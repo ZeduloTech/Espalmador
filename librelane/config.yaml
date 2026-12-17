@@ -153,7 +153,10 @@ PDN_HPITCH: 50
 PDN_CORE_RING_CONNECT_TO_PAD_LAYERS: [Metal2]
 
 # To disable ports buffering & wire repair with dly cells as they degrade timing
-PNR_EXCLUDED_CELL_FILE: dir::../caravel/librelane/pnr_exclude.cells
+#PNR_EXCLUDED_CELL_FILE: dir::../caravel/librelane/pnr_exclude.cells
+EXTRA_EXCLUDED_CELLS:
+  - "gf180mcu_fd_sc_mcu7t5v0*"
+  - "gf180mcu_as_sc_mcu7t3v3__mux2_4"
 
 RUN_POST_GRT_RESIZER_TIMING: True
 GRT_RESIZER_HOLD_SLACK_MARGIN: 1.5

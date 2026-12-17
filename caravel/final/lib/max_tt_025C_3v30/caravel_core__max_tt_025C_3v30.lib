@@ -143,7 +143,7 @@ library (caravel_core) {
   }
 
   cell ("caravel_core") {
-    area : 3151663.500 
+    area : 3151653.500 
     is_macro_cell : true;
     pin("bod_enable") {
       direction : input;
@@ -151,55 +151,55 @@ library (caravel_core) {
     }
     pin("clock_core") {
       direction : input;
-      capacitance : 0.1202;
+      capacitance : 0.1486;
     }
     pin("flash_clk_frame") {
       direction : output;
-      capacitance : 0.0048;
-      timing() {
-        related_pin : "flash_clk_frame";
-        timing_type : rising_edge;
-        cell_rise(template_1) {
-          index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
-          values("4.23684,4.24183,4.26222,4.31777,4.44639,5.00794,5.86703");
-        }
-        rise_transition(template_1) {
-          index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
-          values("0.01905,0.02274,0.03734,0.08444,0.20059,0.71304,1.49802");
-        }
-        cell_fall(template_1) {
-          index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
-          values("-0.01139,-0.00701,0.01073,0.05243,0.13701,0.49628,1.04608");
-        }
-        fall_transition(template_1) {
-          index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
-          values("0.01892,0.02135,0.03055,0.05713,0.12283,0.42821,0.89800");
-        }
-      }
+      capacitance : 0.0045;
       timing() {
         related_pin : "flash_clk_frame";
         timing_type : falling_edge;
         cell_rise(template_1) {
           index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
-          values("-41.61305,-41.60806,-41.58767,-41.53212,-41.40349,-40.84195,-39.98285");
+          values("-41.61228,-41.60729,-41.58689,-41.53135,-41.40272,-40.84118,-39.98208");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
-          values("0.01905,0.02274,0.03734,0.08444,0.20059,0.71304,1.49802");
+          values("0.01904,0.02274,0.03734,0.08444,0.20059,0.71304,1.49802");
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
-          values("3.56473,3.56911,3.58685,3.62855,3.71313,4.07240,4.62220");
+          values("3.75108,3.75546,3.77320,3.81490,3.89948,4.25875,4.80855");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
-          values("0.01892,0.02135,0.03055,0.05713,0.12283,0.42821,0.89800");
+          values("0.01892,0.02135,0.03054,0.05713,0.12283,0.42821,0.89800");
+        }
+      }
+      timing() {
+        related_pin : "flash_clk_frame";
+        timing_type : rising_edge;
+        cell_rise(template_1) {
+          index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
+          values("4.43063,4.43562,4.45601,4.51156,4.64018,5.20173,6.06082");
+        }
+        rise_transition(template_1) {
+          index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
+          values("0.01904,0.02274,0.03734,0.08444,0.20059,0.71304,1.49802");
+        }
+        cell_fall(template_1) {
+          index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
+          values("-0.01072,-0.00634,0.01140,0.05310,0.13768,0.49695,1.04675");
+        }
+        fall_transition(template_1) {
+          index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
+          values("0.01892,0.02135,0.03054,0.05713,0.12283,0.42821,0.89800");
         }
       }
     }
     pin("flash_clk_oe") {
       direction : output;
-      capacitance : 0.0109;
+      capacitance : 0.0056;
     }
     pin("flash_csb_frame") {
       direction : output;
@@ -210,7 +210,7 @@ library (caravel_core) {
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.79001,1.79083,1.79448,1.80948,1.87046,2.15112,3.40309");
+          values("1.82410,1.82492,1.82857,1.84357,1.90455,2.18521,3.43718");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -218,7 +218,7 @@ library (caravel_core) {
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.85049,1.85126,1.85491,1.86924,1.91929,2.10535,2.90562");
+          values("1.87870,1.87947,1.88311,1.89745,1.94750,2.13356,2.93383");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -228,40 +228,40 @@ library (caravel_core) {
     }
     pin("flash_csb_oe") {
       direction : output;
-      capacitance : 0.0043;
+      capacitance : 0.0085;
     }
     pin("flash_io0_di") {
       direction : input;
-      capacitance : 0.0318;
+      capacitance : 0.0302;
     }
     pin("flash_io0_do") {
       direction : output;
-      capacitance : 0.0083;
+      capacitance : 0.0071;
       timing() {
         related_pin : "caravel_io_in[2]";
         timing_sense : positive_unate;
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("2.40534,2.40615,2.40980,2.42480,2.48578,2.76644,4.01841");
+          values("2.28481,2.28562,2.28928,2.30428,2.36526,2.64592,3.89789");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02231,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
+          values("0.02231,0.02284,0.02504,0.03502,0.08506,0.34370,1.48832");
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("2.13000,2.13077,2.13442,2.14874,2.19880,2.38486,3.18513");
+          values("2.18537,2.18614,2.18978,2.20411,2.25417,2.44022,3.24050");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02712,0.02743,0.02906,0.03601,0.06476,0.20935,0.90000");
+          values("0.02713,0.02744,0.02905,0.03601,0.06476,0.20935,0.90000");
         }
       }
     }
     pin("flash_io0_ie") {
       direction : output;
-      capacitance : 0.0053;
+      capacitance : 0.0052;
     }
     pin("flash_io0_oe") {
       direction : output;
@@ -273,7 +273,7 @@ library (caravel_core) {
     }
     pin("flash_io1_do") {
       direction : output;
-      capacitance : 0.0050;
+      capacitance : 0.0069;
     }
     pin("flash_io1_ie") {
       direction : output;
@@ -289,7 +289,7 @@ library (caravel_core) {
     }
     pin("gpio_inenb_core") {
       direction : output;
-      capacitance : 0.0049;
+      capacitance : 0.0059;
     }
     pin("gpio_out_core") {
       direction : output;
@@ -297,30 +297,30 @@ library (caravel_core) {
     }
     pin("gpio_outenb_core") {
       direction : output;
-      capacitance : 0.0043;
+      capacitance : 0.0042;
     }
     pin("jtag_tck") {
       direction : input;
       clock : true;
-      capacitance : 0.1507;
+      capacitance : 0.1743;
       timing() {
         timing_sense : positive_unate;
         timing_type : min_clock_tree_path;
         cell_rise(scalar) {
-          values("0.66814");
+          values("0.69789");
         }
         cell_fall(scalar) {
-          values("0.68908");
+          values("0.71607");
         }
       }
       timing() {
         timing_sense : positive_unate;
         timing_type : max_clock_tree_path;
         cell_rise(scalar) {
-          values("0.86127");
+          values("1.03382");
         }
         cell_fall(scalar) {
-          values("0.87573");
+          values("1.03212");
         }
       }
     }
@@ -331,32 +331,32 @@ library (caravel_core) {
         related_pin : "jtag_tck";
         timing_type : hold_rising;
         rise_constraint(scalar) {
-          values("0.46306");
+          values("0.34419");
         }
         fall_constraint(scalar) {
-          values("0.47415");
+          values("0.38774");
         }
       }
       timing() {
         related_pin : "jtag_tck";
         timing_type : setup_rising;
         rise_constraint(scalar) {
-          values("0.40741");
+          values("0.36803");
         }
         fall_constraint(scalar) {
-          values("0.33560");
+          values("0.27855");
         }
       }
     }
     pin("jtag_tdo") {
       direction : output;
-      capacitance : 0.0036;
+      capacitance : 0.0037;
       timing() {
         related_pin : "jtag_tck";
         timing_type : falling_edge;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.77975,1.78056,1.78421,1.79921,1.86020,2.14085,3.39282");
+          values("2.10135,2.10217,2.10582,2.12082,2.18180,2.46246,3.71443");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -364,7 +364,7 @@ library (caravel_core) {
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.71647,1.71724,1.72088,1.73521,1.78527,1.97133,2.77160");
+          values("2.05098,2.05176,2.05540,2.06973,2.11978,2.30584,3.10612");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -379,26 +379,26 @@ library (caravel_core) {
         related_pin : "jtag_tck";
         timing_type : hold_rising;
         rise_constraint(scalar) {
-          values("0.16596");
+          values("0.06209");
         }
         fall_constraint(scalar) {
-          values("0.19228");
+          values("0.11864");
         }
       }
       timing() {
         related_pin : "jtag_tck";
         timing_type : setup_rising;
         rise_constraint(scalar) {
-          values("0.76830");
+          values("0.83267");
         }
         fall_constraint(scalar) {
-          values("0.57476");
+          values("0.61031");
         }
       }
     }
     pin("npor") {
       direction : output;
-      capacitance : 0.0083;
+      capacitance : 0.0054;
     }
     pin("rstb") {
       direction : input;
@@ -406,46 +406,46 @@ library (caravel_core) {
     }
     pin("start_mode") {
       direction : input;
-      capacitance : 0.0105;
+      capacitance : 0.0101;
     }
     pin("user_clock2") {
       direction : output;
-      capacitance : 0.0079;
+      capacitance : 0.0099;
       timing() {
         related_pin : "clock_core";
         timing_sense : positive_unate;
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("2.06202,2.06284,2.06649,2.08149,2.14247,2.42313,3.67510");
+          values("2.05120,2.05201,2.05566,2.07066,2.13164,2.41230,3.66428");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02231,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
+          values("0.02232,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("2.12604,2.12681,2.13046,2.14479,2.19484,2.38090,3.18117");
+          values("2.13206,2.13283,2.13648,2.15080,2.20085,2.38691,3.18718");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02713,0.02744,0.02905,0.03601,0.06476,0.20935,0.90000");
+          values("0.02710,0.02742,0.02908,0.03601,0.06476,0.20935,0.90000");
         }
       }
     }
     pin("user_wb_ack_i") {
       direction : input;
-      capacitance : 0.0176;
+      capacitance : 0.0226;
     }
     pin("user_wb_clk_o") {
       direction : output;
-      capacitance : 0.0078;
+      capacitance : 0.0063;
       timing() {
         related_pin : "user_wb_clk_o";
-        timing_type : falling_edge;
+        timing_type : rising_edge;
         cell_rise(template_1) {
           index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
-          values("-10.42188,-10.41688,-10.39650,-10.34095,-10.21232,-9.65077,-8.79167");
+          values("2.48200,2.48700,2.50738,2.56293,2.69156,3.25311,4.11221");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
@@ -453,7 +453,7 @@ library (caravel_core) {
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
-          values("1.89632,1.90069,1.91842,1.96012,2.04470,2.40397,2.95377");
+          values("2.63664,2.64101,2.65874,2.70044,2.78502,3.14429,3.69409");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
@@ -462,10 +462,10 @@ library (caravel_core) {
       }
       timing() {
         related_pin : "user_wb_clk_o";
-        timing_type : rising_edge;
+        timing_type : falling_edge;
         cell_rise(template_1) {
           index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
-          values("2.46756,2.47255,2.49294,2.54848,2.67712,3.23867,4.09777");
+          values("-7.72598,-7.72099,-7.70060,-7.64506,-7.51642,-6.95487,-6.09577");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
@@ -473,7 +473,7 @@ library (caravel_core) {
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
-          values("2.34494,2.34931,2.36704,2.40873,2.49332,2.85258,3.40239");
+          values("1.96519,1.96957,1.98730,2.02899,2.11357,2.47284,3.02264");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00200,  0.00900,  0.03000,  0.08000,  0.30000,  0.63700");
@@ -483,19 +483,19 @@ library (caravel_core) {
     }
     pin("user_wb_cyc_o") {
       direction : output;
-      capacitance : 0.0074;
+      capacitance : 0.0194;
     }
     pin("user_wb_rst_o") {
       direction : output;
-      capacitance : 0.0065;
+      capacitance : 0.0109;
     }
     pin("user_wb_stb_o") {
       direction : output;
-      capacitance : 0.0112;
+      capacitance : 0.0074;
     }
     pin("user_wb_we_o") {
       direction : output;
-      capacitance : 0.0174;
+      capacitance : 0.0084;
     }
     bus("caravel_io_ie") {
       bus_type : caravel_io_ie;
@@ -503,11 +503,11 @@ library (caravel_core) {
       capacitance : 0.0000;
     pin("caravel_io_ie[12]") {
       direction : output;
-      capacitance : 0.0042;
+      capacitance : 0.0047;
     }
     pin("caravel_io_ie[11]") {
       direction : output;
-      capacitance : 0.0040;
+      capacitance : 0.0043;
     }
     pin("caravel_io_ie[10]") {
       direction : output;
@@ -515,53 +515,53 @@ library (caravel_core) {
     }
     pin("caravel_io_ie[9]") {
       direction : output;
-      capacitance : 0.0054;
+      capacitance : 0.0055;
     }
     pin("caravel_io_ie[8]") {
       direction : output;
-      capacitance : 0.0062;
+      capacitance : 0.0045;
     }
     pin("caravel_io_ie[7]") {
       direction : output;
-      capacitance : 0.0048;
+      capacitance : 0.0049;
     }
     pin("caravel_io_ie[6]") {
       direction : output;
-      capacitance : 0.0034;
+      capacitance : 0.0035;
     }
     pin("caravel_io_ie[5]") {
       direction : output;
-      capacitance : 0.0046;
+      capacitance : 0.0070;
     }
     pin("caravel_io_ie[4]") {
       direction : output;
-      capacitance : 0.0049;
+      capacitance : 0.0051;
     }
     pin("caravel_io_ie[3]") {
       direction : output;
-      capacitance : 0.0041;
+      capacitance : 0.0049;
     }
     pin("caravel_io_ie[2]") {
       direction : output;
-      capacitance : 0.0045;
+      capacitance : 0.0049;
     }
     pin("caravel_io_ie[1]") {
       direction : output;
-      capacitance : 0.0033;
+      capacitance : 0.0034;
       timing() {
         related_pin : "caravel_io_in[3]";
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("4.16113,4.16195,4.16560,4.18060,4.24158,4.52224,5.77421");
+          values("3.99182,3.99263,3.99629,4.01129,4.07227,4.35292,5.60489");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02231,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
+          values("0.02231,0.02284,0.02504,0.03502,0.08506,0.34370,1.48832");
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("3.77672,3.77749,3.78114,3.79547,3.84552,4.03158,4.83185");
+          values("3.37603,3.37680,3.38044,3.39477,3.44483,3.63089,4.43116");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -580,27 +580,27 @@ library (caravel_core) {
       capacitance : 0.0000;
     pin("caravel_io_in[12]") {
       direction : input;
-      capacitance : 0.0694;
+      capacitance : 0.0677;
     }
     pin("caravel_io_in[11]") {
       direction : input;
-      capacitance : 0.0767;
+      capacitance : 0.0743;
     }
     pin("caravel_io_in[10]") {
       direction : input;
-      capacitance : 0.0878;
+      capacitance : 0.1304;
     }
     pin("caravel_io_in[9]") {
       direction : input;
-      capacitance : 0.1443;
+      capacitance : 0.1005;
     }
     pin("caravel_io_in[8]") {
       direction : input;
-      capacitance : 0.1219;
+      capacitance : 0.1305;
     }
     pin("caravel_io_in[7]") {
       direction : input;
-      capacitance : 0.1494;
+      capacitance : 0.1206;
     }
     pin("caravel_io_in[6]") {
       direction : input;
@@ -608,15 +608,15 @@ library (caravel_core) {
     }
     pin("caravel_io_in[5]") {
       direction : input;
-      capacitance : 0.0095;
+      capacitance : 0.0096;
     }
     pin("caravel_io_in[4]") {
       direction : input;
-      capacitance : 0.0094;
+      capacitance : 0.0096;
     }
     pin("caravel_io_in[3]") {
       direction : input;
-      capacitance : 0.0099;
+      capacitance : 0.0095;
     }
     pin("caravel_io_in[2]") {
       direction : input;
@@ -624,11 +624,11 @@ library (caravel_core) {
     }
     pin("caravel_io_in[1]") {
       direction : input;
-      capacitance : 0.0098;
+      capacitance : 0.0093;
     }
     pin("caravel_io_in[0]") {
       direction : input;
-      capacitance : 0.0463;
+      capacitance : 0.0570;
     }
     }
     bus("caravel_io_oe") {
@@ -637,7 +637,7 @@ library (caravel_core) {
       capacitance : 0.0000;
     pin("caravel_io_oe[12]") {
       direction : output;
-      capacitance : 0.0056;
+      capacitance : 0.0058;
     }
     pin("caravel_io_oe[11]") {
       direction : output;
@@ -645,57 +645,57 @@ library (caravel_core) {
     }
     pin("caravel_io_oe[10]") {
       direction : output;
-      capacitance : 0.0033;
+      capacitance : 0.0035;
     }
     pin("caravel_io_oe[9]") {
       direction : output;
-      capacitance : 0.0057;
+      capacitance : 0.0061;
     }
     pin("caravel_io_oe[8]") {
       direction : output;
-      capacitance : 0.0053;
+      capacitance : 0.0043;
     }
     pin("caravel_io_oe[7]") {
       direction : output;
-      capacitance : 0.0044;
+      capacitance : 0.0050;
     }
     pin("caravel_io_oe[6]") {
       direction : output;
-      capacitance : 0.0055;
+      capacitance : 0.0060;
     }
     pin("caravel_io_oe[5]") {
       direction : output;
-      capacitance : 0.0034;
+      capacitance : 0.0035;
     }
     pin("caravel_io_oe[4]") {
       direction : output;
-      capacitance : 0.0053;
+      capacitance : 0.0054;
     }
     pin("caravel_io_oe[3]") {
       direction : output;
-      capacitance : 0.0053;
+      capacitance : 0.0056;
     }
     pin("caravel_io_oe[2]") {
       direction : output;
-      capacitance : 0.0040;
+      capacitance : 0.0041;
     }
     pin("caravel_io_oe[1]") {
       direction : output;
-      capacitance : 0.0047;
+      capacitance : 0.0042;
       timing() {
         related_pin : "caravel_io_in[3]";
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("3.99065,3.99147,3.99512,4.01012,4.07110,4.35176,5.60373");
+          values("3.50630,3.50711,3.51076,3.52576,3.58675,3.86740,5.11937");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02231,0.02284,0.02504,0.03502,0.08506,0.34370,1.48832");
+          values("0.02231,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("4.21389,4.21466,4.21831,4.23264,4.28269,4.46875,5.26902");
+          values("3.88690,3.88767,3.89131,3.90564,3.95570,4.14175,4.94203");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -705,7 +705,7 @@ library (caravel_core) {
     }
     pin("caravel_io_oe[0]") {
       direction : output;
-      capacitance : 0.0041;
+      capacitance : 0.0046;
     }
     }
     bus("caravel_io_out") {
@@ -714,23 +714,23 @@ library (caravel_core) {
       capacitance : 0.0000;
     pin("caravel_io_out[12]") {
       direction : output;
-      capacitance : 0.0044;
+      capacitance : 0.0060;
     }
     pin("caravel_io_out[11]") {
       direction : output;
-      capacitance : 0.0037;
+      capacitance : 0.0038;
     }
     pin("caravel_io_out[10]") {
       direction : output;
-      capacitance : 0.0040;
+      capacitance : 0.0075;
     }
     pin("caravel_io_out[9]") {
       direction : output;
-      capacitance : 0.0052;
+      capacitance : 0.0046;
     }
     pin("caravel_io_out[8]") {
       direction : output;
-      capacitance : 0.0033;
+      capacitance : 0.0035;
     }
     pin("caravel_io_out[7]") {
       direction : output;
@@ -741,7 +741,7 @@ library (caravel_core) {
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("3.08652,3.08734,3.09099,3.10599,3.16697,3.44763,4.69960");
+          values("3.03567,3.03648,3.04014,3.05514,3.11612,3.39678,4.64874");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -749,23 +749,23 @@ library (caravel_core) {
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("3.29569,3.29646,3.30011,3.31444,3.36449,3.55055,4.35082");
+          values("3.27466,3.27543,3.27907,3.29340,3.34346,3.52951,4.32979");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02713,0.02744,0.02904,0.03601,0.06476,0.20935,0.90000");
+          values("0.02713,0.02744,0.02905,0.03601,0.06476,0.20935,0.90000");
         }
       }
     }
     pin("caravel_io_out[6]") {
       direction : output;
-      capacitance : 0.0039;
+      capacitance : 0.0043;
       timing() {
         related_pin : "caravel_io_in[0]";
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("2.34349,2.34431,2.34796,2.36296,2.42394,2.70460,3.95657");
+          values("2.62229,2.62311,2.62676,2.64176,2.70274,2.98340,4.23537");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -773,7 +773,7 @@ library (caravel_core) {
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("2.41041,2.41118,2.41482,2.42915,2.47921,2.66526,3.46554");
+          values("2.65416,2.65493,2.65858,2.67291,2.72296,2.90902,3.70929");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -783,30 +783,30 @@ library (caravel_core) {
     }
     pin("caravel_io_out[5]") {
       direction : output;
-      capacitance : 0.0070;
+      capacitance : 0.0078;
     }
     pin("caravel_io_out[4]") {
       direction : output;
-      capacitance : 0.0056;
+      capacitance : 0.0051;
     }
     pin("caravel_io_out[3]") {
       direction : output;
-      capacitance : 0.0044;
+      capacitance : 0.0045;
     }
     pin("caravel_io_out[2]") {
       direction : output;
-      capacitance : 0.0050;
+      capacitance : 0.0043;
     }
     pin("caravel_io_out[1]") {
       direction : output;
-      capacitance : 0.0033;
+      capacitance : 0.0034;
       timing() {
         related_pin : "flash_io1_di";
         timing_sense : positive_unate;
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("2.29155,2.29237,2.29602,2.31102,2.37200,2.65266,3.90463");
+          values("2.39653,2.39735,2.40100,2.41600,2.47698,2.75764,4.00961");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -814,7 +814,7 @@ library (caravel_core) {
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("2.24296,2.24373,2.24738,2.26171,2.31176,2.49782,3.29809");
+          values("2.31381,2.31458,2.31822,2.33255,2.38261,2.56866,3.36894");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -826,7 +826,7 @@ library (caravel_core) {
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("4.21144,4.21226,4.21591,4.23091,4.29189,4.57255,5.82452");
+          values("4.03672,4.03754,4.04119,4.05619,4.11717,4.39783,5.64980");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -834,7 +834,7 @@ library (caravel_core) {
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("4.29250,4.29327,4.29691,4.31124,4.36130,4.54736,5.34763");
+          values("4.08937,4.09014,4.09379,4.10812,4.15817,4.34423,5.14450");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -844,7 +844,7 @@ library (caravel_core) {
     }
     pin("caravel_io_out[0]") {
       direction : output;
-      capacitance : 0.0040;
+      capacitance : 0.0046;
     }
     }
     bus("caravel_io_pulldown_sel") {
@@ -853,15 +853,15 @@ library (caravel_core) {
       capacitance : 0.0000;
     pin("caravel_io_pulldown_sel[12]") {
       direction : output;
-      capacitance : 0.0038;
+      capacitance : 0.0042;
     }
     pin("caravel_io_pulldown_sel[11]") {
       direction : output;
-      capacitance : 0.0050;
+      capacitance : 0.0042;
     }
     pin("caravel_io_pulldown_sel[10]") {
       direction : output;
-      capacitance : 0.0053;
+      capacitance : 0.0059;
     }
     pin("caravel_io_pulldown_sel[9]") {
       direction : output;
@@ -869,7 +869,7 @@ library (caravel_core) {
     }
     pin("caravel_io_pulldown_sel[8]") {
       direction : output;
-      capacitance : 0.0062;
+      capacitance : 0.0056;
     }
     pin("caravel_io_pulldown_sel[7]") {
       direction : output;
@@ -877,31 +877,31 @@ library (caravel_core) {
     }
     pin("caravel_io_pulldown_sel[6]") {
       direction : output;
-      capacitance : 0.0047;
+      capacitance : 0.0046;
     }
     pin("caravel_io_pulldown_sel[5]") {
       direction : output;
-      capacitance : 0.0057;
+      capacitance : 0.0067;
     }
     pin("caravel_io_pulldown_sel[4]") {
       direction : output;
-      capacitance : 0.0049;
+      capacitance : 0.0050;
     }
     pin("caravel_io_pulldown_sel[3]") {
       direction : output;
-      capacitance : 0.0049;
+      capacitance : 0.0067;
     }
     pin("caravel_io_pulldown_sel[2]") {
       direction : output;
-      capacitance : 0.0041;
+      capacitance : 0.0037;
     }
     pin("caravel_io_pulldown_sel[1]") {
       direction : output;
-      capacitance : 0.0059;
+      capacitance : 0.0052;
     }
     pin("caravel_io_pulldown_sel[0]") {
       direction : output;
-      capacitance : 0.0038;
+      capacitance : 0.0048;
     }
     }
     bus("caravel_io_pullup_sel") {
@@ -910,19 +910,19 @@ library (caravel_core) {
       capacitance : 0.0000;
     pin("caravel_io_pullup_sel[12]") {
       direction : output;
-      capacitance : 0.0050;
+      capacitance : 0.0041;
     }
     pin("caravel_io_pullup_sel[11]") {
       direction : output;
-      capacitance : 0.0041;
+      capacitance : 0.0042;
     }
     pin("caravel_io_pullup_sel[10]") {
       direction : output;
-      capacitance : 0.0039;
+      capacitance : 0.0046;
     }
     pin("caravel_io_pullup_sel[9]") {
       direction : output;
-      capacitance : 0.0067;
+      capacitance : 0.0075;
     }
     pin("caravel_io_pullup_sel[8]") {
       direction : output;
@@ -930,31 +930,31 @@ library (caravel_core) {
     }
     pin("caravel_io_pullup_sel[7]") {
       direction : output;
-      capacitance : 0.0069;
+      capacitance : 0.0049;
     }
     pin("caravel_io_pullup_sel[6]") {
       direction : output;
-      capacitance : 0.0057;
+      capacitance : 0.0056;
     }
     pin("caravel_io_pullup_sel[5]") {
       direction : output;
-      capacitance : 0.0034;
+      capacitance : 0.0035;
     }
     pin("caravel_io_pullup_sel[4]") {
       direction : output;
-      capacitance : 0.0049;
+      capacitance : 0.0055;
     }
     pin("caravel_io_pullup_sel[3]") {
       direction : output;
-      capacitance : 0.0042;
+      capacitance : 0.0051;
     }
     pin("caravel_io_pullup_sel[2]") {
       direction : output;
-      capacitance : 0.0041;
+      capacitance : 0.0042;
     }
     pin("caravel_io_pullup_sel[1]") {
       direction : output;
-      capacitance : 0.0044;
+      capacitance : 0.0058;
     }
     pin("caravel_io_pullup_sel[0]") {
       direction : output;
@@ -967,7 +967,7 @@ library (caravel_core) {
       capacitance : 0.0000;
     pin("caravel_io_schmitt_sel[12]") {
       direction : output;
-      capacitance : 0.0044;
+      capacitance : 0.0048;
     }
     pin("caravel_io_schmitt_sel[11]") {
       direction : output;
@@ -975,35 +975,35 @@ library (caravel_core) {
     }
     pin("caravel_io_schmitt_sel[10]") {
       direction : output;
-      capacitance : 0.0051;
+      capacitance : 0.0040;
     }
     pin("caravel_io_schmitt_sel[9]") {
       direction : output;
-      capacitance : 0.0102;
+      capacitance : 0.0051;
     }
     pin("caravel_io_schmitt_sel[8]") {
       direction : output;
-      capacitance : 0.0042;
+      capacitance : 0.0043;
     }
     pin("caravel_io_schmitt_sel[7]") {
       direction : output;
-      capacitance : 0.0047;
+      capacitance : 0.0062;
     }
     pin("caravel_io_schmitt_sel[6]") {
       direction : output;
-      capacitance : 0.0053;
+      capacitance : 0.0042;
     }
     pin("caravel_io_schmitt_sel[5]") {
       direction : output;
-      capacitance : 0.0068;
+      capacitance : 0.0083;
     }
     pin("caravel_io_schmitt_sel[4]") {
       direction : output;
-      capacitance : 0.0058;
+      capacitance : 0.0059;
     }
     pin("caravel_io_schmitt_sel[3]") {
       direction : output;
-      capacitance : 0.0054;
+      capacitance : 0.0048;
     }
     pin("caravel_io_schmitt_sel[2]") {
       direction : output;
@@ -1011,11 +1011,11 @@ library (caravel_core) {
     }
     pin("caravel_io_schmitt_sel[1]") {
       direction : output;
-      capacitance : 0.0034;
+      capacitance : 0.0035;
     }
     pin("caravel_io_schmitt_sel[0]") {
       direction : output;
-      capacitance : 0.0046;
+      capacitance : 0.0047;
     }
     }
     bus("caravel_io_slew_sel") {
@@ -1024,11 +1024,11 @@ library (caravel_core) {
       capacitance : 0.0000;
     pin("caravel_io_slew_sel[12]") {
       direction : output;
-      capacitance : 0.0042;
+      capacitance : 0.0044;
     }
     pin("caravel_io_slew_sel[11]") {
       direction : output;
-      capacitance : 0.0040;
+      capacitance : 0.0047;
     }
     pin("caravel_io_slew_sel[10]") {
       direction : output;
@@ -1036,19 +1036,19 @@ library (caravel_core) {
     }
     pin("caravel_io_slew_sel[9]") {
       direction : output;
-      capacitance : 0.0099;
+      capacitance : 0.0035;
     }
     pin("caravel_io_slew_sel[8]") {
       direction : output;
-      capacitance : 0.0065;
+      capacitance : 0.0082;
     }
     pin("caravel_io_slew_sel[7]") {
       direction : output;
-      capacitance : 0.0050;
+      capacitance : 0.0044;
     }
     pin("caravel_io_slew_sel[6]") {
       direction : output;
-      capacitance : 0.0043;
+      capacitance : 0.0044;
     }
     pin("caravel_io_slew_sel[5]") {
       direction : output;
@@ -1056,23 +1056,23 @@ library (caravel_core) {
     }
     pin("caravel_io_slew_sel[4]") {
       direction : output;
-      capacitance : 0.0034;
+      capacitance : 0.0035;
     }
     pin("caravel_io_slew_sel[3]") {
       direction : output;
-      capacitance : 0.0049;
+      capacitance : 0.0059;
     }
     pin("caravel_io_slew_sel[2]") {
       direction : output;
-      capacitance : 0.0042;
+      capacitance : 0.0047;
     }
     pin("caravel_io_slew_sel[1]") {
       direction : output;
-      capacitance : 0.0070;
+      capacitance : 0.0062;
     }
     pin("caravel_io_slew_sel[0]") {
       direction : output;
-      capacitance : 0.0041;
+      capacitance : 0.0050;
     }
     }
     bus("user_gpio_in") {
@@ -1088,7 +1088,7 @@ library (caravel_core) {
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.08485,1.08566,1.08932,1.10432,1.16530,1.44595,2.69792");
+          values("1.03985,1.04067,1.04432,1.05932,1.12031,1.40096,2.65293");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -1096,7 +1096,7 @@ library (caravel_core) {
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.11372,1.11449,1.11813,1.13246,1.18252,1.36858,2.16885");
+          values("1.08805,1.08882,1.09246,1.10679,1.15685,1.34290,2.14318");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -1106,14 +1106,14 @@ library (caravel_core) {
     }
     pin("user_gpio_in[11]") {
       direction : output;
-      capacitance : 0.0044;
+      capacitance : 0.0038;
       timing() {
         related_pin : "caravel_io_in[11]";
         timing_sense : positive_unate;
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.09426,1.09507,1.09873,1.11373,1.17471,1.45537,2.70733");
+          values("1.07839,1.07921,1.08286,1.09786,1.15885,1.43950,2.69147");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -1121,7 +1121,7 @@ library (caravel_core) {
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.12271,1.12348,1.12713,1.14146,1.19151,1.37757,2.17784");
+          values("1.12224,1.12301,1.12665,1.14099,1.19104,1.37710,2.17737");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -1131,89 +1131,89 @@ library (caravel_core) {
     }
     pin("user_gpio_in[10]") {
       direction : output;
-      capacitance : 0.0151;
+      capacitance : 0.0136;
       timing() {
         related_pin : "caravel_io_in[10]";
         timing_sense : positive_unate;
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.09781,1.09862,1.10226,1.11726,1.17824,1.45891,2.71091");
+          values("1.13823,1.13904,1.14268,1.15768,1.21866,1.49933,2.75132");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02233,0.02284,0.02503,0.03501,0.08507,0.34370,1.48832");
+          values("0.02233,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.13043,1.13120,1.13487,1.14915,1.19920,1.38526,2.18554");
+          values("1.16378,1.16455,1.16822,1.18251,1.23256,1.41862,2.21890");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02703,0.02737,0.02915,0.03601,0.06475,0.20934,0.90000");
+          values("0.02706,0.02739,0.02912,0.03601,0.06475,0.20934,0.90000");
         }
       }
     }
     pin("user_gpio_in[9]") {
       direction : output;
-      capacitance : 0.0079;
+      capacitance : 0.0076;
       timing() {
         related_pin : "caravel_io_in[9]";
         timing_sense : positive_unate;
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.23009,1.23090,1.23453,1.24954,1.31051,1.59120,2.84320");
+          values("1.30389,1.30470,1.30836,1.32336,1.38434,1.66499,2.91696");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02234,0.02284,0.02503,0.03501,0.08507,0.34370,1.48832");
+          values("0.02231,0.02284,0.02504,0.03502,0.08506,0.34370,1.48832");
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.23566,1.23643,1.24011,1.25437,1.30442,1.49048,2.29077");
+          values("1.25353,1.25430,1.25795,1.27228,1.32233,1.50839,2.30866");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02700,0.02735,0.02918,0.03601,0.06475,0.20934,0.90000");
+          values("0.02713,0.02744,0.02905,0.03601,0.06476,0.20935,0.90000");
         }
       }
     }
     pin("user_gpio_in[8]") {
       direction : output;
-      capacitance : 0.0104;
+      capacitance : 0.0039;
       timing() {
         related_pin : "caravel_io_in[8]";
         timing_sense : positive_unate;
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.13786,1.13867,1.14231,1.15731,1.21829,1.49896,2.75095");
+          values("1.13454,1.13535,1.13901,1.15401,1.21499,1.49565,2.74762");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02233,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
+          values("0.02231,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.16083,1.16161,1.16527,1.17956,1.22961,1.41567,2.21595");
+          values("1.15577,1.15654,1.16019,1.17451,1.22457,1.41063,2.21090");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02705,0.02739,0.02913,0.03601,0.06475,0.20934,0.90000");
+          values("0.02712,0.02743,0.02906,0.03601,0.06476,0.20935,0.90000");
         }
       }
     }
     pin("user_gpio_in[7]") {
       direction : output;
-      capacitance : 0.0109;
+      capacitance : 0.0073;
       timing() {
         related_pin : "caravel_io_in[7]";
         timing_sense : positive_unate;
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.13440,1.13521,1.13887,1.15387,1.21485,1.49551,2.74748");
+          values("1.13046,1.13127,1.13493,1.14993,1.21091,1.49157,2.74354");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -1221,157 +1221,7 @@ library (caravel_core) {
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.16329,1.16406,1.16771,1.18203,1.23209,1.41815,2.21842");
-        }
-        fall_transition(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02712,0.02744,0.02905,0.03601,0.06476,0.20935,0.90000");
-        }
-      }
-    }
-    pin("user_gpio_in[6]") {
-      direction : output;
-      capacitance : 0.0081;
-      timing() {
-        related_pin : "caravel_io_in[6]";
-        timing_sense : positive_unate;
-        timing_type : combinational;
-        cell_rise(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.52683,1.52764,1.53128,1.54628,1.60726,1.88793,3.13992");
-        }
-        rise_transition(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02232,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
-        }
-        cell_fall(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.53655,1.53732,1.54098,1.55528,1.60533,1.79139,2.59167");
-        }
-        fall_transition(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02707,0.02740,0.02911,0.03601,0.06475,0.20934,0.90000");
-        }
-      }
-    }
-    pin("user_gpio_in[5]") {
-      direction : output;
-      capacitance : 0.0138;
-      timing() {
-        related_pin : "caravel_io_in[5]";
-        timing_sense : positive_unate;
-        timing_type : combinational;
-        cell_rise(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.62000,1.62081,1.62446,1.63946,1.70044,1.98111,3.23308");
-        }
-        rise_transition(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02232,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
-        }
-        cell_fall(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.60917,1.60994,1.61360,1.62791,1.67796,1.86402,2.66430");
-        }
-        fall_transition(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02710,0.02742,0.02908,0.03601,0.06476,0.20935,0.90000");
-        }
-      }
-    }
-    pin("user_gpio_in[4]") {
-      direction : output;
-      capacitance : 0.0155;
-      timing() {
-        related_pin : "caravel_io_in[4]";
-        timing_sense : positive_unate;
-        timing_type : combinational;
-        cell_rise(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.80040,1.80122,1.80486,1.81986,1.88084,2.16151,3.41349");
-        }
-        rise_transition(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02232,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
-        }
-        cell_fall(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.63002,1.63079,1.63445,1.64876,1.69881,1.88487,2.68514");
-        }
-        fall_transition(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02709,0.02741,0.02909,0.03601,0.06476,0.20934,0.90000");
-        }
-      }
-    }
-    pin("user_gpio_in[3]") {
-      direction : output;
-      capacitance : 0.0123;
-      timing() {
-        related_pin : "caravel_io_in[3]";
-        timing_sense : positive_unate;
-        timing_type : combinational;
-        cell_rise(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.59284,1.59365,1.59730,1.61230,1.67328,1.95395,3.20594");
-        }
-        rise_transition(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02233,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
-        }
-        cell_fall(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.60784,1.60861,1.61228,1.62657,1.67662,1.86268,2.66296");
-        }
-        fall_transition(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02705,0.02739,0.02912,0.03601,0.06475,0.20934,0.90000");
-        }
-      }
-    }
-    pin("user_gpio_in[2]") {
-      direction : output;
-      capacitance : 0.0066;
-      timing() {
-        related_pin : "caravel_io_in[2]";
-        timing_sense : positive_unate;
-        timing_type : combinational;
-        cell_rise(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.84021,1.84102,1.84466,1.85967,1.92064,2.20132,3.45331");
-        }
-        rise_transition(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02233,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
-        }
-        cell_fall(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.72029,1.72106,1.72473,1.73902,1.78907,1.97513,2.77541");
-        }
-        fall_transition(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02705,0.02739,0.02913,0.03601,0.06475,0.20934,0.90000");
-        }
-      }
-    }
-    pin("user_gpio_in[1]") {
-      direction : output;
-      capacitance : 0.0108;
-      timing() {
-        related_pin : "caravel_io_in[1]";
-        timing_sense : positive_unate;
-        timing_type : combinational;
-        cell_rise(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.67114,1.67195,1.67561,1.69061,1.75159,2.03225,3.28422");
-        }
-        rise_transition(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02231,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
-        }
-        cell_fall(template_1) {
-          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.68397,1.68474,1.68839,1.70271,1.75276,1.93882,2.73910");
+          values("1.15943,1.16020,1.16385,1.17817,1.22823,1.41429,2.21456");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -1379,16 +1229,16 @@ library (caravel_core) {
         }
       }
     }
-    pin("user_gpio_in[0]") {
+    pin("user_gpio_in[6]") {
       direction : output;
-      capacitance : 0.0179;
+      capacitance : 0.0091;
       timing() {
-        related_pin : "caravel_io_in[0]";
+        related_pin : "caravel_io_in[6]";
         timing_sense : positive_unate;
         timing_type : combinational;
         cell_rise(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.30712,1.30793,1.31158,1.32658,1.38756,1.66823,2.92021");
+          values("1.62078,1.62159,1.62523,1.64024,1.70122,1.98188,3.23386");
         }
         rise_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
@@ -1396,11 +1246,161 @@ library (caravel_core) {
         }
         cell_fall(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("1.34862,1.34939,1.35305,1.36735,1.41740,1.60346,2.40374");
+          values("1.59460,1.59537,1.59903,1.61334,1.66339,1.84945,2.64972");
         }
         fall_transition(template_1) {
           index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
-          values("0.02707,0.02740,0.02911,0.03601,0.06475,0.20934,0.90000");
+          values("0.02709,0.02741,0.02909,0.03601,0.06476,0.20934,0.90000");
+        }
+      }
+    }
+    pin("user_gpio_in[5]") {
+      direction : output;
+      capacitance : 0.0104;
+      timing() {
+        related_pin : "caravel_io_in[5]";
+        timing_sense : positive_unate;
+        timing_type : combinational;
+        cell_rise(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("1.74339,1.74420,1.74784,1.76285,1.82382,2.10450,3.35648");
+        }
+        rise_transition(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("0.02233,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
+        }
+        cell_fall(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("1.67727,1.67804,1.68170,1.69599,1.74604,1.93210,2.73238");
+        }
+        fall_transition(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("0.02705,0.02738,0.02913,0.03601,0.06475,0.20934,0.90000");
+        }
+      }
+    }
+    pin("user_gpio_in[4]") {
+      direction : output;
+      capacitance : 0.0122;
+      timing() {
+        related_pin : "caravel_io_in[4]";
+        timing_sense : positive_unate;
+        timing_type : combinational;
+        cell_rise(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("1.82555,1.82637,1.83002,1.84502,1.90600,2.18666,3.43864");
+        }
+        rise_transition(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("0.02232,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
+        }
+        cell_fall(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("1.71094,1.71171,1.71536,1.72968,1.77973,1.96579,2.76606");
+        }
+        fall_transition(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("0.02711,0.02742,0.02907,0.03601,0.06476,0.20935,0.90000");
+        }
+      }
+    }
+    pin("user_gpio_in[3]") {
+      direction : output;
+      capacitance : 0.0095;
+      timing() {
+        related_pin : "caravel_io_in[3]";
+        timing_sense : positive_unate;
+        timing_type : combinational;
+        cell_rise(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("1.60049,1.60130,1.60495,1.61995,1.68093,1.96159,3.21357");
+        }
+        rise_transition(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("0.02232,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
+        }
+        cell_fall(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("1.62784,1.62862,1.63227,1.64658,1.69663,1.88269,2.68297");
+        }
+        fall_transition(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("0.02710,0.02742,0.02908,0.03601,0.06476,0.20935,0.90000");
+        }
+      }
+    }
+    pin("user_gpio_in[2]") {
+      direction : output;
+      capacitance : 0.0082;
+      timing() {
+        related_pin : "caravel_io_in[2]";
+        timing_sense : positive_unate;
+        timing_type : combinational;
+        cell_rise(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("1.95413,1.95494,1.95859,1.97359,2.03457,2.31524,3.56721");
+        }
+        rise_transition(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("0.02232,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
+        }
+        cell_fall(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("1.81268,1.81345,1.81710,1.83141,1.88146,2.06752,2.86780");
+        }
+        fall_transition(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("0.02709,0.02741,0.02909,0.03601,0.06476,0.20934,0.90000");
+        }
+      }
+    }
+    pin("user_gpio_in[1]") {
+      direction : output;
+      capacitance : 0.0111;
+      timing() {
+        related_pin : "caravel_io_in[1]";
+        timing_sense : positive_unate;
+        timing_type : combinational;
+        cell_rise(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("1.61532,1.61613,1.61978,1.63478,1.69576,1.97642,3.22840");
+        }
+        rise_transition(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("0.02232,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
+        }
+        cell_fall(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("1.63825,1.63902,1.64267,1.65698,1.70703,1.89309,2.69337");
+        }
+        fall_transition(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("0.02710,0.02742,0.02908,0.03601,0.06476,0.20935,0.90000");
+        }
+      }
+    }
+    pin("user_gpio_in[0]") {
+      direction : output;
+      capacitance : 0.0063;
+      timing() {
+        related_pin : "caravel_io_in[0]";
+        timing_sense : positive_unate;
+        timing_type : combinational;
+        cell_rise(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("1.39982,1.40063,1.40428,1.41929,1.48027,1.76093,3.01290");
+        }
+        rise_transition(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("0.02231,0.02284,0.02504,0.03502,0.08507,0.34370,1.48832");
+        }
+        cell_fall(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("1.44237,1.44314,1.44679,1.46111,1.51116,1.69722,2.49750");
+        }
+        fall_transition(template_1) {
+          index_1("0.00050,  0.00230,  0.01100,  0.05000,  0.23000,  1.10000,  5.00000");
+          values("0.02712,0.02743,0.02906,0.03601,0.06476,0.20935,0.90000");
         }
       }
     }
@@ -1415,51 +1415,51 @@ library (caravel_core) {
     }
     pin("user_gpio_oeb[11]") {
       direction : input;
-      capacitance : 0.0093;
+      capacitance : 0.0094;
     }
     pin("user_gpio_oeb[10]") {
       direction : input;
-      capacitance : 0.0094;
+      capacitance : 0.0093;
     }
     pin("user_gpio_oeb[9]") {
       direction : input;
-      capacitance : 0.0130;
+      capacitance : 0.0134;
     }
     pin("user_gpio_oeb[8]") {
       direction : input;
-      capacitance : 0.0164;
+      capacitance : 0.0122;
     }
     pin("user_gpio_oeb[7]") {
       direction : input;
-      capacitance : 0.0105;
+      capacitance : 0.0139;
     }
     pin("user_gpio_oeb[6]") {
       direction : input;
-      capacitance : 0.0124;
+      capacitance : 0.0181;
     }
     pin("user_gpio_oeb[5]") {
       direction : input;
-      capacitance : 0.0094;
+      capacitance : 0.0167;
     }
     pin("user_gpio_oeb[4]") {
       direction : input;
-      capacitance : 0.0141;
+      capacitance : 0.0134;
     }
     pin("user_gpio_oeb[3]") {
       direction : input;
-      capacitance : 0.0175;
+      capacitance : 0.0113;
     }
     pin("user_gpio_oeb[2]") {
       direction : input;
-      capacitance : 0.0211;
+      capacitance : 0.0204;
     }
     pin("user_gpio_oeb[1]") {
       direction : input;
-      capacitance : 0.0144;
+      capacitance : 0.0192;
     }
     pin("user_gpio_oeb[0]") {
       direction : input;
-      capacitance : 0.0142;
+      capacitance : 0.0163;
     }
     }
     bus("user_gpio_out") {
@@ -1480,43 +1480,43 @@ library (caravel_core) {
     }
     pin("user_gpio_out[9]") {
       direction : input;
-      capacitance : 0.0116;
+      capacitance : 0.0099;
     }
     pin("user_gpio_out[8]") {
       direction : input;
-      capacitance : 0.0136;
+      capacitance : 0.0140;
     }
     pin("user_gpio_out[7]") {
       direction : input;
-      capacitance : 0.0145;
+      capacitance : 0.0107;
     }
     pin("user_gpio_out[6]") {
       direction : input;
-      capacitance : 0.0113;
+      capacitance : 0.0137;
     }
     pin("user_gpio_out[5]") {
       direction : input;
-      capacitance : 0.0132;
+      capacitance : 0.0098;
     }
     pin("user_gpio_out[4]") {
       direction : input;
-      capacitance : 0.0104;
+      capacitance : 0.0191;
     }
     pin("user_gpio_out[3]") {
       direction : input;
-      capacitance : 0.0137;
+      capacitance : 0.0166;
     }
     pin("user_gpio_out[2]") {
       direction : input;
-      capacitance : 0.0221;
+      capacitance : 0.0189;
     }
     pin("user_gpio_out[1]") {
       direction : input;
-      capacitance : 0.0142;
+      capacitance : 0.0167;
     }
     pin("user_gpio_out[0]") {
       direction : input;
-      capacitance : 0.0190;
+      capacitance : 0.0154;
     }
     }
     bus("user_irq_core") {
@@ -1525,15 +1525,15 @@ library (caravel_core) {
       capacitance : 0.0000;
     pin("user_irq_core[2]") {
       direction : input;
-      capacitance : 0.0189;
+      capacitance : 0.0101;
     }
     pin("user_irq_core[1]") {
       direction : input;
-      capacitance : 0.0121;
+      capacitance : 0.0148;
     }
     pin("user_irq_core[0]") {
       direction : input;
-      capacitance : 0.0117;
+      capacitance : 0.0109;
     }
     }
     bus("user_wb_adr_o") {
@@ -1542,131 +1542,131 @@ library (caravel_core) {
       capacitance : 0.0000;
     pin("user_wb_adr_o[31]") {
       direction : output;
-      capacitance : 0.0037;
+      capacitance : 0.0040;
     }
     pin("user_wb_adr_o[30]") {
       direction : output;
-      capacitance : 0.0096;
+      capacitance : 0.0067;
     }
     pin("user_wb_adr_o[29]") {
       direction : output;
-      capacitance : 0.0044;
+      capacitance : 0.0052;
     }
     pin("user_wb_adr_o[28]") {
       direction : output;
-      capacitance : 0.0071;
+      capacitance : 0.0073;
     }
     pin("user_wb_adr_o[27]") {
       direction : output;
-      capacitance : 0.0056;
+      capacitance : 0.0047;
     }
     pin("user_wb_adr_o[26]") {
       direction : output;
-      capacitance : 0.0077;
+      capacitance : 0.0141;
     }
     pin("user_wb_adr_o[25]") {
       direction : output;
-      capacitance : 0.0034;
+      capacitance : 0.0050;
     }
     pin("user_wb_adr_o[24]") {
       direction : output;
-      capacitance : 0.0088;
+      capacitance : 0.0064;
     }
     pin("user_wb_adr_o[23]") {
       direction : output;
-      capacitance : 0.0111;
+      capacitance : 0.0088;
     }
     pin("user_wb_adr_o[22]") {
       direction : output;
-      capacitance : 0.0063;
+      capacitance : 0.0053;
     }
     pin("user_wb_adr_o[21]") {
       direction : output;
-      capacitance : 0.0054;
+      capacitance : 0.0083;
     }
     pin("user_wb_adr_o[20]") {
       direction : output;
-      capacitance : 0.0151;
+      capacitance : 0.0050;
     }
     pin("user_wb_adr_o[19]") {
       direction : output;
-      capacitance : 0.0088;
+      capacitance : 0.0070;
     }
     pin("user_wb_adr_o[18]") {
       direction : output;
-      capacitance : 0.0086;
+      capacitance : 0.0057;
     }
     pin("user_wb_adr_o[17]") {
       direction : output;
-      capacitance : 0.0058;
+      capacitance : 0.0045;
     }
     pin("user_wb_adr_o[16]") {
       direction : output;
-      capacitance : 0.0067;
+      capacitance : 0.0045;
     }
     pin("user_wb_adr_o[15]") {
       direction : output;
-      capacitance : 0.0052;
+      capacitance : 0.0048;
     }
     pin("user_wb_adr_o[14]") {
       direction : output;
-      capacitance : 0.0055;
+      capacitance : 0.0046;
     }
     pin("user_wb_adr_o[13]") {
       direction : output;
-      capacitance : 0.0054;
+      capacitance : 0.0044;
     }
     pin("user_wb_adr_o[12]") {
       direction : output;
-      capacitance : 0.0058;
+      capacitance : 0.0048;
     }
     pin("user_wb_adr_o[11]") {
       direction : output;
-      capacitance : 0.0050;
+      capacitance : 0.0065;
     }
     pin("user_wb_adr_o[10]") {
       direction : output;
-      capacitance : 0.0054;
+      capacitance : 0.0047;
     }
     pin("user_wb_adr_o[9]") {
       direction : output;
-      capacitance : 0.0054;
+      capacitance : 0.0041;
     }
     pin("user_wb_adr_o[8]") {
       direction : output;
-      capacitance : 0.0075;
+      capacitance : 0.0041;
     }
     pin("user_wb_adr_o[7]") {
       direction : output;
-      capacitance : 0.0047;
+      capacitance : 0.0039;
     }
     pin("user_wb_adr_o[6]") {
       direction : output;
-      capacitance : 0.0045;
+      capacitance : 0.0039;
     }
     pin("user_wb_adr_o[5]") {
       direction : output;
-      capacitance : 0.0045;
+      capacitance : 0.0038;
     }
     pin("user_wb_adr_o[4]") {
       direction : output;
-      capacitance : 0.0041;
+      capacitance : 0.0045;
     }
     pin("user_wb_adr_o[3]") {
       direction : output;
-      capacitance : 0.0041;
+      capacitance : 0.0039;
     }
     pin("user_wb_adr_o[2]") {
       direction : output;
-      capacitance : 0.0042;
+      capacitance : 0.0036;
     }
     pin("user_wb_adr_o[1]") {
       direction : output;
-      capacitance : 0.0031;
+      capacitance : 0.0036;
     }
     pin("user_wb_adr_o[0]") {
       direction : output;
-      capacitance : 0.0031;
+      capacitance : 0.0048;
     }
     }
     bus("user_wb_dat_i") {
@@ -1675,131 +1675,131 @@ library (caravel_core) {
       capacitance : 0.0000;
     pin("user_wb_dat_i[31]") {
       direction : input;
-      capacitance : 0.0216;
+      capacitance : 0.0164;
     }
     pin("user_wb_dat_i[30]") {
       direction : input;
-      capacitance : 0.0173;
+      capacitance : 0.0234;
     }
     pin("user_wb_dat_i[29]") {
       direction : input;
-      capacitance : 0.0203;
+      capacitance : 0.0134;
     }
     pin("user_wb_dat_i[28]") {
       direction : input;
-      capacitance : 0.0150;
+      capacitance : 0.0112;
     }
     pin("user_wb_dat_i[27]") {
       direction : input;
-      capacitance : 0.0193;
+      capacitance : 0.0158;
     }
     pin("user_wb_dat_i[26]") {
       direction : input;
-      capacitance : 0.0106;
+      capacitance : 0.0101;
     }
     pin("user_wb_dat_i[25]") {
       direction : input;
-      capacitance : 0.0169;
+      capacitance : 0.0142;
     }
     pin("user_wb_dat_i[24]") {
       direction : input;
-      capacitance : 0.0183;
+      capacitance : 0.0135;
     }
     pin("user_wb_dat_i[23]") {
       direction : input;
-      capacitance : 0.0141;
+      capacitance : 0.0235;
     }
     pin("user_wb_dat_i[22]") {
       direction : input;
-      capacitance : 0.0233;
+      capacitance : 0.0253;
     }
     pin("user_wb_dat_i[21]") {
       direction : input;
-      capacitance : 0.0138;
+      capacitance : 0.0103;
     }
     pin("user_wb_dat_i[20]") {
       direction : input;
-      capacitance : 0.0172;
+      capacitance : 0.0233;
     }
     pin("user_wb_dat_i[19]") {
       direction : input;
-      capacitance : 0.0144;
+      capacitance : 0.0130;
     }
     pin("user_wb_dat_i[18]") {
       direction : input;
-      capacitance : 0.0138;
+      capacitance : 0.0173;
     }
     pin("user_wb_dat_i[17]") {
       direction : input;
-      capacitance : 0.0164;
+      capacitance : 0.0147;
     }
     pin("user_wb_dat_i[16]") {
       direction : input;
-      capacitance : 0.0119;
+      capacitance : 0.0163;
     }
     pin("user_wb_dat_i[15]") {
       direction : input;
-      capacitance : 0.0154;
+      capacitance : 0.0107;
     }
     pin("user_wb_dat_i[14]") {
       direction : input;
-      capacitance : 0.0111;
+      capacitance : 0.0250;
     }
     pin("user_wb_dat_i[13]") {
       direction : input;
-      capacitance : 0.0149;
+      capacitance : 0.0181;
     }
     pin("user_wb_dat_i[12]") {
       direction : input;
-      capacitance : 0.0122;
+      capacitance : 0.0096;
     }
     pin("user_wb_dat_i[11]") {
       direction : input;
-      capacitance : 0.0167;
+      capacitance : 0.0150;
     }
     pin("user_wb_dat_i[10]") {
       direction : input;
-      capacitance : 0.0156;
+      capacitance : 0.0104;
     }
     pin("user_wb_dat_i[9]") {
       direction : input;
-      capacitance : 0.0173;
+      capacitance : 0.0110;
     }
     pin("user_wb_dat_i[8]") {
       direction : input;
-      capacitance : 0.0188;
+      capacitance : 0.0171;
     }
     pin("user_wb_dat_i[7]") {
       direction : input;
-      capacitance : 0.0106;
+      capacitance : 0.0199;
     }
     pin("user_wb_dat_i[6]") {
       direction : input;
-      capacitance : 0.0209;
+      capacitance : 0.0180;
     }
     pin("user_wb_dat_i[5]") {
       direction : input;
-      capacitance : 0.0180;
+      capacitance : 0.0161;
     }
     pin("user_wb_dat_i[4]") {
       direction : input;
-      capacitance : 0.0156;
+      capacitance : 0.0130;
     }
     pin("user_wb_dat_i[3]") {
       direction : input;
-      capacitance : 0.0158;
+      capacitance : 0.0150;
     }
     pin("user_wb_dat_i[2]") {
       direction : input;
-      capacitance : 0.0169;
+      capacitance : 0.0142;
     }
     pin("user_wb_dat_i[1]") {
       direction : input;
-      capacitance : 0.0129;
+      capacitance : 0.0136;
     }
     pin("user_wb_dat_i[0]") {
       direction : input;
-      capacitance : 0.0106;
+      capacitance : 0.0103;
     }
     }
     bus("user_wb_dat_o") {
@@ -1808,131 +1808,131 @@ library (caravel_core) {
       capacitance : 0.0000;
     pin("user_wb_dat_o[31]") {
       direction : output;
-      capacitance : 0.0066;
+      capacitance : 0.0052;
     }
     pin("user_wb_dat_o[30]") {
       direction : output;
-      capacitance : 0.0100;
+      capacitance : 0.0098;
     }
     pin("user_wb_dat_o[29]") {
       direction : output;
-      capacitance : 0.0032;
+      capacitance : 0.0063;
     }
     pin("user_wb_dat_o[28]") {
       direction : output;
-      capacitance : 0.0082;
+      capacitance : 0.0091;
     }
     pin("user_wb_dat_o[27]") {
       direction : output;
-      capacitance : 0.0033;
+      capacitance : 0.0078;
     }
     pin("user_wb_dat_o[26]") {
       direction : output;
-      capacitance : 0.0129;
+      capacitance : 0.0045;
     }
     pin("user_wb_dat_o[25]") {
       direction : output;
-      capacitance : 0.0124;
+      capacitance : 0.0083;
     }
     pin("user_wb_dat_o[24]") {
       direction : output;
-      capacitance : 0.0102;
+      capacitance : 0.0067;
     }
     pin("user_wb_dat_o[23]") {
       direction : output;
-      capacitance : 0.0100;
+      capacitance : 0.0081;
     }
     pin("user_wb_dat_o[22]") {
       direction : output;
-      capacitance : 0.0083;
+      capacitance : 0.0138;
     }
     pin("user_wb_dat_o[21]") {
       direction : output;
-      capacitance : 0.0129;
+      capacitance : 0.0096;
     }
     pin("user_wb_dat_o[20]") {
       direction : output;
-      capacitance : 0.0047;
+      capacitance : 0.0084;
     }
     pin("user_wb_dat_o[19]") {
       direction : output;
-      capacitance : 0.0049;
+      capacitance : 0.0130;
     }
     pin("user_wb_dat_o[18]") {
       direction : output;
-      capacitance : 0.0168;
+      capacitance : 0.0110;
     }
     pin("user_wb_dat_o[17]") {
       direction : output;
-      capacitance : 0.0110;
+      capacitance : 0.0179;
     }
     pin("user_wb_dat_o[16]") {
       direction : output;
-      capacitance : 0.0057;
+      capacitance : 0.0102;
     }
     pin("user_wb_dat_o[15]") {
       direction : output;
-      capacitance : 0.0059;
+      capacitance : 0.0114;
     }
     pin("user_wb_dat_o[14]") {
       direction : output;
-      capacitance : 0.0055;
+      capacitance : 0.0108;
     }
     pin("user_wb_dat_o[13]") {
       direction : output;
-      capacitance : 0.0071;
+      capacitance : 0.0195;
     }
     pin("user_wb_dat_o[12]") {
       direction : output;
-      capacitance : 0.0051;
+      capacitance : 0.0056;
     }
     pin("user_wb_dat_o[11]") {
       direction : output;
-      capacitance : 0.0063;
+      capacitance : 0.0055;
     }
     pin("user_wb_dat_o[10]") {
       direction : output;
-      capacitance : 0.0052;
+      capacitance : 0.0061;
     }
     pin("user_wb_dat_o[9]") {
       direction : output;
-      capacitance : 0.0054;
+      capacitance : 0.0058;
     }
     pin("user_wb_dat_o[8]") {
       direction : output;
-      capacitance : 0.0094;
+      capacitance : 0.0068;
     }
     pin("user_wb_dat_o[7]") {
       direction : output;
-      capacitance : 0.0055;
+      capacitance : 0.0056;
     }
     pin("user_wb_dat_o[6]") {
       direction : output;
-      capacitance : 0.0047;
+      capacitance : 0.0053;
     }
     pin("user_wb_dat_o[5]") {
       direction : output;
-      capacitance : 0.0046;
+      capacitance : 0.0052;
     }
     pin("user_wb_dat_o[4]") {
       direction : output;
-      capacitance : 0.0067;
+      capacitance : 0.0043;
     }
     pin("user_wb_dat_o[3]") {
       direction : output;
-      capacitance : 0.0079;
+      capacitance : 0.0048;
     }
     pin("user_wb_dat_o[2]") {
       direction : output;
-      capacitance : 0.0038;
+      capacitance : 0.0041;
     }
     pin("user_wb_dat_o[1]") {
       direction : output;
-      capacitance : 0.0039;
+      capacitance : 0.0049;
     }
     pin("user_wb_dat_o[0]") {
       direction : output;
-      capacitance : 0.0047;
+      capacitance : 0.0040;
     }
     }
     bus("user_wb_sel_o") {
@@ -1941,7 +1941,7 @@ library (caravel_core) {
       capacitance : 0.0000;
     pin("user_wb_sel_o[3]") {
       direction : output;
-      capacitance : 0.0034;
+      capacitance : 0.0074;
     }
     pin("user_wb_sel_o[2]") {
       direction : output;
@@ -1949,11 +1949,11 @@ library (caravel_core) {
     }
     pin("user_wb_sel_o[1]") {
       direction : output;
-      capacitance : 0.0042;
+      capacitance : 0.0037;
     }
     pin("user_wb_sel_o[0]") {
       direction : output;
-      capacitance : 0.0050;
+      capacitance : 0.0043;
     }
     }
   }

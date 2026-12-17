@@ -5,7 +5,7 @@ meta:
   substituting_steps:
     
     # Save time
-    Magic.DRC: null                 
+    #Magic.DRC: null                 
     #KLayout.DRC: null
     #OpenROAD.IRDropReport: null
     #Magic.SpiceExtraction: null    
@@ -229,7 +229,10 @@ GRT_ADJUSTMENT: 0.25
 DRT_ANTENNA_REPAIR_ITERS: 10
 
 # To disable ports buffering & wire repair with dly cells as they degrade timing
-PNR_EXCLUDED_CELL_FILE: dir::pnr_exclude.cells
+#PNR_EXCLUDED_CELL_FILE: dir::pnr_exclude.cells
+EXTRA_EXCLUDED_CELLS:
+  - "gf180mcu_fd_sc_mcu7t5v0*"
+  - "gf180mcu_as_sc_mcu7t3v3__mux2_4"
 
 ############################### DRC/LVS ################################
 
